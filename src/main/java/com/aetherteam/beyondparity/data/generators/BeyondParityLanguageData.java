@@ -27,6 +27,7 @@ public class BeyondParityLanguageData extends AetherLanguageProvider {
         this.addBlock(BeyondParityBlocks.ZANITE_BARS, "Zanite Bars");
         this.addBlock(BeyondParityBlocks.ZANITE_DOOR, "Zanite Door");
         this.addBlock(BeyondParityBlocks.ZANITE_TRAPDOOR, "Zanite Trapdoor");
+        this.addBlock(BeyondParityBlocks.ZANITE_PRESSURE_PLATE, "Zanite Pressure Plate");
 
         this.addContainerType(BeyondParityMenuTypes.HOLYSTONE_FURNACE, "Holystone Furnace");
 

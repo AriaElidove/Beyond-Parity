@@ -6,6 +6,7 @@ import com.aetherteam.beyondparity.BeyondParity;
 import com.aetherteam.beyondparity.block.BeyondParityBlocks;
 import com.aetherteam.beyondparity.data.providers.BeyondParityBlockStateProvider;
 import net.minecraft.data.PackOutput;
+import net.minecraft.resources.ResourceLocation;
 import net.neoforged.neoforge.common.data.ExistingFileHelper;
 
 public class BeyondParityBlockStateData extends BeyondParityBlockStateProvider {
@@ -26,5 +27,6 @@ public class BeyondParityBlockStateData extends BeyondParityBlockStateProvider {
         this.bars(BeyondParityBlocks.ZANITE_BARS.get());
         this.doorBlock(BeyondParityBlocks.ZANITE_DOOR.get(), this.texture(this.name(BeyondParityBlocks.ZANITE_DOOR.get()), "construction/", "_bottom"), this.texture(this.name(BeyondParityBlocks.ZANITE_DOOR.get()), "construction/", "_top"));
         this.trapdoorBlock(BeyondParityBlocks.ZANITE_TRAPDOOR.get(), this.texture(this.name(BeyondParityBlocks.ZANITE_TRAPDOOR.get()), "construction/"), false);
+        this.weightedPressurePlateBlock(BeyondParityBlocks.ZANITE_PRESSURE_PLATE.get(), ResourceLocation.fromNamespaceAndPath(Aether.MODID, "block/construction/zanite_block"));
     }
 }

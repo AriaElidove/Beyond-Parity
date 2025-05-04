@@ -29,6 +29,7 @@ public class BeyondParityCreativeTabs {
             event.insertBefore(new ItemStack(BeyondParityBlocks.SKYROOT_LADDER.get()), new ItemStack(BeyondParityBlocks.ZANITE_DOOR.get()), CreativeModeTab.TabVisibility.PARENT_AND_SEARCH_TABS); //todo ordering
             event.insertBefore(new ItemStack(BeyondParityBlocks.ZANITE_DOOR.get()), new ItemStack(BeyondParityBlocks.ZANITE_TRAPDOOR.get()), CreativeModeTab.TabVisibility.PARENT_AND_SEARCH_TABS);
             event.insertBefore(new ItemStack(BeyondParityBlocks.ZANITE_TRAPDOOR.get()), new ItemStack(BeyondParityBlocks.ZANITE_BARS.get()), CreativeModeTab.TabVisibility.PARENT_AND_SEARCH_TABS);
+            event.insertBefore(new ItemStack(BeyondParityBlocks.ZANITE_BARS.get()), new ItemStack(BeyondParityBlocks.ZANITE_PRESSURE_PLATE.get()), CreativeModeTab.TabVisibility.PARENT_AND_SEARCH_TABS);
         }
         if (tab == AetherCreativeTabs.AETHER_REDSTONE_BLOCKS.getKey()) {
             event.insertAfter(new ItemStack(AetherBlocks.INCUBATOR.get()), new ItemStack(BeyondParityBlocks.HOLYSTONE_FURNACE.get()), CreativeModeTab.TabVisibility.PARENT_AND_SEARCH_TABS);

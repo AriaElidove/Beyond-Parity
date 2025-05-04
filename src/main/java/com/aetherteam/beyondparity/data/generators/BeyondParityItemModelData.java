@@ -28,5 +28,6 @@ public class BeyondParityItemModelData extends NitrogenItemModelProvider {
         this.itemBlockFlat(BeyondParityBlocks.ZANITE_BARS.get(), "construction/");
         this.item(BeyondParityBlocks.ZANITE_DOOR.get().asItem(), "miscellaneous/");
         this.itemBlock(BeyondParityBlocks.ZANITE_TRAPDOOR.get(), "_bottom");
+        this.itemBlock(BeyondParityBlocks.ZANITE_PRESSURE_PLATE.get());
     }
 }

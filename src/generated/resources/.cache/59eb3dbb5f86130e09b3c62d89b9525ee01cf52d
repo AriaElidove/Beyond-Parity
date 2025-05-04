@@ -1,4 +1,4 @@
-// 1.21.1	2025-05-03T19:10:51.1222452	Loot Tables
+// 1.21.1	2025-05-04T11:19:56.6394711	Loot Tables
 044d69123ddba290ba5734199ee9cb3f37ff28dc data/aether_beyond_parity/loot_table/blocks/holystone_furnace.json
 1805c41fc3d235f4c4f828103441515f7e1f19aa data/aether_beyond_parity/loot_table/blocks/holystone_headstone.json
 9f4b87044a10588de776d80ca4a35257e46e7e70 data/aether_beyond_parity/loot_table/blocks/holystone_highlight.json
@@ -8,5 +8,6 @@ a2dab92b3ba7f532b8d10bd7f3f45a62210ab797 data/aether_beyond_parity/loot_table/bl
 c3da656a47b147ed4c29c0a687f55fb6c8b3130a data/aether_beyond_parity/loot_table/blocks/skyroot_ladder.json
 352d8d9f6445e2358ef15b349f6787a12712aa3a data/aether_beyond_parity/loot_table/blocks/zanite_bars.json
 91d834b7129b7605af1f18ef52f484fd3d98fcba data/aether_beyond_parity/loot_table/blocks/zanite_door.json
+d101d713565b9e35b2083dc9d3454c657fac6042 data/aether_beyond_parity/loot_table/blocks/zanite_pressure_plate.json
 c490671f40edede3a147f87ecb61c1b0b7e74740 data/aether_beyond_parity/loot_table/blocks/zanite_trapdoor.json
 43208cb99eeac48461bce6a4eb4432234d7a5c01 data/aether_beyond_parity/loot_table/entities/skyroot_mimic.json

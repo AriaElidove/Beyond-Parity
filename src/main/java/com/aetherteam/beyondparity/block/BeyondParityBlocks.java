@@ -37,6 +37,7 @@ public class BeyondParityBlocks {
     public static final DeferredBlock<IronBarsBlock> ZANITE_BARS = register("zanite_bars", () -> new IronBarsBlock(Block.Properties.ofFullCopy(Blocks.IRON_BARS)));
     public static final DeferredBlock<DoorBlock> ZANITE_DOOR = register("zanite_door", () -> new DoorBlock(BeyondParityBlockSetTypes.ZANITE, Block.Properties.ofFullCopy(Blocks.IRON_DOOR)));
     public static final DeferredBlock<TrapDoorBlock> ZANITE_TRAPDOOR = register("zanite_trapdoor", () -> new TrapDoorBlock(BeyondParityBlockSetTypes.ZANITE, Block.Properties.ofFullCopy(Blocks.IRON_TRAPDOOR)));
+    public static final DeferredBlock<WeightedPressurePlateBlock> ZANITE_PRESSURE_PLATE = register("zanite_pressure_plate", () -> new WeightedPressurePlateBlock(150, BeyondParityBlockSetTypes.ZANITE, BlockBehaviour.Properties.of().mapColor(MapColor.COLOR_PURPLE).forceSolidOn().requiresCorrectToolForDrops().noCollission().strength(0.5F).pushReaction(PushReaction.DESTROY)));
 
     public static final DeferredBlock<Block> SKYROOT_CRAFTING_TABLE = register("skyroot_crafting_table", () -> new SkyrootCraftingTableBlock(Block.Properties.ofFullCopy(Blocks.CRAFTING_TABLE)));
     public static final DeferredBlock<Block> HOLYSTONE_FURNACE = register("holystone_furnace", () -> new HolystoneFurnaceBlock(Block.Properties.ofFullCopy(Blocks.FURNACE)));

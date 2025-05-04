@@ -18,6 +18,7 @@ import net.minecraft.world.level.block.state.properties.BlockStateProperties;
 import net.minecraft.world.level.block.state.properties.BooleanProperty;
 import net.neoforged.neoforge.client.model.generators.ConfiguredModel;
 import net.neoforged.neoforge.client.model.generators.ModelFile;
+import net.neoforged.neoforge.client.model.generators.VariantBlockStateBuilder;
 import net.neoforged.neoforge.common.data.ExistingFileHelper;
 
 import java.util.Map;
@@ -174,5 +175,14 @@ public abstract class BeyondParityBlockStateProvider extends AetherBlockStatePro
                 .part().modelFile(sideAlt).rotationY(90).addModel()
                     .condition(BlockStateProperties.WEST, true)
                 .end();
+    }
+
+    public void weightedPressurePlateBlock(WeightedPressurePlateBlock block, ResourceLocation texture) {
+        ModelFile pressurePlate = this.models().pressurePlate(name(block), texture);
+        ModelFile pressurePlateDown = this.models().pressurePlateDown(name(block) + "_down", texture);
+        VariantBlockStateBuilder.PartialBlockstate builder = this.getVariantBuilder(block).partialState().with(WeightedPressurePlateBlock.POWER, 0).addModels(new ConfiguredModel(pressurePlate));
+        for (int i = 1; i < 16; i++) {
+            builder = builder.partialState().with(WeightedPressurePlateBlock.POWER, i).addModels(new ConfiguredModel(pressurePlateDown));
+        }
     }
 }

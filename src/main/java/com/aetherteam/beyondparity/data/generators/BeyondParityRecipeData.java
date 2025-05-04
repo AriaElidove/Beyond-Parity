@@ -101,5 +101,10 @@ public class BeyondParityRecipeData extends NitrogenRecipeProvider {
                 .pattern("##")
                 .unlockedBy("has_zanite_gemstone", has(AetherTags.Items.GEMS_ZANITE))
                 .save(consumer);
+        ShapedRecipeBuilder.shaped(RecipeCategory.REDSTONE, BeyondParityBlocks.ZANITE_PRESSURE_PLATE.get())
+                .define('#', Ingredient.of(AetherTags.Items.GEMS_ZANITE))
+                .pattern("##")
+                .unlockedBy("has_zanite_gemstone", has(AetherTags.Items.GEMS_ZANITE))
+                .save(consumer);
     }
 }
