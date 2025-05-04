@@ -1,0 +1,27 @@
+package com.aetherteam.beyondparity.data.generators;
+
+import com.aetherteam.aether.Aether;
+import com.aetherteam.aether.block.AetherBlocks;
+import com.aetherteam.beyondparity.BeyondParity;
+import com.aetherteam.beyondparity.block.BeyondParityBlocks;
+import com.aetherteam.beyondparity.data.providers.BeyondParityBlockStateProvider;
+import net.minecraft.data.PackOutput;
+import net.neoforged.neoforge.common.data.ExistingFileHelper;
+
+public class BeyondParityBlockStateData extends BeyondParityBlockStateProvider {
+    public BeyondParityBlockStateData(PackOutput output, ExistingFileHelper helper) {
+        super(output, BeyondParity.MODID, helper);
+    }
+
+    @Override
+    public void registerStatesAndModels() {
+        this.holystonePillar(BeyondParityBlocks.HOLYSTONE_HEADSTONE.get());
+        this.holystonePillar(BeyondParityBlocks.HOLYSTONE_KEYSTONE.get());
+        this.holystonePillar(BeyondParityBlocks.HOLYSTONE_HIGHLIGHT.get());
+        this.skyrootCraftingTable(BeyondParityBlocks.SKYROOT_CRAFTING_TABLE.get(), AetherBlocks.SKYROOT_PLANKS.get(), "construction/", Aether.MODID);
+        this.furnace(BeyondParityBlocks.HOLYSTONE_FURNACE.get());
+        this.skyrootChest(BeyondParityBlocks.SKYROOT_CHEST.get());
+        this.skyrootLadder(BeyondParityBlocks.SKYROOT_LADDER.get());
+        this.skyrootChest(BeyondParityBlocks.SKYROOT_CHEST_MIMIC.get());
+    }
+}

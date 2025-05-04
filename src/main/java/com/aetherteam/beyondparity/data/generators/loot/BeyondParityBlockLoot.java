@@ -1,0 +1,36 @@
+package com.aetherteam.beyondparity.data.generators.loot;
+
+import com.aetherteam.beyondparity.block.BeyondParityBlocks;
+import com.aetherteam.nitrogen.data.providers.NitrogenBlockLootSubProvider;
+import net.minecraft.core.HolderLookup;
+import net.minecraft.world.flag.FeatureFlags;
+import net.minecraft.world.item.Item;
+import net.minecraft.world.level.block.Block;
+
+import java.util.Set;
+import java.util.function.Supplier;
+import java.util.stream.Collectors;
+
+public class BeyondParityBlockLoot extends NitrogenBlockLootSubProvider {
+    private static final Set<Item> EXPLOSION_RESISTANT = Set.of();
+
+    public BeyondParityBlockLoot(HolderLookup.Provider registries) {
+        super(EXPLOSION_RESISTANT, FeatureFlags.REGISTRY.allFlags(), registries);
+    }
+
+    @Override
+    public void generate() {
+        this.dropSelf(BeyondParityBlocks.HOLYSTONE_HEADSTONE.get());
+        this.dropSelf(BeyondParityBlocks.HOLYSTONE_KEYSTONE.get());
+        this.dropSelf(BeyondParityBlocks.HOLYSTONE_HIGHLIGHT.get());
+        this.dropSelf(BeyondParityBlocks.SKYROOT_CRAFTING_TABLE.get());
+        this.dropSelf(BeyondParityBlocks.HOLYSTONE_FURNACE.get());
+        this.dropSelf(BeyondParityBlocks.SKYROOT_CHEST.get());
+        this.dropSelf(BeyondParityBlocks.SKYROOT_LADDER.get());
+    }
+
+    @Override
+    public Iterable<Block> getKnownBlocks() {
+        return BeyondParityBlocks.BLOCKS.getEntries().stream().map(Supplier::get).collect(Collectors.toList());
+    }
+}

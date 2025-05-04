@@ -1,0 +1,37 @@
+package com.aetherteam.beyondparity.item;
+
+import com.aetherteam.aether.block.AetherBlocks;
+import com.aetherteam.aether.item.AetherCreativeTabs;
+import com.aetherteam.aether.item.AetherItems;
+import com.aetherteam.beyondparity.block.BeyondParityBlocks;
+import net.minecraft.resources.ResourceKey;
+import net.minecraft.world.item.CreativeModeTab;
+import net.minecraft.world.item.ItemStack;
+import net.neoforged.neoforge.event.BuildCreativeModeTabContentsEvent;
+
+public class BeyondParityCreativeTabs {
+    public static void buildCreativeModeTabs(BuildCreativeModeTabContentsEvent event) {
+        ResourceKey<CreativeModeTab> tab = event.getTabKey();
+        if (tab == AetherCreativeTabs.AETHER_BUILDING_BLOCKS.getKey()) {
+            event.insertAfter(new ItemStack(AetherBlocks.HOLYSTONE_BRICK_WALL.get()), new ItemStack(BeyondParityBlocks.HOLYSTONE_HEADSTONE.get()), CreativeModeTab.TabVisibility.PARENT_AND_SEARCH_TABS);
+            event.insertAfter(new ItemStack(BeyondParityBlocks.HOLYSTONE_HEADSTONE.get()), new ItemStack(BeyondParityBlocks.HOLYSTONE_HIGHLIGHT.get()), CreativeModeTab.TabVisibility.PARENT_AND_SEARCH_TABS);
+            event.insertAfter(new ItemStack(BeyondParityBlocks.HOLYSTONE_HIGHLIGHT.get()), new ItemStack(BeyondParityBlocks.HOLYSTONE_KEYSTONE.get()), CreativeModeTab.TabVisibility.PARENT_AND_SEARCH_TABS);
+        }
+        if (tab == AetherCreativeTabs.AETHER_DUNGEON_BLOCKS.getKey()) {
+            event.insertAfter(new ItemStack(AetherBlocks.CHEST_MIMIC.get()), new ItemStack(BeyondParityBlocks.SKYROOT_CHEST_MIMIC.get()), CreativeModeTab.TabVisibility.PARENT_AND_SEARCH_TABS);
+        }
+        if (tab == AetherCreativeTabs.AETHER_FUNCTIONAL_BLOCKS.getKey()) {
+            event.insertBefore(new ItemStack(AetherBlocks.ALTAR.get()), new ItemStack(BeyondParityBlocks.SKYROOT_CRAFTING_TABLE.get()), CreativeModeTab.TabVisibility.PARENT_AND_SEARCH_TABS);
+            event.insertAfter(new ItemStack(AetherBlocks.INCUBATOR.get()), new ItemStack(BeyondParityBlocks.HOLYSTONE_FURNACE.get()), CreativeModeTab.TabVisibility.PARENT_AND_SEARCH_TABS);
+            event.insertBefore(new ItemStack(AetherBlocks.TREASURE_CHEST.get()), new ItemStack(BeyondParityBlocks.SKYROOT_CHEST.get()), CreativeModeTab.TabVisibility.PARENT_AND_SEARCH_TABS);
+            event.insertAfter(new ItemStack(AetherBlocks.CHEST_MIMIC.get()), new ItemStack(BeyondParityBlocks.SKYROOT_CHEST_MIMIC.get()), CreativeModeTab.TabVisibility.PARENT_AND_SEARCH_TABS);
+            event.insertBefore(new ItemStack(AetherBlocks.SKYROOT_SIGN.get()), new ItemStack(BeyondParityBlocks.SKYROOT_LADDER.get()), CreativeModeTab.TabVisibility.PARENT_AND_SEARCH_TABS);
+        }
+        if (tab == AetherCreativeTabs.AETHER_REDSTONE_BLOCKS.getKey()) {
+            event.insertAfter(new ItemStack(AetherBlocks.INCUBATOR.get()), new ItemStack(BeyondParityBlocks.HOLYSTONE_FURNACE.get()), CreativeModeTab.TabVisibility.PARENT_AND_SEARCH_TABS);
+        }
+        if (tab == AetherCreativeTabs.AETHER_SPAWN_EGGS.getKey()) {
+            event.insertAfter(new ItemStack(AetherItems.SHEEPUFF_SPAWN_EGG.get()), new ItemStack(BeyondParityItems.SKYROOT_CHEST_MIMIC_SPAWN_EGG.get()), CreativeModeTab.TabVisibility.PARENT_AND_SEARCH_TABS);
+        }
+    }
+}

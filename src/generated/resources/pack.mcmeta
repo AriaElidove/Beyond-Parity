@@ -1,9 +1,12 @@
 {
   "pack": {
     "description": {
-      "translate": "pack.examplemod.mod.description"
+      "translate": "pack.aether_beyond_parity.mod.description"
     },
-    "forge:server_data_pack_format": 12,
-    "pack_format": 13
+    "pack_format": 48,
+    "supported_formats": [
+      0,
+      2147483647
+    ]
   }
 }

@@ -1,0 +1,90 @@
+package com.aetherteam.beyondparity.data.generators;
+
+import com.aetherteam.aether.AetherTags;
+import com.aetherteam.aether.block.AetherBlocks;
+import com.aetherteam.beyondparity.BeyondParity;
+import com.aetherteam.beyondparity.BeyondParityTags;
+import com.aetherteam.beyondparity.block.BeyondParityBlocks;
+import com.aetherteam.nitrogen.data.providers.NitrogenRecipeProvider;
+import net.minecraft.core.HolderLookup;
+import net.minecraft.data.PackOutput;
+import net.minecraft.data.recipes.RecipeCategory;
+import net.minecraft.data.recipes.RecipeOutput;
+import net.minecraft.data.recipes.ShapedRecipeBuilder;
+import net.minecraft.tags.ItemTags;
+import net.minecraft.world.item.Items;
+import net.minecraft.world.level.block.Blocks;
+
+import java.util.concurrent.CompletableFuture;
+
+public class BeyondParityRecipeData extends NitrogenRecipeProvider {
+    public BeyondParityRecipeData(PackOutput output, CompletableFuture<HolderLookup.Provider> lookupProvider) {
+        super(output, lookupProvider, BeyondParity.MODID);
+    }
+
+    @Override
+    protected void buildRecipes(RecipeOutput consumer) {
+        ShapedRecipeBuilder.shaped(RecipeCategory.BUILDING_BLOCKS, BeyondParityBlocks.HOLYSTONE_HEADSTONE.get(), 9).define('#', AetherBlocks.HOLYSTONE_BRICKS.get()).pattern("###").pattern("###").pattern("###").unlockedBy(getHasName(AetherBlocks.HOLYSTONE_BRICKS.get()), has(AetherBlocks.HOLYSTONE_BRICKS.get())).save(consumer);
+        ShapedRecipeBuilder.shaped(RecipeCategory.BUILDING_BLOCKS, BeyondParityBlocks.HOLYSTONE_KEYSTONE.get(), 9).define('#', AetherBlocks.HOLYSTONE_BRICKS.get()).define('H', AetherBlocks.HOLYSTONE.get()).pattern("###").pattern("###").pattern("HHH").unlockedBy(getHasName(AetherBlocks.HOLYSTONE_BRICKS.get()), has(AetherBlocks.HOLYSTONE_BRICKS.get())).save(consumer);
+        ShapedRecipeBuilder.shaped(RecipeCategory.BUILDING_BLOCKS, BeyondParityBlocks.HOLYSTONE_HIGHLIGHT.get(), 9).define('#', AetherBlocks.HOLYSTONE_BRICKS.get()).define('H', AetherBlocks.HOLYSTONE.get()).pattern("###").pattern("H#H").pattern("H#H").unlockedBy(getHasName(AetherBlocks.HOLYSTONE_BRICKS.get()), has(AetherBlocks.HOLYSTONE_BRICKS.get())).save(consumer);
+
+        ShapedRecipeBuilder.shaped(RecipeCategory.DECORATIONS, BeyondParityBlocks.SKYROOT_CRAFTING_TABLE.get())
+                .define('#', AetherBlocks.SKYROOT_PLANKS.get())
+                .pattern("##")
+                .pattern("##")
+                .unlockedBy(getHasName(BeyondParityBlocks.SKYROOT_CRAFTING_TABLE.get()), has(AetherTags.Items.PLANKS_CRAFTING))
+                .save(consumer);
+
+        ShapedRecipeBuilder.shaped(RecipeCategory.DECORATIONS, BeyondParityBlocks.HOLYSTONE_FURNACE.get())
+                .define('#', BeyondParityTags.Items.HOLYSTONE_FURNACE_CRAFTING)
+                .pattern("###")
+                .pattern("# #")
+                .pattern("###")
+                .unlockedBy(getHasName(BeyondParityBlocks.HOLYSTONE_FURNACE.get()), has(AetherBlocks.HOLYSTONE.get()))
+                .save(consumer);
+
+        ShapedRecipeBuilder.shaped(RecipeCategory.DECORATIONS, Blocks.BLAST_FURNACE)
+                .group("minecraft:blast_furnace")
+                .define('#', Blocks.SMOOTH_STONE)
+                .define('X', BeyondParityBlocks.HOLYSTONE_FURNACE.get())
+                .define('I', Items.IRON_INGOT)
+                .pattern("III")
+                .pattern("IXI")
+                .pattern("###")
+                .unlockedBy("has_smooth_stone", has(Blocks.SMOOTH_STONE))
+                .save(consumer, this.name("holystone_blast_furnace"));
+        ShapedRecipeBuilder.shaped(RecipeCategory.DECORATIONS, Blocks.SMOKER)
+                .group("minecraft:smoker")
+                .define('#', ItemTags.LOGS)
+                .define('X', BeyondParityBlocks.HOLYSTONE_FURNACE.get())
+                .pattern(" # ")
+                .pattern("#X#")
+                .pattern(" # ")
+                .unlockedBy(getHasName(BeyondParityBlocks.HOLYSTONE_FURNACE.get()), has(BeyondParityBlocks.HOLYSTONE_FURNACE.get()))
+                .save(consumer, this.name("holystone_smoker"));
+
+        ShapedRecipeBuilder.shaped(RecipeCategory.DECORATIONS, BeyondParityBlocks.SKYROOT_CHEST.get())
+                .define('#', AetherTags.Items.PLANKS_CRAFTING)
+                .pattern("###")
+                .pattern("# #")
+                .pattern("###")
+                .unlockedBy(getHasName(BeyondParityBlocks.SKYROOT_CHEST.get()), has(AetherTags.Items.PLANKS_CRAFTING))
+                .save(consumer);
+
+        ShapedRecipeBuilder.shaped(RecipeCategory.DECORATIONS, BeyondParityBlocks.SKYROOT_LADDER.get(), 3)
+                .define('#', BeyondParityTags.Items.SKYROOT_LADDER_CRAFTING)
+                .pattern("# #")
+                .pattern("###")
+                .pattern("# #")
+                .unlockedBy(getHasName(BeyondParityBlocks.SKYROOT_LADDER.get()), has(AetherTags.Items.SKYROOT_STICKS))
+                .save(consumer);
+
+        this.stonecuttingRecipe(consumer, RecipeCategory.DECORATIONS, BeyondParityBlocks.HOLYSTONE_HEADSTONE.get(), AetherBlocks.HOLYSTONE.get());
+        this.stonecuttingRecipe(consumer, RecipeCategory.DECORATIONS, BeyondParityBlocks.HOLYSTONE_KEYSTONE.get(), AetherBlocks.HOLYSTONE.get());
+        this.stonecuttingRecipe(consumer, RecipeCategory.DECORATIONS, BeyondParityBlocks.HOLYSTONE_HIGHLIGHT.get(), AetherBlocks.HOLYSTONE.get());
+
+        this.stonecuttingRecipe(consumer, RecipeCategory.DECORATIONS, BeyondParityBlocks.HOLYSTONE_HEADSTONE.get(), AetherBlocks.HOLYSTONE_BRICKS.get());
+        this.stonecuttingRecipe(consumer, RecipeCategory.DECORATIONS, BeyondParityBlocks.HOLYSTONE_KEYSTONE.get(), AetherBlocks.HOLYSTONE_BRICKS.get());
+        this.stonecuttingRecipe(consumer, RecipeCategory.DECORATIONS, BeyondParityBlocks.HOLYSTONE_HIGHLIGHT.get(), AetherBlocks.HOLYSTONE_BRICKS.get());
+    }
+}

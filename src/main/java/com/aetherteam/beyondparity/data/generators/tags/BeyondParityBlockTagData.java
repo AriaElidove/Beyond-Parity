@@ -1,0 +1,53 @@
+package com.aetherteam.beyondparity.data.generators.tags;
+
+import com.aetherteam.aether.AetherTags;
+import com.aetherteam.beyondparity.BeyondParity;
+import com.aetherteam.beyondparity.block.BeyondParityBlocks;
+import net.minecraft.core.HolderLookup;
+import net.minecraft.data.PackOutput;
+import net.minecraft.tags.BlockTags;
+import net.neoforged.neoforge.common.Tags;
+import net.neoforged.neoforge.common.data.BlockTagsProvider;
+import net.neoforged.neoforge.common.data.ExistingFileHelper;
+
+import javax.annotation.Nullable;
+import java.util.concurrent.CompletableFuture;
+
+public class BeyondParityBlockTagData extends BlockTagsProvider {
+    public BeyondParityBlockTagData(PackOutput output, CompletableFuture<HolderLookup.Provider> registries, @Nullable ExistingFileHelper helper) {
+        super(output, registries, BeyondParity.MODID, helper);
+    }
+
+    @Override
+    public void addTags(HolderLookup.Provider provider) {
+        // Aether
+        this.tag(AetherTags.Blocks.NON_BRONZE_DUNGEON_REPLACEABLE).add(
+                BeyondParityBlocks.SKYROOT_CHEST_MIMIC.get()
+        );
+        this.tag(AetherTags.Blocks.TREATED_AS_AETHER_BLOCK).add(
+                BeyondParityBlocks.HOLYSTONE_HEADSTONE.get(),
+                BeyondParityBlocks.HOLYSTONE_KEYSTONE.get(),
+                BeyondParityBlocks.HOLYSTONE_HIGHLIGHT.get(),
+                BeyondParityBlocks.SKYROOT_CRAFTING_TABLE.get(),
+                BeyondParityBlocks.HOLYSTONE_FURNACE.get(),
+                BeyondParityBlocks.SKYROOT_CHEST.get(),
+                BeyondParityBlocks.SKYROOT_LADDER.get());
+
+        // Vanilla
+        this.tag(BlockTags.CLIMBABLE).add(
+                BeyondParityBlocks.SKYROOT_LADDER.get());
+        this.tag(BlockTags.MINEABLE_WITH_PICKAXE).add(
+                BeyondParityBlocks.HOLYSTONE_FURNACE.get(),
+                BeyondParityBlocks.HOLYSTONE_HEADSTONE.get(),
+                BeyondParityBlocks.HOLYSTONE_KEYSTONE.get(),
+                BeyondParityBlocks.HOLYSTONE_HIGHLIGHT.get());
+        this.tag(BlockTags.MINEABLE_WITH_AXE).add(
+                BeyondParityBlocks.SKYROOT_CHEST.get(),
+                BeyondParityBlocks.SKYROOT_CRAFTING_TABLE.get(),
+                BeyondParityBlocks.SKYROOT_LADDER.get(),
+                BeyondParityBlocks.SKYROOT_CHEST_MIMIC.get());
+
+        // Forge
+        this.tag(Tags.Blocks.CHESTS_WOODEN).add(BeyondParityBlocks.SKYROOT_CHEST.get());
+    }
+}

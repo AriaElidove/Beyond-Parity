@@ -1,0 +1,15 @@
+{
+  "required": true,
+  "package": "com.aetherteam.beyondparity.mixin.mixins",
+  "minVersion": "0.8",
+  "compatibilityLevel": "JAVA_17",
+  "refmap": "aether_beyond_parity.refmap.json",
+  "mixins": [
+    "common.StructurePieceMixin"
+  ],
+  "client": [
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

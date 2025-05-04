@@ -1,0 +1,30 @@
+{
+  "variants": {
+    "facing=down": {
+      "model": "aether_beyond_parity:block/holystone_keystone",
+      "x": 180
+    },
+    "facing=east": {
+      "model": "aether_beyond_parity:block/holystone_keystone_horizontal",
+      "x": 90,
+      "y": 90
+    },
+    "facing=north": {
+      "model": "aether_beyond_parity:block/holystone_keystone_horizontal",
+      "x": 90
+    },
+    "facing=south": {
+      "model": "aether_beyond_parity:block/holystone_keystone_horizontal",
+      "x": 90,
+      "y": 180
+    },
+    "facing=up": {
+      "model": "aether_beyond_parity:block/holystone_keystone"
+    },
+    "facing=west": {
+      "model": "aether_beyond_parity:block/holystone_keystone_horizontal",
+      "x": 90,
+      "y": 270
+    }
+  }
+}

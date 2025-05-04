@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column",
+  "textures": {
+    "end": "aether_beyond_parity:block/construction/holystone_headstone_top",
+    "side": "aether:block/construction/holystone_bricks"
+  }
+}

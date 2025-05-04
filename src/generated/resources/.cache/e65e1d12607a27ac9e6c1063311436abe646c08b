@@ -1,0 +1,7 @@
+// 1.21.1	2025-05-03T16:43:02.0023618	Tags for minecraft:block mod id aether_beyond_parity
+1f3a1568ee5bfbda8961d8e7723c16dc2308e5fe data/aether/tags/block/non_tunnel_replaceable.json
+7f6fe777208e82b5022a4a4a4ece8d115cb26e44 data/aether/tags/block/treated_as_aether_block.json
+02f6f88021a0ad764cc79475471a52a0ea92bf4f data/c/tags/block/chests/wooden.json
+cb2aa3d458c2f5e7317d31ef19d4b22d1ecbbbff data/minecraft/tags/block/climbable.json
+dd9180483b557f92b1a5463dfdcb1e2c1e189847 data/minecraft/tags/block/mineable/axe.json
+d4256f49ed0e8479c8f0da0aadbda3a6ff197374 data/minecraft/tags/block/mineable/pickaxe.json
