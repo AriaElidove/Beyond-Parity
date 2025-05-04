@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/door_top_left",
+  "render_type": "minecraft:cutout",
+  "textures": {
+    "bottom": "aether_beyond_parity:block/construction/zanite_door_bottom",
+    "top": "aether_beyond_parity:block/construction/zanite_door_top"
+  }
+}

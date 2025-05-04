@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/iron_bars_post",
+  "render_type": "minecraft:cutout",
+  "textures": {
+    "bars": "aether_beyond_parity:block/construction/zanite_bars",
+    "particle": "aether_beyond_parity:block/construction/zanite_bars"
+  }
+}

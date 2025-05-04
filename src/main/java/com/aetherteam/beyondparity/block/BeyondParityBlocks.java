@@ -1,5 +1,6 @@
 package com.aetherteam.beyondparity.block;
 
+import com.aetherteam.aether.block.AetherWoodTypes;
 import com.aetherteam.aether.block.miscellaneous.FacingPillarBlock;
 import com.aetherteam.beyondparity.BeyondParity;
 import com.aetherteam.beyondparity.block.dungeon.SkyrootChestMimicBlock;
@@ -13,13 +14,12 @@ import com.aetherteam.beyondparity.item.BeyondParityItems;
 import com.aetherteam.nitrogen.item.block.EntityBlockItem;
 import net.minecraft.world.item.BlockItem;
 import net.minecraft.world.item.Item;
-import net.minecraft.world.level.block.Block;
-import net.minecraft.world.level.block.Blocks;
-import net.minecraft.world.level.block.LadderBlock;
-import net.minecraft.world.level.block.SoundType;
+import net.minecraft.world.level.block.*;
 import net.minecraft.world.level.block.state.BlockBehaviour;
+import net.minecraft.world.level.block.state.properties.BlockSetType;
 import net.minecraft.world.level.block.state.properties.NoteBlockInstrument;
 import net.minecraft.world.level.material.MapColor;
+import net.minecraft.world.level.material.PushReaction;
 import net.neoforged.neoforge.registries.DeferredBlock;
 import net.neoforged.neoforge.registries.DeferredRegister;
 
@@ -33,6 +33,10 @@ public class BeyondParityBlocks {
     public static final DeferredBlock<FacingPillarBlock> HOLYSTONE_HEADSTONE = register("holystone_headstone", () -> new FacingPillarBlock(Block.Properties.of().mapColor(MapColor.WOOL).instrument(NoteBlockInstrument.BASEDRUM).strength(2.0F, 10.0F).requiresCorrectToolForDrops()));
     public static final DeferredBlock<FacingPillarBlock> HOLYSTONE_KEYSTONE = register("holystone_keystone", () -> new FacingPillarBlock(Block.Properties.of().mapColor(MapColor.WOOL).instrument(NoteBlockInstrument.BASEDRUM).strength(2.0F, 10.0F).requiresCorrectToolForDrops()));
     public static final DeferredBlock<FacingPillarBlock> HOLYSTONE_HIGHLIGHT = register("holystone_highlight", () -> new FacingPillarBlock(Block.Properties.of().mapColor(MapColor.WOOL).instrument(NoteBlockInstrument.BASEDRUM).strength(2.0F, 10.0F).requiresCorrectToolForDrops()));
+
+    public static final DeferredBlock<IronBarsBlock> ZANITE_BARS = register("zanite_bars", () -> new IronBarsBlock(Block.Properties.ofFullCopy(Blocks.IRON_BARS)));
+    public static final DeferredBlock<DoorBlock> ZANITE_DOOR = register("zanite_door", () -> new DoorBlock(BeyondParityBlockSetTypes.ZANITE, Block.Properties.ofFullCopy(Blocks.IRON_DOOR)));
+    public static final DeferredBlock<TrapDoorBlock> ZANITE_TRAPDOOR = register("zanite_trapdoor", () -> new TrapDoorBlock(BeyondParityBlockSetTypes.ZANITE, Block.Properties.ofFullCopy(Blocks.IRON_TRAPDOOR)));
 
     public static final DeferredBlock<Block> SKYROOT_CRAFTING_TABLE = register("skyroot_crafting_table", () -> new SkyrootCraftingTableBlock(Block.Properties.ofFullCopy(Blocks.CRAFTING_TABLE)));
     public static final DeferredBlock<Block> HOLYSTONE_FURNACE = register("holystone_furnace", () -> new HolystoneFurnaceBlock(Block.Properties.ofFullCopy(Blocks.FURNACE)));

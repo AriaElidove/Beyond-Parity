@@ -7,13 +7,20 @@ import com.aetherteam.aether.data.providers.AetherBlockStateProvider;
 import com.aetherteam.beyondparity.block.BeyondParityBlocks;
 import net.minecraft.core.Direction;
 import net.minecraft.data.PackOutput;
+import net.minecraft.data.models.blockstates.Condition;
+import net.minecraft.data.models.blockstates.MultiPartGenerator;
+import net.minecraft.data.models.blockstates.Variant;
+import net.minecraft.data.models.blockstates.VariantProperties;
+import net.minecraft.data.models.model.ModelLocationUtils;
 import net.minecraft.resources.ResourceLocation;
-import net.minecraft.world.level.block.AbstractFurnaceBlock;
-import net.minecraft.world.level.block.Block;
-import net.minecraft.world.level.block.LadderBlock;
+import net.minecraft.world.level.block.*;
+import net.minecraft.world.level.block.state.properties.BlockStateProperties;
+import net.minecraft.world.level.block.state.properties.BooleanProperty;
 import net.neoforged.neoforge.client.model.generators.ConfiguredModel;
 import net.neoforged.neoforge.client.model.generators.ModelFile;
 import net.neoforged.neoforge.common.data.ExistingFileHelper;
+
+import java.util.Map;
 
 public abstract class BeyondParityBlockStateProvider extends AetherBlockStateProvider {
     public BeyondParityBlockStateProvider(PackOutput output, String id, ExistingFileHelper helper) {
@@ -111,5 +118,61 @@ public abstract class BeyondParityBlockStateProvider extends AetherBlockStatePro
             Direction direction = state.getValue(LadderBlock.FACING);
             return ConfiguredModel.builder().modelFile(ladder).rotationY((int) (direction.toYRot() + 180) % 360).build();
         }, LadderBlock.WATERLOGGED);
+    }
+
+    public void bars(IronBarsBlock block) {
+        ResourceLocation texture = this.texture(this.name(block), "construction/");
+
+        ModelFile postEnds = this.models().withExistingParent(this.name(block) + "_post_ends", this.mcLoc("block/iron_bars_post_ends")).texture("edge", texture).texture("particle", texture).renderType(ResourceLocation.withDefaultNamespace("cutout"));
+        ModelFile post = this.models().withExistingParent(this.name(block) + "_post", this.mcLoc("block/iron_bars_post")).texture("bars", texture).texture("particle", texture).renderType(ResourceLocation.withDefaultNamespace("cutout"));
+        ModelFile cap = this.models().withExistingParent(this.name(block) + "_cap", this.mcLoc("block/iron_bars_cap")).texture("edge", texture).texture("bars", texture).texture("particle", texture).renderType(ResourceLocation.withDefaultNamespace("cutout"));
+        ModelFile capAlt = this.models().withExistingParent(this.name(block) + "_cap_alt", this.mcLoc("block/iron_bars_cap_alt")).texture("edge", texture).texture("bars", texture).texture("particle", texture).renderType(ResourceLocation.withDefaultNamespace("cutout"));
+        ModelFile side = this.models().withExistingParent(this.name(block) + "_side", this.mcLoc("block/iron_bars_side")).texture("edge", texture).texture("bars", texture).texture("particle", texture).renderType(ResourceLocation.withDefaultNamespace("cutout"));
+        ModelFile sideAlt = this.models().withExistingParent(this.name(block) + "_side_alt", this.mcLoc("block/iron_bars_side_alt")).texture("edge", texture).texture("bars", texture).texture("particle", texture).renderType(ResourceLocation.withDefaultNamespace("cutout"));
+
+        this.getMultipartBuilder(block)
+                .part().modelFile(postEnds).addModel().end()
+                .part().modelFile(post).addModel()
+                    .condition(BlockStateProperties.NORTH, false)
+                    .condition(BlockStateProperties.EAST, false)
+                    .condition(BlockStateProperties.SOUTH, false)
+                    .condition(BlockStateProperties.WEST, false)
+                .end()
+                .part().modelFile(cap).addModel()
+                    .condition(BlockStateProperties.NORTH, true)
+                    .condition(BlockStateProperties.EAST, false)
+                    .condition(BlockStateProperties.SOUTH, false)
+                    .condition(BlockStateProperties.WEST, false)
+                .end()
+                .part().modelFile(cap).rotationY(90).addModel()
+                    .condition(BlockStateProperties.NORTH, false)
+                    .condition(BlockStateProperties.EAST, true)
+                    .condition(BlockStateProperties.SOUTH, false)
+                    .condition(BlockStateProperties.WEST, false)
+                .end()
+                .part().modelFile(capAlt).addModel()
+                    .condition(BlockStateProperties.NORTH, false)
+                    .condition(BlockStateProperties.EAST, false)
+                    .condition(BlockStateProperties.SOUTH, true)
+                    .condition(BlockStateProperties.WEST, false)
+                .end()
+                .part().modelFile(capAlt).rotationY(90).addModel()
+                    .condition(BlockStateProperties.NORTH, false)
+                    .condition(BlockStateProperties.EAST, false)
+                    .condition(BlockStateProperties.SOUTH, false)
+                    .condition(BlockStateProperties.WEST, true)
+                .end()
+                .part().modelFile(side).addModel()
+                    .condition(BlockStateProperties.NORTH, true)
+                .end()
+                .part().modelFile(side).rotationY(90).addModel()
+                    .condition(BlockStateProperties.EAST, true)
+                .end()
+                .part().modelFile(sideAlt).addModel()
+                    .condition(BlockStateProperties.SOUTH, true)
+                .end()
+                .part().modelFile(sideAlt).rotationY(90).addModel()
+                    .condition(BlockStateProperties.WEST, true)
+                .end();
     }
 }

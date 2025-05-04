@@ -23,5 +23,8 @@ public class BeyondParityBlockStateData extends BeyondParityBlockStateProvider {
         this.skyrootChest(BeyondParityBlocks.SKYROOT_CHEST.get());
         this.skyrootLadder(BeyondParityBlocks.SKYROOT_LADDER.get());
         this.skyrootChest(BeyondParityBlocks.SKYROOT_CHEST_MIMIC.get());
+        this.bars(BeyondParityBlocks.ZANITE_BARS.get());
+        this.doorBlock(BeyondParityBlocks.ZANITE_DOOR.get(), this.texture(this.name(BeyondParityBlocks.ZANITE_DOOR.get()), "construction/", "_bottom"), this.texture(this.name(BeyondParityBlocks.ZANITE_DOOR.get()), "construction/", "_top"));
+        this.trapdoorBlock(BeyondParityBlocks.ZANITE_TRAPDOOR.get(), this.texture(this.name(BeyondParityBlocks.ZANITE_TRAPDOOR.get()), "construction/"), false);
     }
 }

@@ -19,12 +19,14 @@ public class BeyondParityLanguageData extends AetherLanguageProvider {
         this.addBlock(BeyondParityBlocks.HOLYSTONE_HEADSTONE, "Holystone Headstone");
         this.addBlock(BeyondParityBlocks.HOLYSTONE_KEYSTONE, "Holystone Keystone");
         this.addBlock(BeyondParityBlocks.HOLYSTONE_HIGHLIGHT, "Holystone Highlight");
-
         this.addBlock(BeyondParityBlocks.SKYROOT_CRAFTING_TABLE, "Skyroot Crafting Table");
         this.addBlock(BeyondParityBlocks.HOLYSTONE_FURNACE, "Holystone Furnace");
         this.addBlock(BeyondParityBlocks.SKYROOT_CHEST, "Skyroot Chest");
         this.addBlock(BeyondParityBlocks.SKYROOT_LADDER, "Skyroot Ladder");
         this.addBlock(BeyondParityBlocks.SKYROOT_CHEST_MIMIC, "Skyroot Chest Mimic");
+        this.addBlock(BeyondParityBlocks.ZANITE_BARS, "Zanite Bars");
+        this.addBlock(BeyondParityBlocks.ZANITE_DOOR, "Zanite Door");
+        this.addBlock(BeyondParityBlocks.ZANITE_TRAPDOOR, "Zanite Trapdoor");
 
         this.addContainerType(BeyondParityMenuTypes.HOLYSTONE_FURNACE, "Holystone Furnace");
 

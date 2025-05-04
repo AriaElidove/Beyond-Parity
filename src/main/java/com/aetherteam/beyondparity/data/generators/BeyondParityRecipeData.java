@@ -13,6 +13,7 @@ import net.minecraft.data.recipes.RecipeOutput;
 import net.minecraft.data.recipes.ShapedRecipeBuilder;
 import net.minecraft.tags.ItemTags;
 import net.minecraft.world.item.Items;
+import net.minecraft.world.item.crafting.Ingredient;
 import net.minecraft.world.level.block.Blocks;
 
 import java.util.concurrent.CompletableFuture;
@@ -86,5 +87,19 @@ public class BeyondParityRecipeData extends NitrogenRecipeProvider {
         this.stonecuttingRecipe(consumer, RecipeCategory.DECORATIONS, BeyondParityBlocks.HOLYSTONE_HEADSTONE.get(), AetherBlocks.HOLYSTONE_BRICKS.get());
         this.stonecuttingRecipe(consumer, RecipeCategory.DECORATIONS, BeyondParityBlocks.HOLYSTONE_KEYSTONE.get(), AetherBlocks.HOLYSTONE_BRICKS.get());
         this.stonecuttingRecipe(consumer, RecipeCategory.DECORATIONS, BeyondParityBlocks.HOLYSTONE_HIGHLIGHT.get(), AetherBlocks.HOLYSTONE_BRICKS.get());
+
+        ShapedRecipeBuilder.shaped(RecipeCategory.DECORATIONS, BeyondParityBlocks.ZANITE_BARS, 16)
+                .define('#', Ingredient.of(AetherTags.Items.GEMS_ZANITE))
+                .pattern("###")
+                .pattern("###")
+                .unlockedBy("has_zanite_gemstone", has(AetherTags.Items.GEMS_ZANITE))
+                .save(consumer);
+        doorBuilder(BeyondParityBlocks.ZANITE_DOOR.get(), Ingredient.of(AetherTags.Items.GEMS_ZANITE)).unlockedBy("has_zanite_gemstone", has(AetherTags.Items.GEMS_ZANITE)).save(consumer);
+        ShapedRecipeBuilder.shaped(RecipeCategory.REDSTONE, BeyondParityBlocks.ZANITE_TRAPDOOR.get())
+                .define('#', Ingredient.of(AetherTags.Items.GEMS_ZANITE))
+                .pattern("##")
+                .pattern("##")
+                .unlockedBy("has_zanite_gemstone", has(AetherTags.Items.GEMS_ZANITE))
+                .save(consumer);
     }
 }

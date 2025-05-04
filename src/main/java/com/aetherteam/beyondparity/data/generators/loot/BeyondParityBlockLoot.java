@@ -1,5 +1,6 @@
 package com.aetherteam.beyondparity.data.generators.loot;
 
+import com.aetherteam.aether.block.AetherBlocks;
 import com.aetherteam.beyondparity.block.BeyondParityBlocks;
 import com.aetherteam.nitrogen.data.providers.NitrogenBlockLootSubProvider;
 import net.minecraft.core.HolderLookup;
@@ -27,6 +28,9 @@ public class BeyondParityBlockLoot extends NitrogenBlockLootSubProvider {
         this.dropSelf(BeyondParityBlocks.HOLYSTONE_FURNACE.get());
         this.dropSelf(BeyondParityBlocks.SKYROOT_CHEST.get());
         this.dropSelf(BeyondParityBlocks.SKYROOT_LADDER.get());
+        this.dropSelf(BeyondParityBlocks.ZANITE_BARS.get());
+        this.add(BeyondParityBlocks.ZANITE_DOOR.get(), this.createDoorTable(BeyondParityBlocks.ZANITE_DOOR.get()));
+        this.dropSelf(BeyondParityBlocks.ZANITE_TRAPDOOR.get());
     }
 
     @Override

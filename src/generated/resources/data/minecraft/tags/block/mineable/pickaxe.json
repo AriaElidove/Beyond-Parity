@@ -3,6 +3,9 @@
     "aether_beyond_parity:holystone_furnace",
     "aether_beyond_parity:holystone_headstone",
     "aether_beyond_parity:holystone_keystone",
-    "aether_beyond_parity:holystone_highlight"
+    "aether_beyond_parity:holystone_highlight",
+    "aether_beyond_parity:zanite_door",
+    "aether_beyond_parity:zanite_trapdoor",
+    "aether_beyond_parity:zanite_bars"
   ]
 }

@@ -36,11 +36,18 @@ public class BeyondParityBlockTagData extends BlockTagsProvider {
         // Vanilla
         this.tag(BlockTags.CLIMBABLE).add(
                 BeyondParityBlocks.SKYROOT_LADDER.get());
+        this.tag(BlockTags.DOORS).add(
+                BeyondParityBlocks.ZANITE_DOOR.get());
+        this.tag(BlockTags.TRAPDOORS).add(
+                BeyondParityBlocks.ZANITE_TRAPDOOR.get());
         this.tag(BlockTags.MINEABLE_WITH_PICKAXE).add(
                 BeyondParityBlocks.HOLYSTONE_FURNACE.get(),
                 BeyondParityBlocks.HOLYSTONE_HEADSTONE.get(),
                 BeyondParityBlocks.HOLYSTONE_KEYSTONE.get(),
-                BeyondParityBlocks.HOLYSTONE_HIGHLIGHT.get());
+                BeyondParityBlocks.HOLYSTONE_HIGHLIGHT.get(),
+                BeyondParityBlocks.ZANITE_DOOR.get(),
+                BeyondParityBlocks.ZANITE_TRAPDOOR.get(),
+                BeyondParityBlocks.ZANITE_BARS.get());
         this.tag(BlockTags.MINEABLE_WITH_AXE).add(
                 BeyondParityBlocks.SKYROOT_CHEST.get(),
                 BeyondParityBlocks.SKYROOT_CRAFTING_TABLE.get(),
