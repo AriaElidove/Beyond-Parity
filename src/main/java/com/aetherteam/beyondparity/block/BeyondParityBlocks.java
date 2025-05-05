@@ -3,6 +3,7 @@ package com.aetherteam.beyondparity.block;
 import com.aetherteam.aether.block.miscellaneous.FacingPillarBlock;
 import com.aetherteam.beyondparity.BeyondParity;
 import com.aetherteam.beyondparity.block.dungeon.SkyrootChestMimicBlock;
+import com.aetherteam.beyondparity.block.natural.EnchantedGrassBlock;
 import com.aetherteam.beyondparity.block.utility.HolystoneFurnaceBlock;
 import com.aetherteam.beyondparity.block.utility.SkyrootChestBlock;
 import com.aetherteam.beyondparity.block.utility.SkyrootCraftingTableBlock;
@@ -29,6 +30,8 @@ import java.util.function.Supplier;
 
 public class BeyondParityBlocks {
     public static final DeferredRegister.Blocks BLOCKS = DeferredRegister.createBlocks(BeyondParity.MODID);
+
+    public static final DeferredBlock<Block> ENCHANTED_GRASS_BLOCK = register("enchanted_grass_block", () -> new EnchantedGrassBlock(Block.Properties.of().mapColor(MapColor.GOLD).randomTicks().strength(0.2F).sound(SoundType.GRASS)));
 
     public static final DeferredBlock<FacingPillarBlock> HOLYSTONE_HEADSTONE = register("holystone_headstone", () -> new FacingPillarBlock(Block.Properties.of().mapColor(MapColor.WOOL).instrument(NoteBlockInstrument.BASEDRUM).strength(2.0F, 10.0F).requiresCorrectToolForDrops()));
     public static final DeferredBlock<FacingPillarBlock> HOLYSTONE_KEYSTONE = register("holystone_keystone", () -> new FacingPillarBlock(Block.Properties.of().mapColor(MapColor.WOOL).instrument(NoteBlockInstrument.BASEDRUM).strength(2.0F, 10.0F).requiresCorrectToolForDrops()));

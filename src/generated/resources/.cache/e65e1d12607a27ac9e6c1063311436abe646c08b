@@ -1,10 +1,20 @@
-// 1.21.1	2025-05-04T20:20:34.8965738	Tags for minecraft:block mod id aether_beyond_parity
+// 1.21.1	2025-05-05T11:47:09.0833142	Tags for minecraft:block mod id aether_beyond_parity
+5bc6eb4b53144926629c5f0252ef3c4ea24e4675 data/aether/tags/block/enchanted_grass.json
 1f3a1568ee5bfbda8961d8e7723c16dc2308e5fe data/aether/tags/block/non_tunnel_replaceable.json
 7f6fe777208e82b5022a4a4a4ece8d115cb26e44 data/aether/tags/block/treated_as_aether_block.json
+5bc6eb4b53144926629c5f0252ef3c4ea24e4675 data/aether/tags/block/treated_as_vanilla_block.json
 02f6f88021a0ad764cc79475471a52a0ea92bf4f data/c/tags/block/chests/wooden.json
+5bc6eb4b53144926629c5f0252ef3c4ea24e4675 data/minecraft/tags/block/bamboo_plantable_on.json
 cb2aa3d458c2f5e7317d31ef19d4b22d1ecbbbff data/minecraft/tags/block/climbable.json
+5bc6eb4b53144926629c5f0252ef3c4ea24e4675 data/minecraft/tags/block/convertable_to_mud.json
+5bc6eb4b53144926629c5f0252ef3c4ea24e4675 data/minecraft/tags/block/dirt.json
 63d76fdf56806f52abaecff40f43fdbca5c14d33 data/minecraft/tags/block/doors.json
+5bc6eb4b53144926629c5f0252ef3c4ea24e4675 data/minecraft/tags/block/enderman_holdable.json
 de75c781155ea7aca9cb45b68cd814b489fd8a43 data/minecraft/tags/block/mineable/axe.json
 182dd2ded1a3a32f7521e2149214acddab184b63 data/minecraft/tags/block/mineable/pickaxe.json
+5bc6eb4b53144926629c5f0252ef3c4ea24e4675 data/minecraft/tags/block/mineable/shovel.json
 002848d2f72eb230b076162ff066a51233dc74a7 data/minecraft/tags/block/pressure_plates.json
+5bc6eb4b53144926629c5f0252ef3c4ea24e4675 data/minecraft/tags/block/sculk_replaceable.json
+5bc6eb4b53144926629c5f0252ef3c4ea24e4675 data/minecraft/tags/block/sniffer_diggable_block.json
 1c64beea5a456380c03db18384a539510bf9dcc2 data/minecraft/tags/block/trapdoors.json
+5bc6eb4b53144926629c5f0252ef3c4ea24e4675 data/minecraft/tags/block/valid_spawn.json

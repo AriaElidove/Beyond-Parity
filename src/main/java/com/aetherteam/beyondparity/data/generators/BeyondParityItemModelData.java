@@ -17,6 +17,7 @@ public class BeyondParityItemModelData extends NitrogenItemModelProvider {
     protected void registerModels() {
         this.eggItem(BeyondParityItems.SKYROOT_CHEST_MIMIC_SPAWN_EGG.get());
 
+        this.itemBlock(BeyondParityBlocks.ENCHANTED_GRASS_BLOCK.get());
         this.itemBlock(BeyondParityBlocks.HOLYSTONE_HEADSTONE.get());
         this.itemBlock(BeyondParityBlocks.HOLYSTONE_KEYSTONE.get());
         this.itemBlock(BeyondParityBlocks.HOLYSTONE_HIGHLIGHT.get());

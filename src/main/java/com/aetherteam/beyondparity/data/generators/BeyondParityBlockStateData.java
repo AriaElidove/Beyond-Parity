@@ -7,6 +7,7 @@ import com.aetherteam.beyondparity.block.BeyondParityBlocks;
 import com.aetherteam.beyondparity.data.providers.BeyondParityBlockStateProvider;
 import net.minecraft.data.PackOutput;
 import net.minecraft.resources.ResourceLocation;
+import net.minecraft.world.level.block.Blocks;
 import net.neoforged.neoforge.common.data.ExistingFileHelper;
 
 public class BeyondParityBlockStateData extends BeyondParityBlockStateProvider {
@@ -16,6 +17,7 @@ public class BeyondParityBlockStateData extends BeyondParityBlockStateProvider {
 
     @Override
     public void registerStatesAndModels() {
+        this.enchantedVanillaGrass(BeyondParityBlocks.ENCHANTED_GRASS_BLOCK.get(), Blocks.GRASS_BLOCK, Blocks.DIRT);
         this.holystonePillar(BeyondParityBlocks.HOLYSTONE_HEADSTONE.get());
         this.holystonePillar(BeyondParityBlocks.HOLYSTONE_KEYSTONE.get());
         this.holystonePillar(BeyondParityBlocks.HOLYSTONE_HIGHLIGHT.get());

@@ -1,0 +1,9 @@
+{
+  "type": "aether:ambrosium_enchanting",
+  "ingredient": {
+    "block": "minecraft:grass_block"
+  },
+  "result": {
+    "block": "aether_beyond_parity:enchanted_grass_block"
+  }
+}

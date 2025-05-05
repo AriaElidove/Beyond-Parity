@@ -21,6 +21,10 @@ public class BeyondParityBlockTagData extends BlockTagsProvider {
     @Override
     public void addTags(HolderLookup.Provider provider) {
         // Aether
+        this.tag(AetherTags.Blocks.TREATED_AS_VANILLA_BLOCK).add(
+                BeyondParityBlocks.ENCHANTED_GRASS_BLOCK.get());
+        this.tag(AetherTags.Blocks.ENCHANTED_GRASS).add(
+                BeyondParityBlocks.ENCHANTED_GRASS_BLOCK.get());
         this.tag(AetherTags.Blocks.NON_BRONZE_DUNGEON_REPLACEABLE).add(
                 BeyondParityBlocks.SKYROOT_CHEST_MIMIC.get()
         );
@@ -34,6 +38,14 @@ public class BeyondParityBlockTagData extends BlockTagsProvider {
                 BeyondParityBlocks.SKYROOT_LADDER.get());
 
         // Vanilla
+        this.tag(BlockTags.DIRT).add(
+                BeyondParityBlocks.ENCHANTED_GRASS_BLOCK.get());
+        this.tag(BlockTags.ENDERMAN_HOLDABLE).add(
+                BeyondParityBlocks.ENCHANTED_GRASS_BLOCK.get());
+        this.tag(BlockTags.VALID_SPAWN).add(
+                BeyondParityBlocks.ENCHANTED_GRASS_BLOCK.get());
+        this.tag(BlockTags.BAMBOO_PLANTABLE_ON).add(
+                BeyondParityBlocks.ENCHANTED_GRASS_BLOCK.get());
         this.tag(BlockTags.CLIMBABLE).add(
                 BeyondParityBlocks.SKYROOT_LADDER.get());
         this.tag(BlockTags.DOORS).add(
@@ -51,12 +63,20 @@ public class BeyondParityBlockTagData extends BlockTagsProvider {
                 BeyondParityBlocks.ZANITE_TRAPDOOR.get(),
                 BeyondParityBlocks.ZANITE_BARS.get(),
                 BeyondParityBlocks.ZANITE_PRESSURE_PLATE.get());
+        this.tag(BlockTags.MINEABLE_WITH_SHOVEL).add(
+                BeyondParityBlocks.ENCHANTED_GRASS_BLOCK.get());
         this.tag(BlockTags.MINEABLE_WITH_AXE).add(
                 BeyondParityBlocks.SKYROOT_CHEST.get(),
                 BeyondParityBlocks.SKYROOT_TRAPPED_CHEST.get(),
                 BeyondParityBlocks.SKYROOT_CRAFTING_TABLE.get(),
                 BeyondParityBlocks.SKYROOT_LADDER.get(),
                 BeyondParityBlocks.SKYROOT_CHEST_MIMIC.get());
+        this.tag(BlockTags.CONVERTABLE_TO_MUD).add(
+                BeyondParityBlocks.ENCHANTED_GRASS_BLOCK.get());
+        this.tag(BlockTags.SCULK_REPLACEABLE).add(
+                BeyondParityBlocks.ENCHANTED_GRASS_BLOCK.get());
+        this.tag(BlockTags.SNIFFER_DIGGABLE_BLOCK).add(
+                BeyondParityBlocks.ENCHANTED_GRASS_BLOCK.get());
 
         // Forge
         this.tag(Tags.Blocks.CHESTS_WOODEN).add(BeyondParityBlocks.SKYROOT_CHEST.get());

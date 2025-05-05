@@ -1,31 +1,39 @@
 package com.aetherteam.beyondparity.data.providers;
 
 import com.aetherteam.aether.Aether;
+import com.aetherteam.aether.block.AetherBlockStateProperties;
 import com.aetherteam.aether.block.AetherBlocks;
 import com.aetherteam.aether.block.miscellaneous.FacingPillarBlock;
 import com.aetherteam.aether.data.providers.AetherBlockStateProvider;
 import com.aetherteam.beyondparity.block.BeyondParityBlocks;
 import net.minecraft.core.Direction;
 import net.minecraft.data.PackOutput;
-import net.minecraft.data.models.blockstates.Condition;
-import net.minecraft.data.models.blockstates.MultiPartGenerator;
-import net.minecraft.data.models.blockstates.Variant;
-import net.minecraft.data.models.blockstates.VariantProperties;
-import net.minecraft.data.models.model.ModelLocationUtils;
 import net.minecraft.resources.ResourceLocation;
 import net.minecraft.world.level.block.*;
 import net.minecraft.world.level.block.state.properties.BlockStateProperties;
-import net.minecraft.world.level.block.state.properties.BooleanProperty;
 import net.neoforged.neoforge.client.model.generators.ConfiguredModel;
 import net.neoforged.neoforge.client.model.generators.ModelFile;
 import net.neoforged.neoforge.client.model.generators.VariantBlockStateBuilder;
 import net.neoforged.neoforge.common.data.ExistingFileHelper;
 
-import java.util.Map;
-
 public abstract class BeyondParityBlockStateProvider extends AetherBlockStateProvider {
     public BeyondParityBlockStateProvider(PackOutput output, String id, ExistingFileHelper helper) {
         super(output, id, helper);
+    }
+
+    public void enchantedVanillaGrass(Block block, Block grassBlock, Block dirtBlock) {
+        ModelFile grass = this.cubeBottomTop(this.name(block),
+                this.extend(this.texture(this.name(block), "natural/"), "_side"),
+                this.mcLoc("block/" + this.name(dirtBlock)),
+                this.extend(this.texture(this.name(block), "natural/"), "_top"));
+        ModelFile grassSnowed = this.cubeBottomTop(this.name(block) + "_snow",
+                this.extend(this.mcLoc("block/" + this.name(grassBlock)), "_snow"),
+                this.mcLoc("block/" + this.name(dirtBlock)),
+                this.extend(this.texture(this.name(block), "natural/"), "_top"));
+        this.getVariantBuilder(block).forAllStatesExcept(state -> {
+            boolean snowy = state.getValue(SnowyDirtBlock.SNOWY);
+            return ConfiguredModel.allYRotations(snowy ? grassSnowed : grass, 0, false);
+        }, AetherBlockStateProperties.DOUBLE_DROPS);
     }
 
     public void skyrootCraftingTable(Block block, Block baseBlock, String location, String modid) {

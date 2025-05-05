@@ -1,4 +1,4 @@
-// 1.21.1	2025-05-04T20:20:34.8990912	Recipes
+// 1.21.1	2025-05-05T11:47:09.0872836	Recipes
 76e56d6e163d956258a990269c7e4e27a104e109 data/aether_beyond_parity/advancement/recipes/building_blocks/holystone_headstone.json
 7f4ce0642c75b70c0168b797979c37475fbbcb19 data/aether_beyond_parity/advancement/recipes/building_blocks/holystone_highlight.json
 bd0c25f6b58902bc87f9943303e5c5a227e20055 data/aether_beyond_parity/advancement/recipes/building_blocks/holystone_keystone.json
@@ -19,6 +19,7 @@ ee450c0af5581e3cc1357c9feb5fec5a7c0fb559 data/aether_beyond_parity/advancement/r
 14b8113b537e9ac6de47e1685af397e45f0d4009 data/aether_beyond_parity/advancement/recipes/redstone/zanite_door.json
 b5bab11d0b04d57c40e3bbe71842a5f82e3eddb1 data/aether_beyond_parity/advancement/recipes/redstone/zanite_pressure_plate.json
 4d6c1eeeef095928fdab39649f34f15989b8255a data/aether_beyond_parity/advancement/recipes/redstone/zanite_trapdoor.json
+eb95ad813854db95943b381224053eaedff23311 data/aether_beyond_parity/recipe/ambrosium_enchant_grass_to_enchanted_grass.json
 587993c134a066778492a927100aafc7421014a4 data/aether_beyond_parity/recipe/holystone_blast_furnace.json
 5be40941b774be041c019c0b5ba3379435532582 data/aether_beyond_parity/recipe/holystone_furnace.json
 7768bb3cc00437be9fc226c7b934c77ea23ddae4 data/aether_beyond_parity/recipe/holystone_headstone.json

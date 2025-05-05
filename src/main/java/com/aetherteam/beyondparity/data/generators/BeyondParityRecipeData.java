@@ -2,6 +2,7 @@ package com.aetherteam.beyondparity.data.generators;
 
 import com.aetherteam.aether.AetherTags;
 import com.aetherteam.aether.block.AetherBlocks;
+import com.aetherteam.aether.data.providers.AetherRecipeProvider;
 import com.aetherteam.beyondparity.BeyondParity;
 import com.aetherteam.beyondparity.BeyondParityTags;
 import com.aetherteam.beyondparity.block.BeyondParityBlocks;
@@ -19,7 +20,7 @@ import net.minecraft.world.level.block.Blocks;
 
 import java.util.concurrent.CompletableFuture;
 
-public class BeyondParityRecipeData extends NitrogenRecipeProvider {
+public class BeyondParityRecipeData extends AetherRecipeProvider {
     public BeyondParityRecipeData(PackOutput output, CompletableFuture<HolderLookup.Provider> lookupProvider) {
         super(output, lookupProvider, BeyondParity.MODID);
     }
@@ -112,5 +113,7 @@ public class BeyondParityRecipeData extends NitrogenRecipeProvider {
                 .pattern("##")
                 .unlockedBy("has_zanite_gemstone", has(AetherTags.Items.GEMS_ZANITE))
                 .save(consumer);
+
+        this.ambrosiumEnchanting(BeyondParityBlocks.ENCHANTED_GRASS_BLOCK.get(), Blocks.GRASS_BLOCK).save(consumer, this.name("ambrosium_enchant_grass_to_enchanted_grass"));
     }
 }
