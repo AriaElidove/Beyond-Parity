@@ -1,22 +1,22 @@
 package com.aetherteam.beyondparity.block;
 
-import com.aetherteam.aether.block.AetherWoodTypes;
 import com.aetherteam.aether.block.miscellaneous.FacingPillarBlock;
 import com.aetherteam.beyondparity.BeyondParity;
 import com.aetherteam.beyondparity.block.dungeon.SkyrootChestMimicBlock;
 import com.aetherteam.beyondparity.block.utility.HolystoneFurnaceBlock;
 import com.aetherteam.beyondparity.block.utility.SkyrootChestBlock;
 import com.aetherteam.beyondparity.block.utility.SkyrootCraftingTableBlock;
+import com.aetherteam.beyondparity.block.utility.SkyrootTrappedChestBlock;
 import com.aetherteam.beyondparity.blockentity.BeyondParityBlockEntityTypes;
 import com.aetherteam.beyondparity.blockentity.SkyrootChestBlockEntity;
 import com.aetherteam.beyondparity.blockentity.SkyrootChestMimicBlockEntity;
+import com.aetherteam.beyondparity.blockentity.SkyrootTrappedChestBlockEntity;
 import com.aetherteam.beyondparity.item.BeyondParityItems;
 import com.aetherteam.nitrogen.item.block.EntityBlockItem;
 import net.minecraft.world.item.BlockItem;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.level.block.*;
 import net.minecraft.world.level.block.state.BlockBehaviour;
-import net.minecraft.world.level.block.state.properties.BlockSetType;
 import net.minecraft.world.level.block.state.properties.NoteBlockInstrument;
 import net.minecraft.world.level.material.MapColor;
 import net.minecraft.world.level.material.PushReaction;
@@ -42,6 +42,7 @@ public class BeyondParityBlocks {
     public static final DeferredBlock<Block> SKYROOT_CRAFTING_TABLE = register("skyroot_crafting_table", () -> new SkyrootCraftingTableBlock(Block.Properties.ofFullCopy(Blocks.CRAFTING_TABLE)));
     public static final DeferredBlock<Block> HOLYSTONE_FURNACE = register("holystone_furnace", () -> new HolystoneFurnaceBlock(Block.Properties.ofFullCopy(Blocks.FURNACE)));
     public static final DeferredBlock<Block> SKYROOT_CHEST = register("skyroot_chest", () -> new SkyrootChestBlock(Block.Properties.ofFullCopy(Blocks.CHEST), BeyondParityBlockEntityTypes.SKYROOT_CHEST::get));
+    public static final DeferredBlock<Block> SKYROOT_TRAPPED_CHEST = register("skyroot_trapped_chest", () -> new SkyrootTrappedChestBlock(Block.Properties.ofFullCopy(Blocks.TRAPPED_CHEST), BeyondParityBlockEntityTypes.SKYROOT_TRAPPED_CHEST::get));
     public static final DeferredBlock<LadderBlock> SKYROOT_LADDER = register("skyroot_ladder", () -> new LadderBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.LADDER).strength(0.4F).sound(SoundType.LADDER).noOcclusion()));
 
     public static final DeferredBlock<Block> SKYROOT_CHEST_MIMIC = register("skyroot_chest_mimic", () -> new SkyrootChestMimicBlock(Block.Properties.ofFullCopy(SKYROOT_CHEST.get()).noLootTable()));
@@ -61,7 +62,9 @@ public class BeyondParityBlocks {
             T block = Objects.requireNonNull(deferredBlock.get());
             if (block == SKYROOT_CHEST.get()) {
                 return new EntityBlockItem(block, SkyrootChestBlockEntity::new, new Item.Properties());
-            }else if (block == SKYROOT_CHEST_MIMIC.get()) {
+            } else if (block == SKYROOT_TRAPPED_CHEST.get()) {
+                return new EntityBlockItem(block, SkyrootTrappedChestBlockEntity::new, new Item.Properties());
+            } else if (block == SKYROOT_CHEST_MIMIC.get()) {
                 return new EntityBlockItem(block, SkyrootChestMimicBlockEntity::new, new Item.Properties());
             } else {
                 return new BlockItem(block, new Item.Properties());

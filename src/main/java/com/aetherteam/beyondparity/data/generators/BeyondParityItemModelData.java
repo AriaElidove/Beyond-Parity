@@ -23,6 +23,7 @@ public class BeyondParityItemModelData extends NitrogenItemModelProvider {
         this.itemBlock(BeyondParityBlocks.SKYROOT_CRAFTING_TABLE.get());
         this.itemBlock(BeyondParityBlocks.HOLYSTONE_FURNACE.get());
         this.lookalikeBlock(BeyondParityBlocks.SKYROOT_CHEST.get(), this.mcLoc("item/chest"));
+        this.lookalikeBlock(BeyondParityBlocks.SKYROOT_TRAPPED_CHEST.get(), this.mcLoc("item/chest"));
         this.itemBlockFlat(BeyondParityBlocks.SKYROOT_LADDER.get(), "construction/");
         this.lookalikeBlock(BeyondParityBlocks.SKYROOT_CHEST_MIMIC.get(), this.mcLoc("item/chest"));
         this.itemBlockFlat(BeyondParityBlocks.ZANITE_BARS.get(), "construction/");

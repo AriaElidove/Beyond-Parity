@@ -16,6 +16,9 @@ public class BeyondParityBlockEntityTypes {
     public static final DeferredHolder<BlockEntityType<?>, BlockEntityType<SkyrootChestBlockEntity>> SKYROOT_CHEST = BLOCK_ENTITY_TYPES.register("skyroot_chest", () ->
             BlockEntityType.Builder.of(SkyrootChestBlockEntity::new, BeyondParityBlocks.SKYROOT_CHEST.get()).build(null));
 
+    public static final DeferredHolder<BlockEntityType<?>, BlockEntityType<SkyrootTrappedChestBlockEntity>> SKYROOT_TRAPPED_CHEST = BLOCK_ENTITY_TYPES.register("skyroot_trapped_chest", () ->
+            BlockEntityType.Builder.of(SkyrootTrappedChestBlockEntity::new, BeyondParityBlocks.SKYROOT_TRAPPED_CHEST.get()).build(null));
+
     public static final DeferredHolder<BlockEntityType<?>, BlockEntityType<SkyrootChestMimicBlockEntity>> SKYROOT_CHEST_MIMIC = BLOCK_ENTITY_TYPES.register("skyroot_chest_mimic", () ->
             BlockEntityType.Builder.of(SkyrootChestMimicBlockEntity::new, BeyondParityBlocks.SKYROOT_CHEST_MIMIC.get()).build(null));
 }

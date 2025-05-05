@@ -19,6 +19,7 @@ public class BeyondParityRenderers {
     public static void registerEntityRenderers(EntityRenderersEvent.RegisterRenderers event) {
         event.registerBlockEntityRenderer(BeyondParityBlockEntityTypes.SKYROOT_CHEST.get(), SkyrootChestRenderer::new);
         event.registerBlockEntityRenderer(BeyondParityBlockEntityTypes.SKYROOT_CHEST_MIMIC.get(), SkyrootChestMimicRenderer::new);
+        event.registerBlockEntityRenderer(BeyondParityBlockEntityTypes.SKYROOT_TRAPPED_CHEST.get(), SkyrootChestRenderer::new);
 
         event.registerEntityRenderer(BeyondParityEntityTypes.SKYROOT_MIMIC.get(), SkyrootMimicRenderer::new);
     }

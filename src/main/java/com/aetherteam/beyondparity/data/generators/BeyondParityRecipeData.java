@@ -11,6 +11,7 @@ import net.minecraft.data.PackOutput;
 import net.minecraft.data.recipes.RecipeCategory;
 import net.minecraft.data.recipes.RecipeOutput;
 import net.minecraft.data.recipes.ShapedRecipeBuilder;
+import net.minecraft.data.recipes.ShapelessRecipeBuilder;
 import net.minecraft.tags.ItemTags;
 import net.minecraft.world.item.Items;
 import net.minecraft.world.item.crafting.Ingredient;
@@ -70,6 +71,11 @@ public class BeyondParityRecipeData extends NitrogenRecipeProvider {
                 .pattern("# #")
                 .pattern("###")
                 .unlockedBy(getHasName(BeyondParityBlocks.SKYROOT_CHEST.get()), has(AetherTags.Items.PLANKS_CRAFTING))
+                .save(consumer);
+        ShapelessRecipeBuilder.shapeless(RecipeCategory.REDSTONE, BeyondParityBlocks.SKYROOT_TRAPPED_CHEST.get())
+                .requires(BeyondParityBlocks.SKYROOT_CHEST.get())
+                .requires(Blocks.TRIPWIRE_HOOK)
+                .unlockedBy("has_tripwire_hook", has(Blocks.TRIPWIRE_HOOK))
                 .save(consumer);
 
         ShapedRecipeBuilder.shaped(RecipeCategory.DECORATIONS, BeyondParityBlocks.SKYROOT_LADDER.get(), 3)

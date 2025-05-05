@@ -22,6 +22,7 @@ public class BeyondParityBlockStateData extends BeyondParityBlockStateProvider {
         this.skyrootCraftingTable(BeyondParityBlocks.SKYROOT_CRAFTING_TABLE.get(), AetherBlocks.SKYROOT_PLANKS.get(), "construction/", Aether.MODID);
         this.furnace(BeyondParityBlocks.HOLYSTONE_FURNACE.get());
         this.skyrootChest(BeyondParityBlocks.SKYROOT_CHEST.get());
+        this.skyrootChest(BeyondParityBlocks.SKYROOT_TRAPPED_CHEST.get());
         this.skyrootLadder(BeyondParityBlocks.SKYROOT_LADDER.get());
         this.skyrootChest(BeyondParityBlocks.SKYROOT_CHEST_MIMIC.get());
         this.bars(BeyondParityBlocks.ZANITE_BARS.get());

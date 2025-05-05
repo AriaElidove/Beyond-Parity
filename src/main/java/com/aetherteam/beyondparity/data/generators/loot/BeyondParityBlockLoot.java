@@ -25,8 +25,9 @@ public class BeyondParityBlockLoot extends NitrogenBlockLootSubProvider {
         this.dropSelf(BeyondParityBlocks.HOLYSTONE_KEYSTONE.get());
         this.dropSelf(BeyondParityBlocks.HOLYSTONE_HIGHLIGHT.get());
         this.dropSelf(BeyondParityBlocks.SKYROOT_CRAFTING_TABLE.get());
-        this.dropSelf(BeyondParityBlocks.HOLYSTONE_FURNACE.get());
-        this.dropSelf(BeyondParityBlocks.SKYROOT_CHEST.get());
+        this.add(BeyondParityBlocks.HOLYSTONE_FURNACE.get(), this::createNameableBlockEntityTable);
+        this.add(BeyondParityBlocks.SKYROOT_CHEST.get(), this::createNameableBlockEntityTable);
+        this.add(BeyondParityBlocks.SKYROOT_TRAPPED_CHEST.get(), this::createNameableBlockEntityTable);
         this.dropSelf(BeyondParityBlocks.SKYROOT_LADDER.get());
         this.dropSelf(BeyondParityBlocks.ZANITE_BARS.get());
         this.add(BeyondParityBlocks.ZANITE_DOOR.get(), this.createDoorTable(BeyondParityBlocks.ZANITE_DOOR.get()));

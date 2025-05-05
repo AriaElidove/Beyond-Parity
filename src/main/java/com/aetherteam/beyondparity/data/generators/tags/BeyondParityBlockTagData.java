@@ -53,6 +53,7 @@ public class BeyondParityBlockTagData extends BlockTagsProvider {
                 BeyondParityBlocks.ZANITE_PRESSURE_PLATE.get());
         this.tag(BlockTags.MINEABLE_WITH_AXE).add(
                 BeyondParityBlocks.SKYROOT_CHEST.get(),
+                BeyondParityBlocks.SKYROOT_TRAPPED_CHEST.get(),
                 BeyondParityBlocks.SKYROOT_CRAFTING_TABLE.get(),
                 BeyondParityBlocks.SKYROOT_LADDER.get(),
                 BeyondParityBlocks.SKYROOT_CHEST_MIMIC.get());

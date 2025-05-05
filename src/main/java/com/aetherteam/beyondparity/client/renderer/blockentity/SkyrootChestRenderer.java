@@ -1,5 +1,6 @@
 package com.aetherteam.beyondparity.client.renderer.blockentity;
 
+import com.aetherteam.beyondparity.blockentity.SkyrootTrappedChestBlockEntity;
 import com.aetherteam.beyondparity.client.BeyondParityAtlases;
 import net.minecraft.client.renderer.blockentity.BlockEntityRendererProvider;
 import net.minecraft.client.renderer.blockentity.ChestRenderer;
@@ -15,10 +16,18 @@ public class SkyrootChestRenderer<T extends BlockEntity & LidBlockEntity> extend
 
 	@Override
 	protected Material getMaterial(T blockEntity, ChestType chestType) {
-		return switch (chestType) {
-			case LEFT -> BeyondParityAtlases.SKYROOT_CHEST_LEFT_MATERIAL;
-			case RIGHT -> BeyondParityAtlases.SKYROOT_CHEST_RIGHT_MATERIAL;
-			case SINGLE -> BeyondParityAtlases.SKYROOT_CHEST_MATERIAL;
-		};
+		if (blockEntity instanceof SkyrootTrappedChestBlockEntity) {
+			return switch (chestType) {
+				case LEFT -> BeyondParityAtlases.SKYROOT_TRAPPED_CHEST_LEFT_MATERIAL;
+				case RIGHT -> BeyondParityAtlases.SKYROOT_TRAPPED_CHEST_RIGHT_MATERIAL;
+				case SINGLE -> BeyondParityAtlases.SKYROOT_TRAPPED_CHEST_MATERIAL;
+			};
+		} else {
+			return switch (chestType) {
+				case LEFT -> BeyondParityAtlases.SKYROOT_CHEST_LEFT_MATERIAL;
+				case RIGHT -> BeyondParityAtlases.SKYROOT_CHEST_RIGHT_MATERIAL;
+				case SINGLE -> BeyondParityAtlases.SKYROOT_CHEST_MATERIAL;
+			};
+		}
 	}
 }

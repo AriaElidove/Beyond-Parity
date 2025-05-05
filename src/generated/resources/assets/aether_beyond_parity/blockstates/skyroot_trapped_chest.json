@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "facing=east": {
+      "model": "aether_beyond_parity:block/skyroot_trapped_chest"
+    },
+    "facing=north": {
+      "model": "aether_beyond_parity:block/skyroot_trapped_chest"
+    },
+    "facing=south": {
+      "model": "aether_beyond_parity:block/skyroot_trapped_chest"
+    },
+    "facing=west": {
+      "model": "aether_beyond_parity:block/skyroot_trapped_chest"
+    }
+  }
+}

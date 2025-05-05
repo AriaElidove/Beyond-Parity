@@ -1,4 +1,4 @@
-// 1.21.1	2025-05-04T11:19:56.6414713	Item Models: aether_beyond_parity
+// 1.21.1	2025-05-04T20:20:34.9000886	Item Models: aether_beyond_parity
 2b860918ccac49e38d651ed3825728aef021db05 assets/aether_beyond_parity/models/item/holystone_furnace.json
 539998473fb1070abda6da9b9e204510794f7753 assets/aether_beyond_parity/models/item/holystone_headstone.json
 10cb60dd20196ce4fa93123a219b89f232a58aca assets/aether_beyond_parity/models/item/holystone_highlight.json
@@ -8,6 +8,7 @@ f6caba399494a58683561699d72ad1cc86e3d339 assets/aether_beyond_parity/models/item
 63ec6c618a3a23eab4cab9c52d7d3250de9b516e assets/aether_beyond_parity/models/item/skyroot_chest_mimic_spawn_egg.json
 3fd0df27d455a56f588350b0ffdc62ef1f73e267 assets/aether_beyond_parity/models/item/skyroot_crafting_table.json
 25abce36d2771a400847fb2d66b9228cdbca9217 assets/aether_beyond_parity/models/item/skyroot_ladder.json
+f6caba399494a58683561699d72ad1cc86e3d339 assets/aether_beyond_parity/models/item/skyroot_trapped_chest.json
 18311b2b54161bc979ff8513ebb143b79991e109 assets/aether_beyond_parity/models/item/zanite_bars.json
 92f2430cd8678cf0d2f384b9656ac5ff102effe8 assets/aether_beyond_parity/models/item/zanite_door.json
 24882425179e76dd2fad609223ea8cfa7f70d5a9 assets/aether_beyond_parity/models/item/zanite_pressure_plate.json
