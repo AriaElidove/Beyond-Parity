@@ -93,6 +93,7 @@ repositories {
     maven { url = "https://maven.su5ed.dev/releases" }
     maven { url = "https://maven.architectury.dev/" }
     maven { url = "https://packages.aether-mod.net/The-Aether" }
+    maven { url = "https://packages.aether-mod.net/Nitrogen" }
 }
 
 var generateModMetadata = tasks.register("generateModMetadata", ProcessResources) {
