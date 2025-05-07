@@ -17,10 +17,10 @@ public class BeyondParityCreativeTabs {
             event.insertAfter(new ItemStack(BeyondParityBlocks.CHISELED_HOLYSTONE_BRICKS.get()), new ItemStack(BeyondParityBlocks.HOLYSTONE_HEADSTONE.get()), CreativeModeTab.TabVisibility.PARENT_AND_SEARCH_TABS);
             event.insertAfter(new ItemStack(BeyondParityBlocks.HOLYSTONE_HEADSTONE.get()), new ItemStack(BeyondParityBlocks.HOLYSTONE_HIGHLIGHT.get()), CreativeModeTab.TabVisibility.PARENT_AND_SEARCH_TABS);
             event.insertAfter(new ItemStack(BeyondParityBlocks.HOLYSTONE_HIGHLIGHT.get()), new ItemStack(BeyondParityBlocks.HOLYSTONE_KEYSTONE.get()), CreativeModeTab.TabVisibility.PARENT_AND_SEARCH_TABS);
-            event.insertBefore(new ItemStack(AetherBlocks.ZANITE_BLOCK.get()), new ItemStack(BeyondParityBlocks.ZANITE_BARS.get()), CreativeModeTab.TabVisibility.PARENT_AND_SEARCH_TABS);
-            event.insertBefore(new ItemStack(BeyondParityBlocks.ZANITE_BARS.get()), new ItemStack(BeyondParityBlocks.ZANITE_DOOR.get()), CreativeModeTab.TabVisibility.PARENT_AND_SEARCH_TABS);
-            event.insertBefore(new ItemStack(BeyondParityBlocks.ZANITE_DOOR.get()), new ItemStack(BeyondParityBlocks.ZANITE_TRAPDOOR.get()), CreativeModeTab.TabVisibility.PARENT_AND_SEARCH_TABS);
-            event.insertBefore(new ItemStack(BeyondParityBlocks.ZANITE_TRAPDOOR.get()), new ItemStack(BeyondParityBlocks.ZANITE_PRESSURE_PLATE.get()), CreativeModeTab.TabVisibility.PARENT_AND_SEARCH_TABS);
+            event.insertAfter(new ItemStack(AetherBlocks.ZANITE_BLOCK.get()), new ItemStack(BeyondParityBlocks.ZANITE_BARS.get()), CreativeModeTab.TabVisibility.PARENT_AND_SEARCH_TABS);
+            event.insertAfter(new ItemStack(BeyondParityBlocks.ZANITE_BARS.get()), new ItemStack(BeyondParityBlocks.ZANITE_DOOR.get()), CreativeModeTab.TabVisibility.PARENT_AND_SEARCH_TABS);
+            event.insertAfter(new ItemStack(BeyondParityBlocks.ZANITE_DOOR.get()), new ItemStack(BeyondParityBlocks.ZANITE_TRAPDOOR.get()), CreativeModeTab.TabVisibility.PARENT_AND_SEARCH_TABS);
+            event.insertAfter(new ItemStack(BeyondParityBlocks.ZANITE_TRAPDOOR.get()), new ItemStack(BeyondParityBlocks.ZANITE_PRESSURE_PLATE.get()), CreativeModeTab.TabVisibility.PARENT_AND_SEARCH_TABS);
         }
         if (tab == AetherCreativeTabs.AETHER_NATURAL_BLOCKS.getKey()) {
             event.insertAfter(new ItemStack(AetherBlocks.ENCHANTED_AETHER_GRASS_BLOCK.get()), new ItemStack(BeyondParityBlocks.ENCHANTED_GRASS_BLOCK.get()), CreativeModeTab.TabVisibility.PARENT_AND_SEARCH_TABS);
