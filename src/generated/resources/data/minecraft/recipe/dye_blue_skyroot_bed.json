@@ -1,0 +1,61 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "group": "bed",
+  "ingredients": [
+    {
+      "item": "minecraft:blue_dye"
+    },
+    [
+      {
+        "item": "aether_beyond_parity:black_skyroot_bed"
+      },
+      {
+        "item": "aether_beyond_parity:brown_skyroot_bed"
+      },
+      {
+        "item": "aether_beyond_parity:cyan_skyroot_bed"
+      },
+      {
+        "item": "aether_beyond_parity:gray_skyroot_bed"
+      },
+      {
+        "item": "aether_beyond_parity:green_skyroot_bed"
+      },
+      {
+        "item": "aether_beyond_parity:light_blue_skyroot_bed"
+      },
+      {
+        "item": "aether_beyond_parity:light_gray_skyroot_bed"
+      },
+      {
+        "item": "aether_beyond_parity:lime_skyroot_bed"
+      },
+      {
+        "item": "aether_beyond_parity:magenta_skyroot_bed"
+      },
+      {
+        "item": "aether_beyond_parity:orange_skyroot_bed"
+      },
+      {
+        "item": "aether_beyond_parity:pink_skyroot_bed"
+      },
+      {
+        "item": "aether_beyond_parity:purple_skyroot_bed"
+      },
+      {
+        "item": "aether_beyond_parity:red_skyroot_bed"
+      },
+      {
+        "item": "aether_beyond_parity:yellow_skyroot_bed"
+      },
+      {
+        "item": "aether_beyond_parity:white_skyroot_bed"
+      }
+    ]
+  ],
+  "result": {
+    "count": 1,
+    "id": "aether_beyond_parity:blue_skyroot_bed"
+  }
+}

@@ -2,11 +2,10 @@ package com.aetherteam.beyondparity.data.generators;
 
 import com.aetherteam.aether.AetherTags;
 import com.aetherteam.aether.block.AetherBlocks;
-import com.aetherteam.aether.data.providers.AetherRecipeProvider;
 import com.aetherteam.beyondparity.BeyondParity;
 import com.aetherteam.beyondparity.BeyondParityTags;
 import com.aetherteam.beyondparity.block.BeyondParityBlocks;
-import com.aetherteam.nitrogen.data.providers.NitrogenRecipeProvider;
+import com.aetherteam.beyondparity.data.providers.BeyondParityRecipeProvider;
 import net.minecraft.core.HolderLookup;
 import net.minecraft.data.PackOutput;
 import net.minecraft.data.recipes.RecipeCategory;
@@ -14,19 +13,76 @@ import net.minecraft.data.recipes.RecipeOutput;
 import net.minecraft.data.recipes.ShapedRecipeBuilder;
 import net.minecraft.data.recipes.ShapelessRecipeBuilder;
 import net.minecraft.tags.ItemTags;
+import net.minecraft.world.item.Item;
 import net.minecraft.world.item.Items;
 import net.minecraft.world.item.crafting.Ingredient;
 import net.minecraft.world.level.block.Blocks;
 
+import java.util.List;
 import java.util.concurrent.CompletableFuture;
 
-public class BeyondParityRecipeData extends AetherRecipeProvider {
+public class BeyondParityRecipeData extends BeyondParityRecipeProvider {
     public BeyondParityRecipeData(PackOutput output, CompletableFuture<HolderLookup.Provider> lookupProvider) {
         super(output, lookupProvider, BeyondParity.MODID);
     }
 
     @Override
     protected void buildRecipes(RecipeOutput consumer) {
+        List<Item> list = List.of(
+                Items.BLACK_DYE,
+                Items.BLUE_DYE,
+                Items.BROWN_DYE,
+                Items.CYAN_DYE,
+                Items.GRAY_DYE,
+                Items.GREEN_DYE,
+                Items.LIGHT_BLUE_DYE,
+                Items.LIGHT_GRAY_DYE,
+                Items.LIME_DYE,
+                Items.MAGENTA_DYE,
+                Items.ORANGE_DYE,
+                Items.PINK_DYE,
+                Items.PURPLE_DYE,
+                Items.RED_DYE,
+                Items.YELLOW_DYE,
+                Items.WHITE_DYE
+        );
+        List<Item> list2 = List.of(
+                BeyondParityBlocks.BLACK_SKYROOT_BED.get().asItem(),
+                BeyondParityBlocks.BLUE_SKYROOT_BED.get().asItem(),
+                BeyondParityBlocks.BROWN_SKYROOT_BED.get().asItem(),
+                BeyondParityBlocks.CYAN_SKYROOT_BED.get().asItem(),
+                BeyondParityBlocks.GRAY_SKYROOT_BED.get().asItem(),
+                BeyondParityBlocks.GREEN_SKYROOT_BED.get().asItem(),
+                BeyondParityBlocks.LIGHT_BLUE_SKYROOT_BED.get().asItem(),
+                BeyondParityBlocks.LIGHT_GRAY_SKYROOT_BED.get().asItem(),
+                BeyondParityBlocks.LIME_SKYROOT_BED.get().asItem(),
+                BeyondParityBlocks.MAGENTA_SKYROOT_BED.get().asItem(),
+                BeyondParityBlocks.ORANGE_SKYROOT_BED.get().asItem(),
+                BeyondParityBlocks.PINK_SKYROOT_BED.get().asItem(),
+                BeyondParityBlocks.PURPLE_SKYROOT_BED.get().asItem(),
+                BeyondParityBlocks.RED_SKYROOT_BED.get().asItem(),
+                BeyondParityBlocks.YELLOW_SKYROOT_BED.get().asItem(),
+                BeyondParityBlocks.WHITE_SKYROOT_BED.get().asItem()
+        );
+
+        colorBlockWithDye(consumer, list, list2, "bed");
+        BeyondParityRecipeProvider.bedFromPlanksAndWool(consumer, BeyondParityBlocks.BLACK_SKYROOT_BED, Blocks.BLACK_WOOL);
+        BeyondParityRecipeProvider.bedFromPlanksAndWool(consumer, BeyondParityBlocks.BLUE_SKYROOT_BED, Blocks.BLUE_WOOL);
+        BeyondParityRecipeProvider.bedFromPlanksAndWool(consumer, BeyondParityBlocks.BROWN_SKYROOT_BED, Blocks.BROWN_WOOL);
+        BeyondParityRecipeProvider.bedFromPlanksAndWool(consumer, BeyondParityBlocks.CYAN_SKYROOT_BED, Blocks.CYAN_WOOL);
+        BeyondParityRecipeProvider.bedFromPlanksAndWool(consumer, BeyondParityBlocks.GRAY_SKYROOT_BED, Blocks.GRAY_WOOL);
+        BeyondParityRecipeProvider.bedFromPlanksAndWool(consumer, BeyondParityBlocks.GREEN_SKYROOT_BED, Blocks.GREEN_WOOL);
+        BeyondParityRecipeProvider.bedFromPlanksAndWool(consumer, BeyondParityBlocks.LIGHT_BLUE_SKYROOT_BED, Blocks.LIGHT_BLUE_WOOL);
+        BeyondParityRecipeProvider.bedFromPlanksAndWool(consumer, BeyondParityBlocks.LIGHT_GRAY_SKYROOT_BED, Blocks.LIGHT_GRAY_WOOL);
+        BeyondParityRecipeProvider.bedFromPlanksAndWool(consumer, BeyondParityBlocks.LIME_SKYROOT_BED, Blocks.LIME_WOOL);
+        BeyondParityRecipeProvider.bedFromPlanksAndWool(consumer, BeyondParityBlocks.MAGENTA_SKYROOT_BED, Blocks.MAGENTA_WOOL);
+        BeyondParityRecipeProvider.bedFromPlanksAndWool(consumer, BeyondParityBlocks.ORANGE_SKYROOT_BED, Blocks.ORANGE_WOOL);
+        BeyondParityRecipeProvider.bedFromPlanksAndWool(consumer, BeyondParityBlocks.PINK_SKYROOT_BED, Blocks.PINK_WOOL);
+        BeyondParityRecipeProvider.bedFromPlanksAndWool(consumer, BeyondParityBlocks.PURPLE_SKYROOT_BED, Blocks.PURPLE_WOOL);
+        BeyondParityRecipeProvider.bedFromPlanksAndWool(consumer, BeyondParityBlocks.RED_SKYROOT_BED, Blocks.RED_WOOL);
+        BeyondParityRecipeProvider.bedFromPlanksAndWool(consumer, BeyondParityBlocks.WHITE_SKYROOT_BED, Blocks.WHITE_WOOL);
+        BeyondParityRecipeProvider.bedFromPlanksAndWool(consumer, BeyondParityBlocks.YELLOW_SKYROOT_BED, Blocks.YELLOW_WOOL);
+        
         chiseledBuilder(RecipeCategory.BUILDING_BLOCKS, BeyondParityBlocks.CHISELED_HOLYSTONE_BRICKS, Ingredient.of(AetherBlocks.HOLYSTONE_BRICK_SLAB))
                 .unlockedBy(getHasName(AetherBlocks.HOLYSTONE_BRICK_SLAB), has(AetherBlocks.HOLYSTONE_BRICK_SLAB))
                 .save(consumer);
