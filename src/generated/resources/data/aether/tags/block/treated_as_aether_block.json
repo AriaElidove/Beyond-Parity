@@ -1,11 +1,17 @@
 {
   "values": [
+    "aether_beyond_parity:chiseled_holystone_bricks",
     "aether_beyond_parity:holystone_headstone",
     "aether_beyond_parity:holystone_keystone",
     "aether_beyond_parity:holystone_highlight",
+    "aether_beyond_parity:zanite_bars",
+    "aether_beyond_parity:zanite_door",
+    "aether_beyond_parity:zanite_trapdoor",
+    "aether_beyond_parity:zanite_pressure_plate",
     "aether_beyond_parity:skyroot_crafting_table",
     "aether_beyond_parity:holystone_furnace",
     "aether_beyond_parity:skyroot_chest",
-    "aether_beyond_parity:skyroot_ladder"
+    "aether_beyond_parity:skyroot_ladder",
+    "aether_beyond_parity:skyroot_chest_mimic"
   ]
 }

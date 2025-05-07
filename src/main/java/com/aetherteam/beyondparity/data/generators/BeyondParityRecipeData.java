@@ -27,6 +27,9 @@ public class BeyondParityRecipeData extends AetherRecipeProvider {
 
     @Override
     protected void buildRecipes(RecipeOutput consumer) {
+        chiseledBuilder(RecipeCategory.BUILDING_BLOCKS, BeyondParityBlocks.CHISELED_HOLYSTONE_BRICKS, Ingredient.of(AetherBlocks.HOLYSTONE_BRICK_SLAB))
+                .unlockedBy(getHasName(AetherBlocks.HOLYSTONE_BRICK_SLAB), has(AetherBlocks.HOLYSTONE_BRICK_SLAB))
+                .save(consumer);
         ShapedRecipeBuilder.shaped(RecipeCategory.BUILDING_BLOCKS, BeyondParityBlocks.HOLYSTONE_HEADSTONE.get(), 9).define('#', AetherBlocks.HOLYSTONE_BRICKS.get()).pattern("###").pattern("###").pattern("###").unlockedBy(getHasName(AetherBlocks.HOLYSTONE_BRICKS.get()), has(AetherBlocks.HOLYSTONE_BRICKS.get())).save(consumer);
         ShapedRecipeBuilder.shaped(RecipeCategory.BUILDING_BLOCKS, BeyondParityBlocks.HOLYSTONE_KEYSTONE.get(), 9).define('#', AetherBlocks.HOLYSTONE_BRICKS.get()).define('H', AetherBlocks.HOLYSTONE.get()).pattern("###").pattern("###").pattern("HHH").unlockedBy(getHasName(AetherBlocks.HOLYSTONE_BRICKS.get()), has(AetherBlocks.HOLYSTONE_BRICKS.get())).save(consumer);
         ShapedRecipeBuilder.shaped(RecipeCategory.BUILDING_BLOCKS, BeyondParityBlocks.HOLYSTONE_HIGHLIGHT.get(), 9).define('#', AetherBlocks.HOLYSTONE_BRICKS.get()).define('H', AetherBlocks.HOLYSTONE.get()).pattern("###").pattern("H#H").pattern("H#H").unlockedBy(getHasName(AetherBlocks.HOLYSTONE_BRICKS.get()), has(AetherBlocks.HOLYSTONE_BRICKS.get())).save(consumer);
@@ -87,10 +90,12 @@ public class BeyondParityRecipeData extends AetherRecipeProvider {
                 .unlockedBy(getHasName(BeyondParityBlocks.SKYROOT_LADDER.get()), has(AetherTags.Items.SKYROOT_STICKS))
                 .save(consumer);
 
+        this.stonecuttingRecipe(consumer, RecipeCategory.DECORATIONS, BeyondParityBlocks.CHISELED_HOLYSTONE_BRICKS.get(), AetherBlocks.HOLYSTONE.get());
         this.stonecuttingRecipe(consumer, RecipeCategory.DECORATIONS, BeyondParityBlocks.HOLYSTONE_HEADSTONE.get(), AetherBlocks.HOLYSTONE.get());
         this.stonecuttingRecipe(consumer, RecipeCategory.DECORATIONS, BeyondParityBlocks.HOLYSTONE_KEYSTONE.get(), AetherBlocks.HOLYSTONE.get());
         this.stonecuttingRecipe(consumer, RecipeCategory.DECORATIONS, BeyondParityBlocks.HOLYSTONE_HIGHLIGHT.get(), AetherBlocks.HOLYSTONE.get());
 
+        this.stonecuttingRecipe(consumer, RecipeCategory.DECORATIONS, BeyondParityBlocks.CHISELED_HOLYSTONE_BRICKS.get(), AetherBlocks.HOLYSTONE_BRICKS.get());
         this.stonecuttingRecipe(consumer, RecipeCategory.DECORATIONS, BeyondParityBlocks.HOLYSTONE_HEADSTONE.get(), AetherBlocks.HOLYSTONE_BRICKS.get());
         this.stonecuttingRecipe(consumer, RecipeCategory.DECORATIONS, BeyondParityBlocks.HOLYSTONE_KEYSTONE.get(), AetherBlocks.HOLYSTONE_BRICKS.get());
         this.stonecuttingRecipe(consumer, RecipeCategory.DECORATIONS, BeyondParityBlocks.HOLYSTONE_HIGHLIGHT.get(), AetherBlocks.HOLYSTONE_BRICKS.get());

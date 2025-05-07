@@ -18,6 +18,7 @@ public class BeyondParityBlockStateData extends BeyondParityBlockStateProvider {
     @Override
     public void registerStatesAndModels() {
         this.enchantedVanillaGrass(BeyondParityBlocks.ENCHANTED_GRASS_BLOCK.get(), Blocks.GRASS_BLOCK, Blocks.DIRT);
+        this.block(BeyondParityBlocks.CHISELED_HOLYSTONE_BRICKS.get(), "construction/");
         this.holystonePillar(BeyondParityBlocks.HOLYSTONE_HEADSTONE.get());
         this.holystonePillar(BeyondParityBlocks.HOLYSTONE_KEYSTONE.get());
         this.holystonePillar(BeyondParityBlocks.HOLYSTONE_HIGHLIGHT.get());

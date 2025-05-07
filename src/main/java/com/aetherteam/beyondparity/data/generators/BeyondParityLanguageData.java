@@ -17,6 +17,7 @@ public class BeyondParityLanguageData extends AetherLanguageProvider {
         this.addItem(BeyondParityItems.SKYROOT_CHEST_MIMIC_SPAWN_EGG, "Skyroot Chest Mimic Spawn Egg");
 
         this.addBlock(BeyondParityBlocks.ENCHANTED_GRASS_BLOCK, "Enchanted Grass Block");
+        this.addBlock(BeyondParityBlocks.CHISELED_HOLYSTONE_BRICKS, "Chiseled Holystone Bricks");
         this.addBlock(BeyondParityBlocks.HOLYSTONE_HEADSTONE, "Holystone Headstone");
         this.addBlock(BeyondParityBlocks.HOLYSTONE_KEYSTONE, "Holystone Keystone");
         this.addBlock(BeyondParityBlocks.HOLYSTONE_HIGHLIGHT, "Holystone Highlight");
