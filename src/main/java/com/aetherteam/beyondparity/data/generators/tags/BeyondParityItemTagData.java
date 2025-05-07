@@ -8,6 +8,7 @@ import com.aetherteam.beyondparity.block.BeyondParityBlocks;
 import net.minecraft.core.HolderLookup;
 import net.minecraft.data.PackOutput;
 import net.minecraft.data.tags.ItemTagsProvider;
+import net.minecraft.tags.ItemTags;
 import net.minecraft.world.level.block.Block;
 import net.neoforged.neoforge.common.Tags;
 import net.neoforged.neoforge.common.data.ExistingFileHelper;
@@ -27,6 +28,25 @@ public class BeyondParityItemTagData extends ItemTagsProvider {
                 AetherTags.Items.SKYROOT_STICKS);
         this.tag(BeyondParityTags.Items.HOLYSTONE_FURNACE_CRAFTING).add(
                 AetherBlocks.HOLYSTONE.get().asItem());
+
+        // Vanilla
+        this.tag(ItemTags.BEDS).add(
+                BeyondParityBlocks.WHITE_SKYROOT_BED.get().asItem(),
+                BeyondParityBlocks.ORANGE_SKYROOT_BED.get().asItem(),
+                BeyondParityBlocks.MAGENTA_SKYROOT_BED.get().asItem(),
+                BeyondParityBlocks.LIGHT_BLUE_SKYROOT_BED.get().asItem(),
+                BeyondParityBlocks.YELLOW_SKYROOT_BED.get().asItem(),
+                BeyondParityBlocks.LIME_SKYROOT_BED.get().asItem(),
+                BeyondParityBlocks.PINK_SKYROOT_BED.get().asItem(),
+                BeyondParityBlocks.GRAY_SKYROOT_BED.get().asItem(),
+                BeyondParityBlocks.LIGHT_GRAY_SKYROOT_BED.get().asItem(),
+                BeyondParityBlocks.CYAN_SKYROOT_BED.get().asItem(),
+                BeyondParityBlocks.PURPLE_SKYROOT_BED.get().asItem(),
+                BeyondParityBlocks.BLUE_SKYROOT_BED.get().asItem(),
+                BeyondParityBlocks.BROWN_SKYROOT_BED.get().asItem(),
+                BeyondParityBlocks.GREEN_SKYROOT_BED.get().asItem(),
+                BeyondParityBlocks.RED_SKYROOT_BED.get().asItem(),
+                BeyondParityBlocks.BLACK_SKYROOT_BED.get().asItem());
 
         // Forge
         this.tag(Tags.Items.CHESTS_WOODEN).add(BeyondParityBlocks.SKYROOT_CHEST.get().asItem());

@@ -34,6 +34,22 @@ public class BeyondParityCreativeTabs {
             event.insertBefore(new ItemStack(AetherBlocks.SKYROOT_BOOKSHELF.get()), new ItemStack(BeyondParityBlocks.SKYROOT_LADDER.get()), CreativeModeTab.TabVisibility.PARENT_AND_SEARCH_TABS);
             event.insertBefore(new ItemStack(AetherBlocks.TREASURE_CHEST.get()), new ItemStack(BeyondParityBlocks.SKYROOT_CHEST.get()), CreativeModeTab.TabVisibility.PARENT_AND_SEARCH_TABS);
             event.insertAfter(new ItemStack(AetherBlocks.CHEST_MIMIC.get()), new ItemStack(BeyondParityBlocks.SKYROOT_CHEST_MIMIC.get()), CreativeModeTab.TabVisibility.PARENT_AND_SEARCH_TABS);
+            event.insertAfter(new ItemStack(BeyondParityBlocks.SKYROOT_CHEST_MIMIC.get()), new ItemStack(BeyondParityBlocks.WHITE_SKYROOT_BED.get()), CreativeModeTab.TabVisibility.PARENT_AND_SEARCH_TABS);
+            event.insertAfter(new ItemStack(BeyondParityBlocks.WHITE_SKYROOT_BED.get()), new ItemStack(BeyondParityBlocks.ORANGE_SKYROOT_BED.get()), CreativeModeTab.TabVisibility.PARENT_AND_SEARCH_TABS);
+            event.insertAfter(new ItemStack(BeyondParityBlocks.ORANGE_SKYROOT_BED.get()), new ItemStack(BeyondParityBlocks.MAGENTA_SKYROOT_BED.get()), CreativeModeTab.TabVisibility.PARENT_AND_SEARCH_TABS);
+            event.insertAfter(new ItemStack(BeyondParityBlocks.MAGENTA_SKYROOT_BED.get()), new ItemStack(BeyondParityBlocks.LIGHT_BLUE_SKYROOT_BED.get()), CreativeModeTab.TabVisibility.PARENT_AND_SEARCH_TABS);
+            event.insertAfter(new ItemStack(BeyondParityBlocks.LIGHT_BLUE_SKYROOT_BED.get()), new ItemStack(BeyondParityBlocks.YELLOW_SKYROOT_BED.get()), CreativeModeTab.TabVisibility.PARENT_AND_SEARCH_TABS);
+            event.insertAfter(new ItemStack(BeyondParityBlocks.YELLOW_SKYROOT_BED.get()), new ItemStack(BeyondParityBlocks.LIME_SKYROOT_BED.get()), CreativeModeTab.TabVisibility.PARENT_AND_SEARCH_TABS);
+            event.insertAfter(new ItemStack(BeyondParityBlocks.LIME_SKYROOT_BED.get()), new ItemStack(BeyondParityBlocks.PINK_SKYROOT_BED.get()), CreativeModeTab.TabVisibility.PARENT_AND_SEARCH_TABS);
+            event.insertAfter(new ItemStack(BeyondParityBlocks.PINK_SKYROOT_BED.get()), new ItemStack(BeyondParityBlocks.GRAY_SKYROOT_BED.get()), CreativeModeTab.TabVisibility.PARENT_AND_SEARCH_TABS);
+            event.insertAfter(new ItemStack(BeyondParityBlocks.GRAY_SKYROOT_BED.get()), new ItemStack(BeyondParityBlocks.LIGHT_GRAY_SKYROOT_BED.get()), CreativeModeTab.TabVisibility.PARENT_AND_SEARCH_TABS);
+            event.insertAfter(new ItemStack(BeyondParityBlocks.LIGHT_GRAY_SKYROOT_BED.get()), new ItemStack(BeyondParityBlocks.CYAN_SKYROOT_BED.get()), CreativeModeTab.TabVisibility.PARENT_AND_SEARCH_TABS);
+            event.insertAfter(new ItemStack(BeyondParityBlocks.CYAN_SKYROOT_BED.get()), new ItemStack(BeyondParityBlocks.PURPLE_SKYROOT_BED.get()), CreativeModeTab.TabVisibility.PARENT_AND_SEARCH_TABS);
+            event.insertAfter(new ItemStack(BeyondParityBlocks.PURPLE_SKYROOT_BED.get()), new ItemStack(BeyondParityBlocks.BLUE_SKYROOT_BED.get()), CreativeModeTab.TabVisibility.PARENT_AND_SEARCH_TABS);
+            event.insertAfter(new ItemStack(BeyondParityBlocks.BLUE_SKYROOT_BED.get()), new ItemStack(BeyondParityBlocks.BROWN_SKYROOT_BED.get()), CreativeModeTab.TabVisibility.PARENT_AND_SEARCH_TABS);
+            event.insertAfter(new ItemStack(BeyondParityBlocks.BROWN_SKYROOT_BED.get()), new ItemStack(BeyondParityBlocks.GREEN_SKYROOT_BED.get()), CreativeModeTab.TabVisibility.PARENT_AND_SEARCH_TABS);
+            event.insertAfter(new ItemStack(BeyondParityBlocks.GREEN_SKYROOT_BED.get()), new ItemStack(BeyondParityBlocks.RED_SKYROOT_BED.get()), CreativeModeTab.TabVisibility.PARENT_AND_SEARCH_TABS);
+            event.insertAfter(new ItemStack(BeyondParityBlocks.RED_SKYROOT_BED.get()), new ItemStack(BeyondParityBlocks.BLACK_SKYROOT_BED.get()), CreativeModeTab.TabVisibility.PARENT_AND_SEARCH_TABS);
         }
         if (tab == AetherCreativeTabs.AETHER_REDSTONE_BLOCKS.getKey()) {
             event.insertBefore(new ItemStack(AetherBlocks.INCUBATOR.get()), new ItemStack(BeyondParityBlocks.SKYROOT_CHEST.get()), CreativeModeTab.TabVisibility.PARENT_AND_SEARCH_TABS);

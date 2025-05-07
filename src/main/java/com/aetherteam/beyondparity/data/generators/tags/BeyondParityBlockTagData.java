@@ -1,6 +1,7 @@
 package com.aetherteam.beyondparity.data.generators.tags;
 
 import com.aetherteam.aether.AetherTags;
+import com.aetherteam.aether.block.AetherBlocks;
 import com.aetherteam.beyondparity.BeyondParity;
 import com.aetherteam.beyondparity.block.BeyondParityBlocks;
 import net.minecraft.core.HolderLookup;
@@ -41,6 +42,22 @@ public class BeyondParityBlockTagData extends BlockTagsProvider {
                 BeyondParityBlocks.HOLYSTONE_FURNACE.get(),
                 BeyondParityBlocks.SKYROOT_CHEST.get(),
                 BeyondParityBlocks.SKYROOT_LADDER.get(),
+                BeyondParityBlocks.WHITE_SKYROOT_BED.get(),
+                BeyondParityBlocks.ORANGE_SKYROOT_BED.get(),
+                BeyondParityBlocks.MAGENTA_SKYROOT_BED.get(),
+                BeyondParityBlocks.LIGHT_BLUE_SKYROOT_BED.get(),
+                BeyondParityBlocks.YELLOW_SKYROOT_BED.get(),
+                BeyondParityBlocks.LIME_SKYROOT_BED.get(),
+                BeyondParityBlocks.PINK_SKYROOT_BED.get(),
+                BeyondParityBlocks.GRAY_SKYROOT_BED.get(),
+                BeyondParityBlocks.LIGHT_GRAY_SKYROOT_BED.get(),
+                BeyondParityBlocks.CYAN_SKYROOT_BED.get(),
+                BeyondParityBlocks.PURPLE_SKYROOT_BED.get(),
+                BeyondParityBlocks.BLUE_SKYROOT_BED.get(),
+                BeyondParityBlocks.BROWN_SKYROOT_BED.get(),
+                BeyondParityBlocks.GREEN_SKYROOT_BED.get(),
+                BeyondParityBlocks.RED_SKYROOT_BED.get(),
+                BeyondParityBlocks.BLACK_SKYROOT_BED.get(),
                 BeyondParityBlocks.SKYROOT_CHEST_MIMIC.get());
 
         // Vanilla
@@ -60,6 +77,23 @@ public class BeyondParityBlockTagData extends BlockTagsProvider {
                 BeyondParityBlocks.ZANITE_TRAPDOOR.get());
         this.tag(BlockTags.PRESSURE_PLATES).add(
                 BeyondParityBlocks.ZANITE_PRESSURE_PLATE.get());
+        this.tag(BlockTags.BEDS).add(
+                BeyondParityBlocks.WHITE_SKYROOT_BED.get(),
+                BeyondParityBlocks.ORANGE_SKYROOT_BED.get(),
+                BeyondParityBlocks.MAGENTA_SKYROOT_BED.get(),
+                BeyondParityBlocks.LIGHT_BLUE_SKYROOT_BED.get(),
+                BeyondParityBlocks.YELLOW_SKYROOT_BED.get(),
+                BeyondParityBlocks.LIME_SKYROOT_BED.get(),
+                BeyondParityBlocks.PINK_SKYROOT_BED.get(),
+                BeyondParityBlocks.GRAY_SKYROOT_BED.get(),
+                BeyondParityBlocks.LIGHT_GRAY_SKYROOT_BED.get(),
+                BeyondParityBlocks.CYAN_SKYROOT_BED.get(),
+                BeyondParityBlocks.PURPLE_SKYROOT_BED.get(),
+                BeyondParityBlocks.BLUE_SKYROOT_BED.get(),
+                BeyondParityBlocks.BROWN_SKYROOT_BED.get(),
+                BeyondParityBlocks.GREEN_SKYROOT_BED.get(),
+                BeyondParityBlocks.RED_SKYROOT_BED.get(),
+                BeyondParityBlocks.BLACK_SKYROOT_BED.get());
         this.tag(BlockTags.MINEABLE_WITH_PICKAXE).add(
                 BeyondParityBlocks.HOLYSTONE_FURNACE.get(),
                 BeyondParityBlocks.CHISELED_HOLYSTONE_BRICKS.get(),
@@ -77,6 +111,22 @@ public class BeyondParityBlockTagData extends BlockTagsProvider {
                 BeyondParityBlocks.SKYROOT_TRAPPED_CHEST.get(),
                 BeyondParityBlocks.SKYROOT_CRAFTING_TABLE.get(),
                 BeyondParityBlocks.SKYROOT_LADDER.get(),
+                BeyondParityBlocks.WHITE_SKYROOT_BED.get(),
+                BeyondParityBlocks.ORANGE_SKYROOT_BED.get(),
+                BeyondParityBlocks.MAGENTA_SKYROOT_BED.get(),
+                BeyondParityBlocks.LIGHT_BLUE_SKYROOT_BED.get(),
+                BeyondParityBlocks.YELLOW_SKYROOT_BED.get(),
+                BeyondParityBlocks.LIME_SKYROOT_BED.get(),
+                BeyondParityBlocks.PINK_SKYROOT_BED.get(),
+                BeyondParityBlocks.GRAY_SKYROOT_BED.get(),
+                BeyondParityBlocks.LIGHT_GRAY_SKYROOT_BED.get(),
+                BeyondParityBlocks.CYAN_SKYROOT_BED.get(),
+                BeyondParityBlocks.PURPLE_SKYROOT_BED.get(),
+                BeyondParityBlocks.BLUE_SKYROOT_BED.get(),
+                BeyondParityBlocks.BROWN_SKYROOT_BED.get(),
+                BeyondParityBlocks.GREEN_SKYROOT_BED.get(),
+                BeyondParityBlocks.RED_SKYROOT_BED.get(),
+                BeyondParityBlocks.BLACK_SKYROOT_BED.get(),
                 BeyondParityBlocks.SKYROOT_CHEST_MIMIC.get());
         this.tag(BlockTags.CONVERTABLE_TO_MUD).add(
                 BeyondParityBlocks.ENCHANTED_GRASS_BLOCK.get());

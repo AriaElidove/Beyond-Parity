@@ -1,20 +1,17 @@
 package com.aetherteam.beyondparity.block;
 
 import com.aetherteam.aether.block.miscellaneous.FacingPillarBlock;
+import com.aetherteam.aether.block.utility.SkyrootBedBlock;
+import com.aetherteam.aether.blockentity.SkyrootBedBlockEntity;
 import com.aetherteam.beyondparity.BeyondParity;
 import com.aetherteam.beyondparity.block.dungeon.SkyrootChestMimicBlock;
 import com.aetherteam.beyondparity.block.natural.EnchantedGrassBlock;
-import com.aetherteam.beyondparity.block.utility.HolystoneFurnaceBlock;
-import com.aetherteam.beyondparity.block.utility.SkyrootChestBlock;
-import com.aetherteam.beyondparity.block.utility.SkyrootCraftingTableBlock;
-import com.aetherteam.beyondparity.block.utility.SkyrootTrappedChestBlock;
-import com.aetherteam.beyondparity.blockentity.BeyondParityBlockEntityTypes;
-import com.aetherteam.beyondparity.blockentity.SkyrootChestBlockEntity;
-import com.aetherteam.beyondparity.blockentity.SkyrootChestMimicBlockEntity;
-import com.aetherteam.beyondparity.blockentity.SkyrootTrappedChestBlockEntity;
+import com.aetherteam.beyondparity.block.utility.*;
+import com.aetherteam.beyondparity.blockentity.*;
 import com.aetherteam.beyondparity.item.BeyondParityItems;
 import com.aetherteam.nitrogen.item.block.EntityBlockItem;
 import net.minecraft.world.item.BlockItem;
+import net.minecraft.world.item.DyeColor;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.level.block.*;
 import net.minecraft.world.level.block.state.BlockBehaviour;
@@ -49,6 +46,23 @@ public class BeyondParityBlocks {
     public static final DeferredBlock<Block> SKYROOT_TRAPPED_CHEST = register("skyroot_trapped_chest", () -> new SkyrootTrappedChestBlock(Block.Properties.ofFullCopy(Blocks.TRAPPED_CHEST), BeyondParityBlockEntityTypes.SKYROOT_TRAPPED_CHEST::get));
     public static final DeferredBlock<LadderBlock> SKYROOT_LADDER = register("skyroot_ladder", () -> new LadderBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.LADDER).strength(0.4F).sound(SoundType.LADDER).noOcclusion()));
 
+    public static final DeferredBlock<BedBlock> WHITE_SKYROOT_BED = register("white_skyroot_bed", () -> new DyedSkyrootBedBlock(DyeColor.WHITE, Block.Properties.ofFullCopy(Blocks.WHITE_BED)));
+    public static final DeferredBlock<BedBlock> ORANGE_SKYROOT_BED = register("orange_skyroot_bed", () -> new DyedSkyrootBedBlock(DyeColor.ORANGE, Block.Properties.ofFullCopy(Blocks.WHITE_BED)));
+    public static final DeferredBlock<BedBlock> MAGENTA_SKYROOT_BED = register("magenta_skyroot_bed", () -> new DyedSkyrootBedBlock(DyeColor.MAGENTA, Block.Properties.ofFullCopy(Blocks.WHITE_BED)));
+    public static final DeferredBlock<BedBlock> LIGHT_BLUE_SKYROOT_BED = register("light_blue_skyroot_bed", () -> new DyedSkyrootBedBlock(DyeColor.LIGHT_BLUE, Block.Properties.ofFullCopy(Blocks.WHITE_BED)));
+    public static final DeferredBlock<BedBlock> YELLOW_SKYROOT_BED = register("yellow_skyroot_bed", () -> new DyedSkyrootBedBlock(DyeColor.YELLOW, Block.Properties.ofFullCopy(Blocks.WHITE_BED)));
+    public static final DeferredBlock<BedBlock> LIME_SKYROOT_BED = register("lime_skyroot_bed", () -> new DyedSkyrootBedBlock(DyeColor.LIME, Block.Properties.ofFullCopy(Blocks.WHITE_BED)));
+    public static final DeferredBlock<BedBlock> PINK_SKYROOT_BED = register("pink_skyroot_bed", () -> new DyedSkyrootBedBlock(DyeColor.PINK, Block.Properties.ofFullCopy(Blocks.WHITE_BED)));
+    public static final DeferredBlock<BedBlock> GRAY_SKYROOT_BED = register("gray_skyroot_bed", () -> new DyedSkyrootBedBlock(DyeColor.GRAY, Block.Properties.ofFullCopy(Blocks.WHITE_BED)));
+    public static final DeferredBlock<BedBlock> LIGHT_GRAY_SKYROOT_BED = register("light_gray_skyroot_bed", () -> new DyedSkyrootBedBlock(DyeColor.LIGHT_GRAY, Block.Properties.ofFullCopy(Blocks.WHITE_BED)));
+    public static final DeferredBlock<BedBlock> CYAN_SKYROOT_BED = register("cyan_skyroot_bed", () -> new DyedSkyrootBedBlock(DyeColor.CYAN, Block.Properties.ofFullCopy(Blocks.WHITE_BED)));
+    public static final DeferredBlock<BedBlock> PURPLE_SKYROOT_BED = register("purple_skyroot_bed", () -> new DyedSkyrootBedBlock(DyeColor.PURPLE, Block.Properties.ofFullCopy(Blocks.WHITE_BED)));
+    public static final DeferredBlock<BedBlock> BLUE_SKYROOT_BED = register("blue_skyroot_bed", () -> new DyedSkyrootBedBlock(DyeColor.BLUE, Block.Properties.ofFullCopy(Blocks.WHITE_BED)));
+    public static final DeferredBlock<BedBlock> BROWN_SKYROOT_BED = register("brown_skyroot_bed", () -> new DyedSkyrootBedBlock(DyeColor.BROWN, Block.Properties.ofFullCopy(Blocks.WHITE_BED)));
+    public static final DeferredBlock<BedBlock> GREEN_SKYROOT_BED = register("green_skyroot_bed", () -> new DyedSkyrootBedBlock(DyeColor.GREEN, Block.Properties.ofFullCopy(Blocks.WHITE_BED)));
+    public static final DeferredBlock<BedBlock> RED_SKYROOT_BED = register("red_skyroot_bed", () -> new DyedSkyrootBedBlock(DyeColor.RED, Block.Properties.ofFullCopy(Blocks.WHITE_BED)));
+    public static final DeferredBlock<BedBlock> BLACK_SKYROOT_BED = register("black_skyroot_bed", () -> new DyedSkyrootBedBlock(DyeColor.BLACK, Block.Properties.ofFullCopy(Blocks.WHITE_BED)));
+
     public static final DeferredBlock<Block> SKYROOT_CHEST_MIMIC = register("skyroot_chest_mimic", () -> new SkyrootChestMimicBlock(Block.Properties.ofFullCopy(SKYROOT_CHEST.get()).noLootTable()));
 
     private static <T extends Block> DeferredBlock<T> baseRegister(String name, Supplier<? extends T> block, Function<DeferredBlock<T>, Supplier<? extends Item>> item) {
@@ -68,6 +82,23 @@ public class BeyondParityBlocks {
                 return new EntityBlockItem(block, SkyrootChestBlockEntity::new, new Item.Properties());
             } else if (block == SKYROOT_TRAPPED_CHEST.get()) {
                 return new EntityBlockItem(block, SkyrootTrappedChestBlockEntity::new, new Item.Properties());
+            } else if (block == WHITE_SKYROOT_BED.get()
+                    || block == ORANGE_SKYROOT_BED.get()
+                    || block == MAGENTA_SKYROOT_BED.get()
+                    || block == LIGHT_BLUE_SKYROOT_BED.get()
+                    || block == YELLOW_SKYROOT_BED.get()
+                    || block == LIME_SKYROOT_BED.get()
+                    || block == PINK_SKYROOT_BED.get()
+                    || block == GRAY_SKYROOT_BED.get()
+                    || block == LIGHT_GRAY_SKYROOT_BED.get()
+                    || block == CYAN_SKYROOT_BED.get()
+                    || block == PURPLE_SKYROOT_BED.get()
+                    || block == BLUE_SKYROOT_BED.get()
+                    || block == BROWN_SKYROOT_BED.get()
+                    || block == GREEN_SKYROOT_BED.get()
+                    || block == RED_SKYROOT_BED.get()
+                    || block == BLACK_SKYROOT_BED.get()) {
+                return new EntityBlockItem(block, () -> new DyedSkyrootBedBlockEntity(((DyedSkyrootBedBlock) block).getColor()), new Item.Properties().stacksTo(1));
             } else if (block == SKYROOT_CHEST_MIMIC.get()) {
                 return new EntityBlockItem(block, SkyrootChestMimicBlockEntity::new, new Item.Properties());
             } else {

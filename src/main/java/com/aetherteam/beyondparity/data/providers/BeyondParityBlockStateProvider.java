@@ -10,6 +10,7 @@ import net.minecraft.core.Direction;
 import net.minecraft.data.PackOutput;
 import net.minecraft.resources.ResourceLocation;
 import net.minecraft.world.level.block.*;
+import net.minecraft.world.level.block.state.properties.BedPart;
 import net.minecraft.world.level.block.state.properties.BlockStateProperties;
 import net.neoforged.neoforge.client.model.generators.ConfiguredModel;
 import net.neoforged.neoforge.client.model.generators.ModelFile;
@@ -127,6 +128,19 @@ public abstract class BeyondParityBlockStateProvider extends AetherBlockStatePro
             Direction direction = state.getValue(LadderBlock.FACING);
             return ConfiguredModel.builder().modelFile(ladder).rotationY((int) (direction.toYRot() + 180) % 360).build();
         }, LadderBlock.WATERLOGGED);
+    }
+
+    public void bed(Block block) {
+        ModelFile head = this.models().cubeAll(this.name(block) + "_head", ResourceLocation.fromNamespaceAndPath(Aether.MODID, "block/construction/skyroot_planks"));
+        ModelFile foot = this.models().cubeAll(this.name(block) + "_foot", ResourceLocation.fromNamespaceAndPath(Aether.MODID, "block/construction/skyroot_planks"));
+        this.getVariantBuilder(block).forAllStatesExcept(state -> {
+            Direction dir = state.getValue(BlockStateProperties.HORIZONTAL_FACING);
+            BedPart part = state.getValue(BlockStateProperties.BED_PART);
+            return ConfiguredModel.builder()
+                    .modelFile(part == BedPart.HEAD ? head : foot)
+                    .rotationY((((int) dir.toYRot()) + 180) % 360)
+                    .build();
+        }, BedBlock.OCCUPIED);
     }
 
     public void bars(IronBarsBlock block) {

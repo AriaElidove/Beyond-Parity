@@ -21,4 +21,7 @@ public class BeyondParityBlockEntityTypes {
 
     public static final DeferredHolder<BlockEntityType<?>, BlockEntityType<SkyrootChestMimicBlockEntity>> SKYROOT_CHEST_MIMIC = BLOCK_ENTITY_TYPES.register("skyroot_chest_mimic", () ->
             BlockEntityType.Builder.of(SkyrootChestMimicBlockEntity::new, BeyondParityBlocks.SKYROOT_CHEST_MIMIC.get()).build(null));
+
+    public static final DeferredHolder<BlockEntityType<?>, BlockEntityType<DyedSkyrootBedBlockEntity>> DYED_SKYROOT_BED = BLOCK_ENTITY_TYPES.register("dyed_skyroot_bed", () ->
+            BlockEntityType.Builder.of(DyedSkyrootBedBlockEntity::new, BeyondParityBlocks.RED_SKYROOT_BED.get(), BeyondParityBlocks.BLACK_SKYROOT_BED.get(), BeyondParityBlocks.BLUE_SKYROOT_BED.get(), BeyondParityBlocks.BROWN_SKYROOT_BED.get(), BeyondParityBlocks.CYAN_SKYROOT_BED.get(), BeyondParityBlocks.GRAY_SKYROOT_BED.get(), BeyondParityBlocks.GREEN_SKYROOT_BED.get(), BeyondParityBlocks.LIGHT_BLUE_SKYROOT_BED.get(), BeyondParityBlocks.LIGHT_GRAY_SKYROOT_BED.get(), BeyondParityBlocks.LIME_SKYROOT_BED.get(), BeyondParityBlocks.MAGENTA_SKYROOT_BED.get(), BeyondParityBlocks.ORANGE_SKYROOT_BED.get(), BeyondParityBlocks.PINK_SKYROOT_BED.get(), BeyondParityBlocks.PURPLE_SKYROOT_BED.get(), BeyondParityBlocks.WHITE_SKYROOT_BED.get(), BeyondParityBlocks.YELLOW_SKYROOT_BED.get()).build(null));
 }
