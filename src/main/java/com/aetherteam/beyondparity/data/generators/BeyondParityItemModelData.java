@@ -1,6 +1,5 @@
 package com.aetherteam.beyondparity.data.generators;
 
-import com.aetherteam.aether.block.AetherBlocks;
 import com.aetherteam.beyondparity.BeyondParity;
 import com.aetherteam.beyondparity.block.BeyondParityBlocks;
 import com.aetherteam.beyondparity.item.BeyondParityItems;
@@ -48,5 +47,6 @@ public class BeyondParityItemModelData extends NitrogenItemModelProvider {
         this.item(BeyondParityBlocks.ZANITE_DOOR.get().asItem(), "miscellaneous/");
         this.itemBlock(BeyondParityBlocks.ZANITE_TRAPDOOR.get(), "_bottom");
         this.itemBlock(BeyondParityBlocks.ZANITE_PRESSURE_PLATE.get());
+        this.itemBlockFlat(BeyondParityBlocks.HOLYSTONE_LEVER.get(), "utility/");
     }
 }

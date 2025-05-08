@@ -1,4 +1,4 @@
-// 1.21.1	2025-05-07T11:56:57.0529349	Loot Tables
+// 1.21.1	2025-05-08T12:02:31.7142783	Loot Tables
 e934b67f61d3a55b9fcc0240cf1d8a9539acad9b data/aether_beyond_parity/loot_table/blocks/black_skyroot_bed.json
 0e38957d90f72ed9a6cd20789c97d626cd140f63 data/aether_beyond_parity/loot_table/blocks/blue_skyroot_bed.json
 d561d1db6305c92bdc76f9dce25b917bc161c822 data/aether_beyond_parity/loot_table/blocks/brown_skyroot_bed.json
@@ -11,6 +11,7 @@ aeb7cd920a84fbb06d6b3e17a7d9ae6ab2bd729e data/aether_beyond_parity/loot_table/bl
 1805c41fc3d235f4c4f828103441515f7e1f19aa data/aether_beyond_parity/loot_table/blocks/holystone_headstone.json
 9f4b87044a10588de776d80ca4a35257e46e7e70 data/aether_beyond_parity/loot_table/blocks/holystone_highlight.json
 8d6e781c8789db8f834b3168509f02642b992a78 data/aether_beyond_parity/loot_table/blocks/holystone_keystone.json
+3ae71289e3b0b51563870310a2740b7955da46eb data/aether_beyond_parity/loot_table/blocks/holystone_lever.json
 91da5723140357c1d05c95bb702f0e2deac1c2b5 data/aether_beyond_parity/loot_table/blocks/light_blue_skyroot_bed.json
 30eb4ec5fd391cd36d126460fa4f159eb432594c data/aether_beyond_parity/loot_table/blocks/light_gray_skyroot_bed.json
 3b99c7daadaa900cfd60618ee9fe9f13c04b246e data/aether_beyond_parity/loot_table/blocks/lime_skyroot_bed.json

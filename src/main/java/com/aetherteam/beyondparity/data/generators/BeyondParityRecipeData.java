@@ -175,6 +175,14 @@ public class BeyondParityRecipeData extends BeyondParityRecipeProvider {
                 .unlockedBy("has_zanite_gemstone", has(AetherTags.Items.GEMS_ZANITE))
                 .save(consumer);
 
+        ShapedRecipeBuilder.shaped(RecipeCategory.REDSTONE, BeyondParityBlocks.HOLYSTONE_LEVER)
+                .define('#', AetherBlocks.HOLYSTONE)
+                .define('X', AetherTags.Items.SKYROOT_STICKS)
+                .pattern("X")
+                .pattern("#")
+                .unlockedBy("has_holystone", has(AetherBlocks.HOLYSTONE))
+                .save(consumer);
+
         this.ambrosiumEnchanting(BeyondParityBlocks.ENCHANTED_GRASS_BLOCK.get(), Blocks.GRASS_BLOCK).save(consumer, this.name("ambrosium_enchant_grass_to_enchanted_grass"));
     }
 }

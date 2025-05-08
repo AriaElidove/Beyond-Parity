@@ -46,6 +46,8 @@ public class BeyondParityBlocks {
     public static final DeferredBlock<Block> SKYROOT_TRAPPED_CHEST = register("skyroot_trapped_chest", () -> new SkyrootTrappedChestBlock(Block.Properties.ofFullCopy(Blocks.TRAPPED_CHEST), BeyondParityBlockEntityTypes.SKYROOT_TRAPPED_CHEST::get));
     public static final DeferredBlock<LadderBlock> SKYROOT_LADDER = register("skyroot_ladder", () -> new LadderBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.LADDER).strength(0.4F).sound(SoundType.LADDER).noOcclusion()));
 
+    public static final DeferredBlock<LeverBlock> HOLYSTONE_LEVER = register("holystone_lever", () -> new LeverBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.LEVER)));
+
     public static final DeferredBlock<BedBlock> WHITE_SKYROOT_BED = register("white_skyroot_bed", () -> new DyedSkyrootBedBlock(DyeColor.WHITE, Block.Properties.ofFullCopy(Blocks.WHITE_BED)));
     public static final DeferredBlock<BedBlock> ORANGE_SKYROOT_BED = register("orange_skyroot_bed", () -> new DyedSkyrootBedBlock(DyeColor.ORANGE, Block.Properties.ofFullCopy(Blocks.WHITE_BED)));
     public static final DeferredBlock<BedBlock> MAGENTA_SKYROOT_BED = register("magenta_skyroot_bed", () -> new DyedSkyrootBedBlock(DyeColor.MAGENTA, Block.Properties.ofFullCopy(Blocks.WHITE_BED)));

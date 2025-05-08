@@ -54,6 +54,7 @@ public class BeyondParityBlockLoot extends NitrogenBlockLootSubProvider {
         this.add(BeyondParityBlocks.ZANITE_DOOR.get(), this.createDoorTable(BeyondParityBlocks.ZANITE_DOOR.get()));
         this.dropSelf(BeyondParityBlocks.ZANITE_TRAPDOOR.get());
         this.dropSelf(BeyondParityBlocks.ZANITE_PRESSURE_PLATE.get());
+        this.dropSelf(BeyondParityBlocks.HOLYSTONE_LEVER.get());
     }
 
     @Override

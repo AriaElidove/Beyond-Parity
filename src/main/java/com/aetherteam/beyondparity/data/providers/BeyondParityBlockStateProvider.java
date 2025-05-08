@@ -8,8 +8,10 @@ import com.aetherteam.aether.data.providers.AetherBlockStateProvider;
 import com.aetherteam.beyondparity.block.BeyondParityBlocks;
 import net.minecraft.core.Direction;
 import net.minecraft.data.PackOutput;
+import net.minecraft.data.models.model.ModelLocationUtils;
 import net.minecraft.resources.ResourceLocation;
 import net.minecraft.world.level.block.*;
+import net.minecraft.world.level.block.state.properties.AttachFace;
 import net.minecraft.world.level.block.state.properties.BedPart;
 import net.minecraft.world.level.block.state.properties.BlockStateProperties;
 import net.neoforged.neoforge.client.model.generators.ConfiguredModel;
@@ -206,5 +208,55 @@ public abstract class BeyondParityBlockStateProvider extends AetherBlockStatePro
         for (int i = 1; i < 16; i++) {
             builder = builder.partialState().with(WeightedPressurePlateBlock.POWER, i).addModels(new ConfiguredModel(pressurePlateDown));
         }
+    }
+
+    public void lever(Block block) {
+        ResourceLocation holystoneTexture = ResourceLocation.fromNamespaceAndPath(Aether.MODID, "block/natural/holystone");
+        ResourceLocation leverTexture = this.texture(this.name(block), "utility/");
+
+        ModelFile lever = this.models().withExistingParent(this.name(block), this.mcLoc("block/lever")).texture("particle", holystoneTexture).texture("base", holystoneTexture).texture("lever", leverTexture);
+        ModelFile leverOn = this.models().withExistingParent(this.name(block) + "_on", this.mcLoc("block/lever_on")).texture("particle", holystoneTexture).texture("base", holystoneTexture).texture("lever", leverTexture);
+
+        this.getVariantBuilder(block).forAllStates(blockState -> {
+            ModelFile finalModel;
+            Direction facing = blockState.getValue(LeverBlock.FACING);
+            AttachFace face = blockState.getValue(LeverBlock.FACE);
+            boolean powered = blockState.getValue(LeverBlock.POWERED);
+            int x = 0;
+            int y = 0;
+            if (face == AttachFace.CEILING) {
+                x = 180;
+                y = (int) facing.toYRot();
+            } else if (face == AttachFace.FLOOR) {
+                x = 0;
+                if (facing == Direction.NORTH) {
+                    y = 0;
+                } else if (facing == Direction.EAST) {
+                    y = 90;
+                } else if (facing == Direction.SOUTH) {
+                    y = 180;
+                } else if (facing == Direction.WEST) {
+                    y = 270;
+                }
+            } else {
+                x = 90;
+                if (facing == Direction.NORTH) {
+                    y = 0;
+                } else if (facing == Direction.EAST) {
+                    y = 90;
+                } else if (facing == Direction.SOUTH) {
+                    y = 180;
+                } else if (facing == Direction.WEST) {
+                    y = 270;
+                }
+            }
+
+            if (powered) {
+                finalModel = leverOn;
+            } else {
+                finalModel = lever;
+            }
+            return ConfiguredModel.builder().modelFile(finalModel).rotationX(x).rotationY(y).build();
+        });
     }
 }

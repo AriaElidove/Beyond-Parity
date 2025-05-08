@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/lever_on",
+  "textures": {
+    "base": "aether:block/natural/holystone",
+    "lever": "aether_beyond_parity:block/utility/holystone_lever",
+    "particle": "aether:block/natural/holystone"
+  }
+}

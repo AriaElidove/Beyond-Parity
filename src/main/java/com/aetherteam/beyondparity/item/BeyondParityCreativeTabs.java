@@ -52,6 +52,7 @@ public class BeyondParityCreativeTabs {
             event.insertAfter(new ItemStack(BeyondParityBlocks.RED_SKYROOT_BED.get()), new ItemStack(BeyondParityBlocks.BLACK_SKYROOT_BED.get()), CreativeModeTab.TabVisibility.PARENT_AND_SEARCH_TABS);
         }
         if (tab == AetherCreativeTabs.AETHER_REDSTONE_BLOCKS.getKey()) {
+            event.insertBefore(new ItemStack(AetherBlocks.SKYROOT_BUTTON.get()), new ItemStack(BeyondParityBlocks.HOLYSTONE_LEVER.get()), CreativeModeTab.TabVisibility.PARENT_AND_SEARCH_TABS);
             event.insertBefore(new ItemStack(AetherBlocks.INCUBATOR.get()), new ItemStack(BeyondParityBlocks.SKYROOT_CHEST.get()), CreativeModeTab.TabVisibility.PARENT_AND_SEARCH_TABS);
             event.insertAfter(new ItemStack(AetherBlocks.INCUBATOR.get()), new ItemStack(BeyondParityBlocks.HOLYSTONE_FURNACE.get()), CreativeModeTab.TabVisibility.PARENT_AND_SEARCH_TABS);
             event.insertBefore(new ItemStack(BeyondParityBlocks.HOLYSTONE_FURNACE.get()), new ItemStack(BeyondParityBlocks.SKYROOT_TRAPPED_CHEST.get()), CreativeModeTab.TabVisibility.PARENT_AND_SEARCH_TABS);
