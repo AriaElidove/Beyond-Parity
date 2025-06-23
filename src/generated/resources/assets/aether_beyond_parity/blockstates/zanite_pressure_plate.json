@@ -1,51 +1,9 @@
 {
   "variants": {
-    "power=0": {
+    "powered=false": {
       "model": "aether_beyond_parity:block/zanite_pressure_plate"
     },
-    "power=1": {
-      "model": "aether_beyond_parity:block/zanite_pressure_plate_down"
-    },
-    "power=10": {
-      "model": "aether_beyond_parity:block/zanite_pressure_plate_down"
-    },
-    "power=11": {
-      "model": "aether_beyond_parity:block/zanite_pressure_plate_down"
-    },
-    "power=12": {
-      "model": "aether_beyond_parity:block/zanite_pressure_plate_down"
-    },
-    "power=13": {
-      "model": "aether_beyond_parity:block/zanite_pressure_plate_down"
-    },
-    "power=14": {
-      "model": "aether_beyond_parity:block/zanite_pressure_plate_down"
-    },
-    "power=15": {
-      "model": "aether_beyond_parity:block/zanite_pressure_plate_down"
-    },
-    "power=2": {
-      "model": "aether_beyond_parity:block/zanite_pressure_plate_down"
-    },
-    "power=3": {
-      "model": "aether_beyond_parity:block/zanite_pressure_plate_down"
-    },
-    "power=4": {
-      "model": "aether_beyond_parity:block/zanite_pressure_plate_down"
-    },
-    "power=5": {
-      "model": "aether_beyond_parity:block/zanite_pressure_plate_down"
-    },
-    "power=6": {
-      "model": "aether_beyond_parity:block/zanite_pressure_plate_down"
-    },
-    "power=7": {
-      "model": "aether_beyond_parity:block/zanite_pressure_plate_down"
-    },
-    "power=8": {
-      "model": "aether_beyond_parity:block/zanite_pressure_plate_down"
-    },
-    "power=9": {
+    "powered=true": {
       "model": "aether_beyond_parity:block/zanite_pressure_plate_down"
     }
   }
