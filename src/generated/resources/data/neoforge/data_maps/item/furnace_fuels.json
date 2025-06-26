@@ -1,0 +1,10 @@
+{
+  "values": {
+    "aether_beyond_parity:skyroot_crafting_table": {
+      "burn_time": 300
+    },
+    "aether_beyond_parity:skyroot_ladder": {
+      "burn_time": 300
+    }
+  }
+}

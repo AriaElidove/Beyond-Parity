@@ -31,6 +31,7 @@
   "block.aether_beyond_parity.zanite_door": "Zanite Door",
   "block.aether_beyond_parity.zanite_pressure_plate": "Zanite Pressure Plate",
   "block.aether_beyond_parity.zanite_trapdoor": "Zanite Trapdoor",
+  "entity.aether_beyond_parity.skyroot_mimic": "Skyroot Mimic",
   "item.aether_beyond_parity.skyroot_chest_mimic_spawn_egg": "Skyroot Chest Mimic Spawn Egg",
   "lore.block.aether_beyond_parity.holystone_furnace": "A furnace constructed from Holystone. This can be used to cook both ores and food while surviving in the Aether.",
   "lore.block.aether_beyond_parity.holystone_headstone": "A decorative variant of Holystone Bricks that can be oriented directionally. The top has rounded carvings resembling a Valkyrie.",
@@ -39,7 +40,7 @@
   "lore.block.aether_beyond_parity.skyroot_chest": "A Skyroot container that can be used to store all the goods you collect on your adventures.",
   "lore.block.aether_beyond_parity.skyroot_chest_mimic": "It may look like a normal Skyroot Chest, but it really isn't. As soon as you right-click on it, a Chest Mimic will pop out! These appear in Bronze and Silver Dungeons.",
   "lore.block.aether_beyond_parity.skyroot_crafting_table": "A workbench made of Skyroot, capable of crafting anything you might need.",
-  "lore.block.aether_beyond_parity.skyroot_ladder": "A Skyroot ladder. Handy for vertical travel.",
+  "lore.block.aether_beyond_parity.skyroot_ladder": "A Skyroot Ladder. Handy for vertical travel.",
   "menu.aether_beyond_parity.holystone_furnace": "Holystone Furnace",
   "pack.aether_beyond_parity.mod.description": "The Aether: Beyond Parity Resources"
 }

@@ -33,6 +33,7 @@ public class BeyondParityData {
         // Server Data
         generator.addProvider(event.includeServer(), new BeyondParityRecipeData(packOutput, lookupProvider));
         generator.addProvider(event.includeServer(), BeyondParityLootTableData.create(packOutput, lookupProvider));
+        generator.addProvider(event.includeServer(), new BeyondParityDataMapData(packOutput, lookupProvider));
         // Tags
         BeyondParityBlockTagData blockTags = new BeyondParityBlockTagData(packOutput, lookupProvider, fileHelper);
         generator.addProvider(event.includeServer(), blockTags);

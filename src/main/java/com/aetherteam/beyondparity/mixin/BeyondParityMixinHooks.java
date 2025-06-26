@@ -32,9 +32,10 @@ public class BeyondParityMixinHooks {
      * @return The {@link StructurePieceType}s that can have their chests replaced.
      */
     public static List<StructurePieceType> getValidPieceTypes() {
-        List<StructurePieceType> types = new ArrayList<>(); //todo this should use some kind of global list that can be added to
+        List<StructurePieceType> types = new ArrayList<>(); //todo this should use some kind of global list that can be added to so genesis can hook into it
         types.add(AetherStructurePieceTypes.SILVER_DUNGEON_ROOM.get());
         types.add(AetherStructurePieceTypes.BRONZE_DUNGEON_ROOM.get());
+        //types.add(GenesisStructurePieceTypes.BRONZE_DUNGEON_ROOM.get());
         return types;
     }
 }
