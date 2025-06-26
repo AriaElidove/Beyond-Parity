@@ -51,9 +51,9 @@ public class BeyondParityLanguageData extends AetherLanguageProvider {
 
         this.addContainerType(BeyondParityMenuTypes.HOLYSTONE_FURNACE, "Holystone Furnace");
 
-        this.addLore(BeyondParityBlocks.HOLYSTONE_HEADSTONE, "");
-        this.addLore(BeyondParityBlocks.HOLYSTONE_KEYSTONE, "");
-        this.addLore(BeyondParityBlocks.HOLYSTONE_HIGHLIGHT, "");
+        this.addLore(BeyondParityBlocks.HOLYSTONE_HEADSTONE, "A decorative variant of Holystone Bricks that can be oriented directionally. The top has rounded carvings resembling a Valkyrie.");
+        this.addLore(BeyondParityBlocks.HOLYSTONE_KEYSTONE, "A decorative variant of Holystone Bricks that can be oriented directionally. Useful for bases or arches in your builds.");
+        this.addLore(BeyondParityBlocks.HOLYSTONE_HIGHLIGHT, "A decorative variant of Holystone Bricks that can be oriented directionally. This block can work for adding variation and accenting among other bricks.");
         this.addLore(BeyondParityBlocks.SKYROOT_CRAFTING_TABLE, "A workbench made of Skyroot, capable of crafting anything you might need.");
         this.addLore(BeyondParityBlocks.HOLYSTONE_FURNACE, "A furnace constructed from Holystone. This can be used to cook both ores and food while surviving in the Aether.");
         this.addLore(BeyondParityBlocks.SKYROOT_CHEST, "A Skyroot container that can be used to store all the goods you collect on your adventures.");
