@@ -1,5 +1,6 @@
 package com.aetherteam.beyondparity;
 
+import com.aetherteam.aether.world.structurepiece.AetherStructurePieceTypes;
 import com.aetherteam.beyondparity.block.BeyondParityBlocks;
 import com.aetherteam.beyondparity.blockentity.BeyondParityBlockEntityTypes;
 import com.aetherteam.beyondparity.data.BeyondParityData;
@@ -8,6 +9,7 @@ import com.aetherteam.beyondparity.event.listeners.ToolAbilityListener;
 import com.aetherteam.beyondparity.inventory.menu.BeyondParityMenuTypes;
 import com.aetherteam.beyondparity.item.BeyondParityCreativeTabs;
 import com.aetherteam.beyondparity.item.BeyondParityItems;
+import com.aetherteam.beyondparity.mixin.BeyondParityMixinHooks;
 import com.mojang.logging.LogUtils;
 import net.neoforged.bus.api.IEventBus;
 import net.neoforged.fml.ModContainer;
@@ -48,6 +50,9 @@ public class BeyondParity { //todo programmer art resource pack
     public void commonSetup(FMLCommonSetupEvent event) {
         event.enqueueWork(() -> {
             BeyondParityBlocks.registerFlammability();
+
+            BeyondParityMixinHooks.ROOMS_TO_REPLACE_CHESTS_IN.add(AetherStructurePieceTypes.SILVER_DUNGEON_ROOM.get());
+            BeyondParityMixinHooks.ROOMS_TO_REPLACE_CHESTS_IN.add(AetherStructurePieceTypes.BRONZE_DUNGEON_ROOM.get());
         });
     }
 
