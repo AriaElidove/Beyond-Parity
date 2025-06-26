@@ -1,7 +1,5 @@
 package com.aetherteam.beyondparity.event.hooks;
 
-import com.aetherteam.aether.block.AetherBlocks;
-import com.aetherteam.beyondparity.BeyondParity;
 import com.aetherteam.beyondparity.block.BeyondParityBlocks;
 import com.google.common.collect.ImmutableMap;
 import net.minecraft.core.BlockPos;
@@ -31,6 +29,11 @@ public class AbilityHooks {
                 .put(BeyondParityBlocks.ENCHANTED_GRASS_BLOCK.get(), Blocks.FARMLAND)
                 .build();
 
+        public static final Map<Block, Block> STRIPPABLES = (new ImmutableMap.Builder<Block, Block>())
+                .put(BeyondParityBlocks.SKYROOT_LOG_WALL.get(), BeyondParityBlocks.STRIPPED_SKYROOT_LOG_WALL.get())
+                .put(BeyondParityBlocks.SKYROOT_WOOD_WALL.get(), BeyondParityBlocks.STRIPPED_SKYROOT_WOOD_WALL.get())
+                .build();
+
         /**
          * Handles modifying blocks when a {@link ItemAbility} is performed on them.
          *
@@ -52,6 +55,10 @@ public class AbilityHooks {
                     if (TILLABLES.containsKey(oldBlock)) {
                         return TILLABLES.get(oldBlock).withPropertiesOf(old);
                     }
+                }
+            } else if (action == ItemAbilities.AXE_STRIP) {
+                if (STRIPPABLES.containsKey(oldBlock)) {
+                    return STRIPPABLES.get(oldBlock).withPropertiesOf(old);
                 }
             }
             return old;

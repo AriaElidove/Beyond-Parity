@@ -8,7 +8,6 @@ import com.aetherteam.aether.data.providers.AetherBlockStateProvider;
 import com.aetherteam.beyondparity.block.BeyondParityBlocks;
 import net.minecraft.core.Direction;
 import net.minecraft.data.PackOutput;
-import net.minecraft.data.models.model.ModelLocationUtils;
 import net.minecraft.resources.ResourceLocation;
 import net.minecraft.world.level.block.*;
 import net.minecraft.world.level.block.state.properties.AttachFace;
@@ -16,7 +15,6 @@ import net.minecraft.world.level.block.state.properties.BedPart;
 import net.minecraft.world.level.block.state.properties.BlockStateProperties;
 import net.neoforged.neoforge.client.model.generators.ConfiguredModel;
 import net.neoforged.neoforge.client.model.generators.ModelFile;
-import net.neoforged.neoforge.client.model.generators.VariantBlockStateBuilder;
 import net.neoforged.neoforge.common.data.ExistingFileHelper;
 
 public abstract class BeyondParityBlockStateProvider extends AetherBlockStateProvider {
@@ -199,15 +197,6 @@ public abstract class BeyondParityBlockStateProvider extends AetherBlockStatePro
                 .part().modelFile(sideAlt).rotationY(90).addModel()
                     .condition(BlockStateProperties.WEST, true)
                 .end();
-    }
-
-    public void weightedPressurePlateBlock(WeightedPressurePlateBlock block, ResourceLocation texture) {
-        ModelFile pressurePlate = this.models().pressurePlate(name(block), texture);
-        ModelFile pressurePlateDown = this.models().pressurePlateDown(name(block) + "_down", texture);
-        VariantBlockStateBuilder.PartialBlockstate builder = this.getVariantBuilder(block).partialState().with(WeightedPressurePlateBlock.POWER, 0).addModels(new ConfiguredModel(pressurePlate));
-        for (int i = 1; i < 16; i++) {
-            builder = builder.partialState().with(WeightedPressurePlateBlock.POWER, i).addModels(new ConfiguredModel(pressurePlateDown));
-        }
     }
 
     public void lever(Block block) {

@@ -1,8 +1,10 @@
 package com.aetherteam.beyondparity.block;
 
 import com.aetherteam.aether.block.miscellaneous.FacingPillarBlock;
+import com.aetherteam.aether.mixin.mixins.common.accessor.FireBlockAccessor;
 import com.aetherteam.beyondparity.BeyondParity;
 import com.aetherteam.beyondparity.block.dungeon.SkyrootChestMimicBlock;
+import com.aetherteam.beyondparity.block.natural.DoubleDropsWall;
 import com.aetherteam.beyondparity.block.natural.EnchantedGrassBlock;
 import com.aetherteam.beyondparity.block.utility.*;
 import com.aetherteam.beyondparity.blockentity.*;
@@ -27,6 +29,11 @@ public class BeyondParityBlocks {
     public static final DeferredRegister.Blocks BLOCKS = DeferredRegister.createBlocks(BeyondParity.MODID);
 
     public static final DeferredBlock<Block> ENCHANTED_GRASS_BLOCK = register("enchanted_grass_block", () -> new EnchantedGrassBlock(Block.Properties.of().mapColor(MapColor.GOLD).randomTicks().strength(0.2F).sound(SoundType.GRASS)));
+
+    public static final DeferredBlock<WallBlock> SKYROOT_LOG_WALL = register("skyroot_log_wall", () -> new DoubleDropsWall(Block.Properties.of().mapColor(MapColor.WOOD).instrument(NoteBlockInstrument.BASS).ignitedByLava().strength(2.0F).sound(SoundType.WOOD)));
+    public static final DeferredBlock<WallBlock> STRIPPED_SKYROOT_LOG_WALL = register("stripped_skyroot_log_wall", () -> new WallBlock(Block.Properties.of().mapColor(MapColor.WOOD).instrument(NoteBlockInstrument.BASS).ignitedByLava().strength(2.0F).sound(SoundType.WOOD)));
+    public static final DeferredBlock<WallBlock> SKYROOT_WOOD_WALL = register("skyroot_wood_wall", () -> new DoubleDropsWall(Block.Properties.of().mapColor(MapColor.WOOD).instrument(NoteBlockInstrument.BASS).ignitedByLava().strength(2.0F).sound(SoundType.WOOD)));
+    public static final DeferredBlock<WallBlock> STRIPPED_SKYROOT_WOOD_WALL = register("stripped_skyroot_wood_wall", () -> new WallBlock(Block.Properties.of().mapColor(MapColor.WOOD).instrument(NoteBlockInstrument.BASS).ignitedByLava().strength(2.0F).sound(SoundType.WOOD)));
 
     public static final DeferredBlock<Block> CHISELED_HOLYSTONE_BRICKS = register("chiseled_holystone_bricks", () -> new Block(Block.Properties.of().mapColor(MapColor.WOOL).instrument(NoteBlockInstrument.BASEDRUM).strength(2.0F, 10.0F).requiresCorrectToolForDrops()));
     public static final DeferredBlock<FacingPillarBlock> HOLYSTONE_HEADSTONE = register("holystone_headstone", () -> new FacingPillarBlock(Block.Properties.of().mapColor(MapColor.WOOL).instrument(NoteBlockInstrument.BASEDRUM).strength(2.0F, 10.0F).requiresCorrectToolForDrops()));
@@ -64,6 +71,14 @@ public class BeyondParityBlocks {
     public static final DeferredBlock<BedBlock> BLACK_SKYROOT_BED = register("black_skyroot_bed", () -> new DyedSkyrootBedBlock(DyeColor.BLACK, Block.Properties.ofFullCopy(Blocks.WHITE_BED)));
 
     public static final DeferredBlock<Block> SKYROOT_CHEST_MIMIC = register("skyroot_chest_mimic", () -> new SkyrootChestMimicBlock(Block.Properties.ofFullCopy(SKYROOT_CHEST.get()).noLootTable()));
+
+    public static void registerFlammability() {
+        FireBlockAccessor fireBlockAccessor = (FireBlockAccessor) Blocks.FIRE;
+        fireBlockAccessor.callSetFlammable(BeyondParityBlocks.SKYROOT_LOG_WALL.get(), 5, 5);
+        fireBlockAccessor.callSetFlammable(BeyondParityBlocks.STRIPPED_SKYROOT_LOG_WALL.get(), 5, 5);
+        fireBlockAccessor.callSetFlammable(BeyondParityBlocks.SKYROOT_WOOD_WALL.get(), 5, 5);
+        fireBlockAccessor.callSetFlammable(BeyondParityBlocks.STRIPPED_SKYROOT_WOOD_WALL.get(), 5, 5);
+    }
 
     private static <T extends Block> DeferredBlock<T> baseRegister(String name, Supplier<? extends T> block, Function<DeferredBlock<T>, Supplier<? extends Item>> item) {
         DeferredBlock<T> register = BLOCKS.register(name, block);

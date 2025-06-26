@@ -13,6 +13,10 @@ public class BeyondParityCreativeTabs {
     public static void buildCreativeModeTabs(BuildCreativeModeTabContentsEvent event) {
         ResourceKey<CreativeModeTab> tab = event.getTabKey();
         if (tab == AetherCreativeTabs.AETHER_BUILDING_BLOCKS.getKey()) {
+            event.insertAfter(new ItemStack(AetherBlocks.SKYROOT_LOG.get()), new ItemStack(BeyondParityBlocks.SKYROOT_LOG_WALL.get()), CreativeModeTab.TabVisibility.PARENT_AND_SEARCH_TABS);
+            event.insertAfter(new ItemStack(AetherBlocks.STRIPPED_SKYROOT_LOG.get()), new ItemStack(BeyondParityBlocks.STRIPPED_SKYROOT_LOG_WALL.get()), CreativeModeTab.TabVisibility.PARENT_AND_SEARCH_TABS);
+            event.insertAfter(new ItemStack(AetherBlocks.SKYROOT_WOOD.get()), new ItemStack(BeyondParityBlocks.SKYROOT_WOOD_WALL.get()), CreativeModeTab.TabVisibility.PARENT_AND_SEARCH_TABS);
+            event.insertAfter(new ItemStack(AetherBlocks.STRIPPED_SKYROOT_WOOD.get()), new ItemStack(BeyondParityBlocks.STRIPPED_SKYROOT_WOOD_WALL.get()), CreativeModeTab.TabVisibility.PARENT_AND_SEARCH_TABS);
             event.insertAfter(new ItemStack(AetherBlocks.HOLYSTONE_BRICK_WALL.get()), new ItemStack(BeyondParityBlocks.CHISELED_HOLYSTONE_BRICKS.get()), CreativeModeTab.TabVisibility.PARENT_AND_SEARCH_TABS);
             event.insertAfter(new ItemStack(BeyondParityBlocks.CHISELED_HOLYSTONE_BRICKS.get()), new ItemStack(BeyondParityBlocks.HOLYSTONE_HEADSTONE.get()), CreativeModeTab.TabVisibility.PARENT_AND_SEARCH_TABS);
             event.insertAfter(new ItemStack(BeyondParityBlocks.HOLYSTONE_HEADSTONE.get()), new ItemStack(BeyondParityBlocks.HOLYSTONE_HIGHLIGHT.get()), CreativeModeTab.TabVisibility.PARENT_AND_SEARCH_TABS);
@@ -24,6 +28,7 @@ public class BeyondParityCreativeTabs {
         }
         if (tab == AetherCreativeTabs.AETHER_NATURAL_BLOCKS.getKey()) {
             event.insertAfter(new ItemStack(AetherBlocks.ENCHANTED_AETHER_GRASS_BLOCK.get()), new ItemStack(BeyondParityBlocks.ENCHANTED_GRASS_BLOCK.get()), CreativeModeTab.TabVisibility.PARENT_AND_SEARCH_TABS);
+            event.insertAfter(new ItemStack(AetherBlocks.SKYROOT_LOG.get()), new ItemStack(BeyondParityBlocks.SKYROOT_LOG_WALL.get()), CreativeModeTab.TabVisibility.PARENT_AND_SEARCH_TABS);
         }
         if (tab == AetherCreativeTabs.AETHER_DUNGEON_BLOCKS.getKey()) {
             event.insertAfter(new ItemStack(AetherBlocks.CHEST_MIMIC.get()), new ItemStack(BeyondParityBlocks.SKYROOT_CHEST_MIMIC.get()), CreativeModeTab.TabVisibility.PARENT_AND_SEARCH_TABS);
@@ -59,7 +64,9 @@ public class BeyondParityCreativeTabs {
             event.insertAfter(new ItemStack(AetherBlocks.HOLYSTONE_PRESSURE_PLATE.get()), new ItemStack(BeyondParityBlocks.ZANITE_PRESSURE_PLATE.get()), CreativeModeTab.TabVisibility.PARENT_AND_SEARCH_TABS);
             event.insertAfter(new ItemStack(AetherBlocks.SKYROOT_DOOR.get()), new ItemStack(BeyondParityBlocks.ZANITE_DOOR.get()), CreativeModeTab.TabVisibility.PARENT_AND_SEARCH_TABS);
             event.insertAfter(new ItemStack(AetherBlocks.SKYROOT_TRAPDOOR.get()), new ItemStack(BeyondParityBlocks.ZANITE_TRAPDOOR.get()), CreativeModeTab.TabVisibility.PARENT_AND_SEARCH_TABS);
-
+        }
+        if (tab == AetherCreativeTabs.AETHER_INGREDIENTS.getKey()) {
+            event.insertAfter(new ItemStack(AetherItems.SWET_BALL.get()), new ItemStack(BeyondParityItems.GOLDEN_SWET_BALL.get()), CreativeModeTab.TabVisibility.PARENT_AND_SEARCH_TABS);
         }
         if (tab == AetherCreativeTabs.AETHER_SPAWN_EGGS.getKey()) {
             event.insertAfter(new ItemStack(AetherItems.SHEEPUFF_SPAWN_EGG.get()), new ItemStack(BeyondParityItems.SKYROOT_CHEST_MIMIC_SPAWN_EGG.get()), CreativeModeTab.TabVisibility.PARENT_AND_SEARCH_TABS);

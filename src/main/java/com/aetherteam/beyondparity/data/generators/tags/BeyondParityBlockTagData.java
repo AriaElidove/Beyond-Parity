@@ -1,8 +1,8 @@
 package com.aetherteam.beyondparity.data.generators.tags;
 
 import com.aetherteam.aether.AetherTags;
-import com.aetherteam.aether.block.AetherBlocks;
 import com.aetherteam.beyondparity.BeyondParity;
+import com.aetherteam.beyondparity.BeyondParityTags;
 import com.aetherteam.beyondparity.block.BeyondParityBlocks;
 import net.minecraft.core.HolderLookup;
 import net.minecraft.data.PackOutput;
@@ -21,6 +21,13 @@ public class BeyondParityBlockTagData extends BlockTagsProvider {
 
     @Override
     public void addTags(HolderLookup.Provider provider) {
+        // Beyond Parity
+        this.tag(BeyondParityTags.Blocks.LOG_WALLS).add(
+                BeyondParityBlocks.SKYROOT_LOG_WALL.get(),
+                BeyondParityBlocks.STRIPPED_SKYROOT_LOG_WALL.get(),
+                BeyondParityBlocks.SKYROOT_WOOD_WALL.get(),
+                BeyondParityBlocks.STRIPPED_SKYROOT_WOOD_WALL.get());
+
         // Aether
         this.tag(AetherTags.Blocks.TREATED_AS_VANILLA_BLOCK).add(
                 BeyondParityBlocks.ENCHANTED_GRASS_BLOCK.get());
@@ -30,6 +37,10 @@ public class BeyondParityBlockTagData extends BlockTagsProvider {
                 BeyondParityBlocks.SKYROOT_CHEST_MIMIC.get()
         );
         this.tag(AetherTags.Blocks.TREATED_AS_AETHER_BLOCK).add(
+                BeyondParityBlocks.SKYROOT_LOG_WALL.get(),
+                BeyondParityBlocks.STRIPPED_SKYROOT_LOG_WALL.get(),
+                BeyondParityBlocks.SKYROOT_WOOD_WALL.get(),
+                BeyondParityBlocks.STRIPPED_SKYROOT_WOOD_WALL.get(),
                 BeyondParityBlocks.CHISELED_HOLYSTONE_BRICKS.get(),
                 BeyondParityBlocks.HOLYSTONE_HEADSTONE.get(),
                 BeyondParityBlocks.HOLYSTONE_KEYSTONE.get(),
@@ -69,6 +80,8 @@ public class BeyondParityBlockTagData extends BlockTagsProvider {
                 BeyondParityBlocks.ENCHANTED_GRASS_BLOCK.get());
         this.tag(BlockTags.BAMBOO_PLANTABLE_ON).add(
                 BeyondParityBlocks.ENCHANTED_GRASS_BLOCK.get());
+        this.tag(BlockTags.LOGS_THAT_BURN).addTag(BeyondParityTags.Blocks.LOG_WALLS);
+        this.tag(BlockTags.LOGS).addTag(BeyondParityTags.Blocks.LOG_WALLS);
         this.tag(BlockTags.CLIMBABLE).add(
                 BeyondParityBlocks.SKYROOT_LADDER.get());
         this.tag(BlockTags.DOORS).add(
@@ -77,6 +90,11 @@ public class BeyondParityBlockTagData extends BlockTagsProvider {
                 BeyondParityBlocks.ZANITE_TRAPDOOR.get());
         this.tag(BlockTags.PRESSURE_PLATES).add(
                 BeyondParityBlocks.ZANITE_PRESSURE_PLATE.get());
+        this.tag(BlockTags.WALLS).add(
+                BeyondParityBlocks.SKYROOT_LOG_WALL.get(),
+                BeyondParityBlocks.STRIPPED_SKYROOT_LOG_WALL.get(),
+                BeyondParityBlocks.SKYROOT_WOOD_WALL.get(),
+                BeyondParityBlocks.STRIPPED_SKYROOT_WOOD_WALL.get());
         this.tag(BlockTags.BEDS).add(
                 BeyondParityBlocks.WHITE_SKYROOT_BED.get(),
                 BeyondParityBlocks.ORANGE_SKYROOT_BED.get(),
@@ -107,6 +125,10 @@ public class BeyondParityBlockTagData extends BlockTagsProvider {
         this.tag(BlockTags.MINEABLE_WITH_SHOVEL).add(
                 BeyondParityBlocks.ENCHANTED_GRASS_BLOCK.get());
         this.tag(BlockTags.MINEABLE_WITH_AXE).add(
+                BeyondParityBlocks.SKYROOT_LOG_WALL.get(),
+                BeyondParityBlocks.STRIPPED_SKYROOT_LOG_WALL.get(),
+                BeyondParityBlocks.SKYROOT_WOOD_WALL.get(),
+                BeyondParityBlocks.STRIPPED_SKYROOT_WOOD_WALL.get(),
                 BeyondParityBlocks.SKYROOT_CHEST.get(),
                 BeyondParityBlocks.SKYROOT_TRAPPED_CHEST.get(),
                 BeyondParityBlocks.SKYROOT_CRAFTING_TABLE.get(),
@@ -134,6 +156,7 @@ public class BeyondParityBlockTagData extends BlockTagsProvider {
                 BeyondParityBlocks.ENCHANTED_GRASS_BLOCK.get());
         this.tag(BlockTags.SNIFFER_DIGGABLE_BLOCK).add(
                 BeyondParityBlocks.ENCHANTED_GRASS_BLOCK.get());
+        this.tag(BlockTags.SNAPS_GOAT_HORN).addTag(BeyondParityTags.Blocks.LOG_WALLS);
 
         // Forge
         this.tag(Tags.Blocks.CHESTS_WOODEN).add(BeyondParityBlocks.SKYROOT_CHEST.get());

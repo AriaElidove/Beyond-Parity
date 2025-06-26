@@ -1,8 +1,9 @@
-// 1.21.1	2025-05-07T11:56:57.0479369	Tags for minecraft:block mod id aether_beyond_parity
+// 1.21.1	2025-06-26T11:39:53.0162194	Tags for minecraft:block mod id aether_beyond_parity
 5bc6eb4b53144926629c5f0252ef3c4ea24e4675 data/aether/tags/block/enchanted_grass.json
 1f3a1568ee5bfbda8961d8e7723c16dc2308e5fe data/aether/tags/block/non_tunnel_replaceable.json
-ba21d364585439e3ef10cb6687cb04432a6deed0 data/aether/tags/block/treated_as_aether_block.json
+79ac075460c52a581c89c95875588918250e64fb data/aether/tags/block/treated_as_aether_block.json
 5bc6eb4b53144926629c5f0252ef3c4ea24e4675 data/aether/tags/block/treated_as_vanilla_block.json
+b1ff18790556b3cbeae275c38ac2d0af47b7b301 data/aether_beyond_parity/tags/block/log_walls.json
 02f6f88021a0ad764cc79475471a52a0ea92bf4f data/c/tags/block/chests/wooden.json
 5bc6eb4b53144926629c5f0252ef3c4ea24e4675 data/minecraft/tags/block/bamboo_plantable_on.json
 f23b89540ca4e73b288bb260779c308a6686cd21 data/minecraft/tags/block/beds.json
@@ -11,11 +12,15 @@ cb2aa3d458c2f5e7317d31ef19d4b22d1ecbbbff data/minecraft/tags/block/climbable.jso
 5bc6eb4b53144926629c5f0252ef3c4ea24e4675 data/minecraft/tags/block/dirt.json
 63d76fdf56806f52abaecff40f43fdbca5c14d33 data/minecraft/tags/block/doors.json
 5bc6eb4b53144926629c5f0252ef3c4ea24e4675 data/minecraft/tags/block/enderman_holdable.json
-6e62c7add639742e6e88e48ff991868533a194b1 data/minecraft/tags/block/mineable/axe.json
+393e7a29cc034f04e6ad3afdeff6d1d585f8959f data/minecraft/tags/block/logs.json
+393e7a29cc034f04e6ad3afdeff6d1d585f8959f data/minecraft/tags/block/logs_that_burn.json
+799c598124069f3f5e16d3a5fc108362f2f6150a data/minecraft/tags/block/mineable/axe.json
 e7900cc0f384ff52571752336cb19cc7079727ea data/minecraft/tags/block/mineable/pickaxe.json
 5bc6eb4b53144926629c5f0252ef3c4ea24e4675 data/minecraft/tags/block/mineable/shovel.json
 002848d2f72eb230b076162ff066a51233dc74a7 data/minecraft/tags/block/pressure_plates.json
 5bc6eb4b53144926629c5f0252ef3c4ea24e4675 data/minecraft/tags/block/sculk_replaceable.json
+393e7a29cc034f04e6ad3afdeff6d1d585f8959f data/minecraft/tags/block/snaps_goat_horn.json
 5bc6eb4b53144926629c5f0252ef3c4ea24e4675 data/minecraft/tags/block/sniffer_diggable_block.json
 1c64beea5a456380c03db18384a539510bf9dcc2 data/minecraft/tags/block/trapdoors.json
 5bc6eb4b53144926629c5f0252ef3c4ea24e4675 data/minecraft/tags/block/valid_spawn.json
+b1ff18790556b3cbeae275c38ac2d0af47b7b301 data/minecraft/tags/block/walls.json

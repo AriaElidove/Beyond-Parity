@@ -5,6 +5,7 @@ import com.aetherteam.aether.block.AetherBlocks;
 import com.aetherteam.beyondparity.BeyondParity;
 import com.aetherteam.beyondparity.BeyondParityTags;
 import com.aetherteam.beyondparity.block.BeyondParityBlocks;
+import com.aetherteam.beyondparity.item.BeyondParityItems;
 import net.minecraft.core.HolderLookup;
 import net.minecraft.data.PackOutput;
 import net.minecraft.data.tags.ItemTagsProvider;
@@ -24,12 +25,29 @@ public class BeyondParityItemTagData extends ItemTagsProvider {
     @Override
     public void addTags(HolderLookup.Provider provider) {
         // Beyond Parity
+        this.copy(BeyondParityTags.Blocks.LOG_WALLS, BeyondParityTags.Items.LOG_WALLS);
+
         this.tag(BeyondParityTags.Items.SKYROOT_LADDER_CRAFTING).addTag(
                 AetherTags.Items.SKYROOT_STICKS);
         this.tag(BeyondParityTags.Items.HOLYSTONE_FURNACE_CRAFTING).add(
                 AetherBlocks.HOLYSTONE.get().asItem());
 
+        // Aether
+        this.tag(AetherTags.Items.SWET_BALLS).add(BeyondParityItems.GOLDEN_SWET_BALL.get());
+        this.tag(AetherTags.Items.CRAFTS_SKYROOT_PLANKS).add(
+                BeyondParityBlocks.SKYROOT_LOG_WALL.get().asItem(),
+                BeyondParityBlocks.STRIPPED_SKYROOT_LOG_WALL.get().asItem(),
+                BeyondParityBlocks.SKYROOT_WOOD_WALL.get().asItem(),
+                BeyondParityBlocks.STRIPPED_SKYROOT_WOOD_WALL.get().asItem());
+
         // Vanilla
+        this.tag(ItemTags.LOGS_THAT_BURN).addTag( // Charcoal Recipes
+                BeyondParityTags.Items.LOG_WALLS);
+        this.tag(ItemTags.WALLS).add(
+                BeyondParityBlocks.SKYROOT_LOG_WALL.get().asItem(),
+                BeyondParityBlocks.STRIPPED_SKYROOT_LOG_WALL.get().asItem(),
+                BeyondParityBlocks.SKYROOT_WOOD_WALL.get().asItem(),
+                BeyondParityBlocks.STRIPPED_SKYROOT_WOOD_WALL.get().asItem());
         this.tag(ItemTags.BEDS).add(
                 BeyondParityBlocks.WHITE_SKYROOT_BED.get().asItem(),
                 BeyondParityBlocks.ORANGE_SKYROOT_BED.get().asItem(),

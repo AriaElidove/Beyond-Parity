@@ -15,9 +15,17 @@ public class BeyondParityLanguageData extends AetherLanguageProvider {
 
     @Override
     protected void addTranslations() {
+        this.addItem(BeyondParityItems.GOLDEN_SWET_BALL, "Golden Swet Ball");
         this.addItem(BeyondParityItems.SKYROOT_CHEST_MIMIC_SPAWN_EGG, "Skyroot Chest Mimic Spawn Egg");
 
+        this.addPerItemAbilityTooltip(BeyondParityItems.GOLDEN_SWET_BALL.get(), 1,"\u00A79Ability:\u00A7r Grows Grass");
+        this.addPerItemAbilityTooltip(BeyondParityItems.GOLDEN_SWET_BALL.get(), 2,"\u00A73Use:\u00A7r Right-Click Block");
+
         this.addBlock(BeyondParityBlocks.ENCHANTED_GRASS_BLOCK, "Enchanted Grass Block");
+        this.addBlock(BeyondParityBlocks.SKYROOT_LOG_WALL, "Skyroot Log Wall");
+        this.addBlock(BeyondParityBlocks.STRIPPED_SKYROOT_LOG_WALL, "Stripped Skyroot Log Wall");
+        this.addBlock(BeyondParityBlocks.SKYROOT_WOOD_WALL, "Skyroot Wood Wall");
+        this.addBlock(BeyondParityBlocks.STRIPPED_SKYROOT_WOOD_WALL, "Stripped Skyroot Wood Wall");
         this.addBlock(BeyondParityBlocks.CHISELED_HOLYSTONE_BRICKS, "Chiseled Holystone Bricks");
         this.addBlock(BeyondParityBlocks.HOLYSTONE_HEADSTONE, "Holystone Headstone");
         this.addBlock(BeyondParityBlocks.HOLYSTONE_KEYSTONE, "Holystone Keystone");
@@ -54,6 +62,12 @@ public class BeyondParityLanguageData extends AetherLanguageProvider {
 
         this.addContainerType(BeyondParityMenuTypes.HOLYSTONE_FURNACE, "Holystone Furnace");
 
+        this.addLore(BeyondParityItems.GOLDEN_SWET_BALL, "A gooey orb that is dropped from Golden Swets. It can be used to fertilize soil. Another use is to put it alongside String to make a Lead.");
+        this.addLore(BeyondParityBlocks.ENCHANTED_GRASS_BLOCK, "A Grass Block that has been enchanted to allow for increasing harvest rates of Blue Berries.");
+        this.addLore(BeyondParityBlocks.SKYROOT_LOG_WALL, "Crafted from Skyroot Logs. Can be used for decorative enclosures and defenses. Great for keeping nasty intruders away!");
+        this.addLore(BeyondParityBlocks.STRIPPED_SKYROOT_LOG_WALL, "Crafted from Stripped Skyroot Logs. Can be used for decorative enclosures and defenses. Great for keeping nasty intruders away!");
+        this.addLore(BeyondParityBlocks.SKYROOT_WOOD_WALL, "Crafted from Skyroot Wood. Can be used for decorative enclosures and defenses. Great for keeping nasty intruders away!");
+        this.addLore(BeyondParityBlocks.STRIPPED_SKYROOT_WOOD_WALL, "Crafted from Stripped Skyroot Wood. Can be used for decorative enclosures and defenses. Great for keeping nasty intruders away!");
         this.addLore(BeyondParityBlocks.HOLYSTONE_HEADSTONE, "A decorative variant of Holystone Bricks that can be oriented directionally. The top has rounded carvings resembling a Valkyrie.");
         this.addLore(BeyondParityBlocks.HOLYSTONE_KEYSTONE, "A decorative variant of Holystone Bricks that can be oriented directionally. Useful for bases or arches in your builds.");
         this.addLore(BeyondParityBlocks.HOLYSTONE_HIGHLIGHT, "A decorative variant of Holystone Bricks that can be oriented directionally. This block can work for adding variation and accenting among other bricks.");

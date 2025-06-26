@@ -12,6 +12,7 @@ import com.mojang.logging.LogUtils;
 import net.neoforged.bus.api.IEventBus;
 import net.neoforged.fml.ModContainer;
 import net.neoforged.fml.common.Mod;
+import net.neoforged.fml.event.lifecycle.FMLCommonSetupEvent;
 import net.neoforged.neoforge.common.NeoForge;
 import net.neoforged.neoforge.registries.DeferredRegister;
 import org.slf4j.Logger;
@@ -22,6 +23,7 @@ public class BeyondParity { //todo programmer art resource pack
     public static final Logger LOGGER = LogUtils.getLogger();
 
     public BeyondParity(ModContainer mod, IEventBus bus) {
+        bus.addListener(this::commonSetup);
         bus.addListener(BeyondParityData::dataSetup);
 
         bus.addListener(BeyondParityCreativeTabs::buildCreativeModeTabs);
@@ -41,6 +43,12 @@ public class BeyondParity { //todo programmer art resource pack
         for (DeferredRegister<?> register : registers) {
             register.register(bus);
         }
+    }
+
+    public void commonSetup(FMLCommonSetupEvent event) {
+        event.enqueueWork(() -> {
+            BeyondParityBlocks.registerFlammability();
+        });
     }
 
     public void eventSetup(IEventBus neoBus) {

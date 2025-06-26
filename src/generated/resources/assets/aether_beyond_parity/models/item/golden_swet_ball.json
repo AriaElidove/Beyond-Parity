@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "aether_beyond_parity:item/materials/golden_swet_ball"
+  }
+}

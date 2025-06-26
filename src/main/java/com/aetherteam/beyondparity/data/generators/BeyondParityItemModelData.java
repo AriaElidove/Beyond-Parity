@@ -1,5 +1,7 @@
 package com.aetherteam.beyondparity.data.generators;
 
+import com.aetherteam.aether.Aether;
+import com.aetherteam.aether.block.AetherBlocks;
 import com.aetherteam.beyondparity.BeyondParity;
 import com.aetherteam.beyondparity.block.BeyondParityBlocks;
 import com.aetherteam.beyondparity.item.BeyondParityItems;
@@ -14,9 +16,14 @@ public class BeyondParityItemModelData extends NitrogenItemModelProvider {
 
     @Override
     protected void registerModels() {
+        this.item(BeyondParityItems.GOLDEN_SWET_BALL.get(), "materials/");
         this.eggItem(BeyondParityItems.SKYROOT_CHEST_MIMIC_SPAWN_EGG.get());
 
         this.itemBlock(BeyondParityBlocks.ENCHANTED_GRASS_BLOCK.get());
+        this.itemLogWallBlock(BeyondParityBlocks.SKYROOT_LOG_WALL.get(), AetherBlocks.SKYROOT_LOG.get(), "natural/", Aether.MODID);
+        this.itemLogWallBlock(BeyondParityBlocks.STRIPPED_SKYROOT_LOG_WALL.get(), AetherBlocks.STRIPPED_SKYROOT_LOG.get(), "natural/", Aether.MODID);
+        this.itemWoodWallBlock(BeyondParityBlocks.SKYROOT_WOOD_WALL.get(), AetherBlocks.SKYROOT_LOG.get(), "natural/", Aether.MODID);
+        this.itemWoodWallBlock(BeyondParityBlocks.STRIPPED_SKYROOT_WOOD_WALL.get(), AetherBlocks.STRIPPED_SKYROOT_LOG.get(), "natural/", Aether.MODID);
         this.itemBlock(BeyondParityBlocks.CHISELED_HOLYSTONE_BRICKS.get());
         this.itemBlock(BeyondParityBlocks.HOLYSTONE_HEADSTONE.get());
         this.itemBlock(BeyondParityBlocks.HOLYSTONE_KEYSTONE.get());

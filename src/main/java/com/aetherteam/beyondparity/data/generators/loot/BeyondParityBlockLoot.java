@@ -1,8 +1,7 @@
 package com.aetherteam.beyondparity.data.generators.loot;
 
-import com.aetherteam.aether.block.AetherBlocks;
+import com.aetherteam.aether.data.providers.AetherBlockLootSubProvider;
 import com.aetherteam.beyondparity.block.BeyondParityBlocks;
-import com.aetherteam.nitrogen.data.providers.NitrogenBlockLootSubProvider;
 import net.minecraft.core.HolderLookup;
 import net.minecraft.world.flag.FeatureFlags;
 import net.minecraft.world.item.Item;
@@ -15,7 +14,7 @@ import java.util.Set;
 import java.util.function.Supplier;
 import java.util.stream.Collectors;
 
-public class BeyondParityBlockLoot extends NitrogenBlockLootSubProvider {
+public class BeyondParityBlockLoot extends AetherBlockLootSubProvider {
     private static final Set<Item> EXPLOSION_RESISTANT = Set.of();
 
     public BeyondParityBlockLoot(HolderLookup.Provider registries) {
@@ -25,6 +24,10 @@ public class BeyondParityBlockLoot extends NitrogenBlockLootSubProvider {
     @Override
     public void generate() {
         this.add(BeyondParityBlocks.ENCHANTED_GRASS_BLOCK.get(), (block) -> this.createSingleItemTableWithSilkTouch(block, Blocks.DIRT));
+        this.dropSelfDouble(BeyondParityBlocks.SKYROOT_LOG_WALL.get());
+        this.dropSelf(BeyondParityBlocks.STRIPPED_SKYROOT_LOG_WALL.get());
+        this.dropSelfDouble(BeyondParityBlocks.SKYROOT_WOOD_WALL.get());
+        this.dropSelf(BeyondParityBlocks.STRIPPED_SKYROOT_WOOD_WALL.get());
         this.dropSelf(BeyondParityBlocks.CHISELED_HOLYSTONE_BRICKS.get());
         this.dropSelf(BeyondParityBlocks.HOLYSTONE_HEADSTONE.get());
         this.dropSelf(BeyondParityBlocks.HOLYSTONE_KEYSTONE.get());

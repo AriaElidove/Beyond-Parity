@@ -82,7 +82,12 @@ public class BeyondParityRecipeData extends BeyondParityRecipeProvider {
         BeyondParityRecipeProvider.bedFromPlanksAndWool(consumer, BeyondParityBlocks.RED_SKYROOT_BED, Blocks.RED_WOOL);
         BeyondParityRecipeProvider.bedFromPlanksAndWool(consumer, BeyondParityBlocks.WHITE_SKYROOT_BED, Blocks.WHITE_WOOL);
         BeyondParityRecipeProvider.bedFromPlanksAndWool(consumer, BeyondParityBlocks.YELLOW_SKYROOT_BED, Blocks.YELLOW_WOOL);
-        
+
+        wall(consumer, RecipeCategory.DECORATIONS, BeyondParityBlocks.SKYROOT_LOG_WALL.get(), AetherBlocks.SKYROOT_LOG.get());
+        wall(consumer, RecipeCategory.DECORATIONS, BeyondParityBlocks.SKYROOT_WOOD_WALL.get(), AetherBlocks.SKYROOT_WOOD.get());
+        wall(consumer, RecipeCategory.DECORATIONS, BeyondParityBlocks.STRIPPED_SKYROOT_LOG_WALL.get(), AetherBlocks.STRIPPED_SKYROOT_LOG.get());
+        wall(consumer, RecipeCategory.DECORATIONS, BeyondParityBlocks.STRIPPED_SKYROOT_WOOD_WALL.get(), AetherBlocks.STRIPPED_SKYROOT_WOOD.get());
+
         chiseledBuilder(RecipeCategory.BUILDING_BLOCKS, BeyondParityBlocks.CHISELED_HOLYSTONE_BRICKS, Ingredient.of(AetherBlocks.HOLYSTONE_BRICK_SLAB))
                 .unlockedBy(getHasName(AetherBlocks.HOLYSTONE_BRICK_SLAB), has(AetherBlocks.HOLYSTONE_BRICK_SLAB))
                 .save(consumer);
