@@ -26,6 +26,7 @@ public class BeyondParityLanguageData extends AetherLanguageProvider {
         this.addBlock(BeyondParityBlocks.STRIPPED_SKYROOT_LOG_WALL, "Stripped Skyroot Log Wall");
         this.addBlock(BeyondParityBlocks.SKYROOT_WOOD_WALL, "Skyroot Wood Wall");
         this.addBlock(BeyondParityBlocks.STRIPPED_SKYROOT_WOOD_WALL, "Stripped Skyroot Wood Wall");
+        this.addBlock(BeyondParityBlocks.POLISHED_HOLYSTONE, "Polished Holystone");
         this.addBlock(BeyondParityBlocks.CHISELED_HOLYSTONE_BRICKS, "Chiseled Holystone Bricks");
         this.addBlock(BeyondParityBlocks.HOLYSTONE_HEADSTONE, "Holystone Headstone");
         this.addBlock(BeyondParityBlocks.HOLYSTONE_KEYSTONE, "Holystone Keystone");
@@ -57,6 +58,9 @@ public class BeyondParityLanguageData extends AetherLanguageProvider {
         this.addBlock(BeyondParityBlocks.ZANITE_TRAPDOOR, "Zanite Trapdoor");
         this.addBlock(BeyondParityBlocks.ZANITE_PRESSURE_PLATE, "Zanite Pressure Plate");
         this.addBlock(BeyondParityBlocks.HOLYSTONE_LEVER, "Holystone Lever");
+        this.addBlock(BeyondParityBlocks.POLISHED_HOLYSTONE_WALL, "Polished Holystone Wall");
+        this.addBlock(BeyondParityBlocks.POLISHED_HOLYSTONE_STAIRS, "Polished Holystone Stairs");
+        this.addBlock(BeyondParityBlocks.POLISHED_HOLYSTONE_SLAB, "Polished Holystone Slab");
 
         this.addEntityType(BeyondParityEntityTypes.SKYROOT_MIMIC, "Skyroot Mimic");
 

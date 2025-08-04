@@ -1,11 +1,11 @@
 {
   "parent": "minecraft:recipes/root",
   "criteria": {
-    "has_holystone": {
+    "has_polished_holystone": {
       "conditions": {
         "items": [
           {
-            "items": "aether:holystone"
+            "items": "aether_beyond_parity:polished_holystone"
           }
         ]
       },
@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "aether_beyond_parity:chiseled_holystone_bricks_from_holystone_stonecutting"
+        "recipe": "aether_beyond_parity:holystone_keystone_from_polished_holystone_stonecutting"
       },
       "trigger": "minecraft:recipe_unlocked"
     }
@@ -21,12 +21,12 @@
   "requirements": [
     [
       "has_the_recipe",
-      "has_holystone"
+      "has_polished_holystone"
     ]
   ],
   "rewards": {
     "recipes": [
-      "aether_beyond_parity:chiseled_holystone_bricks_from_holystone_stonecutting"
+      "aether_beyond_parity:holystone_keystone_from_polished_holystone_stonecutting"
     ]
   }
 }

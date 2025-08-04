@@ -1,5 +1,6 @@
 package com.aetherteam.beyondparity.block;
 
+import com.aetherteam.aether.block.AetherBlocks;
 import com.aetherteam.aether.block.miscellaneous.FacingPillarBlock;
 import com.aetherteam.aether.mixin.mixins.common.accessor.FireBlockAccessor;
 import com.aetherteam.beyondparity.BeyondParity;
@@ -35,6 +36,7 @@ public class BeyondParityBlocks {
     public static final DeferredBlock<WallBlock> SKYROOT_WOOD_WALL = register("skyroot_wood_wall", () -> new DoubleDropsWall(Block.Properties.of().mapColor(MapColor.WOOD).instrument(NoteBlockInstrument.BASS).ignitedByLava().strength(2.0F).sound(SoundType.WOOD)));
     public static final DeferredBlock<WallBlock> STRIPPED_SKYROOT_WOOD_WALL = register("stripped_skyroot_wood_wall", () -> new WallBlock(Block.Properties.of().mapColor(MapColor.WOOD).instrument(NoteBlockInstrument.BASS).ignitedByLava().strength(2.0F).sound(SoundType.WOOD)));
 
+    public static final DeferredBlock<Block> POLISHED_HOLYSTONE = register("polished_holystone", () -> new Block(Block.Properties.of().mapColor(MapColor.WOOL).instrument(NoteBlockInstrument.BASEDRUM).strength(1.5F, 6.0F).requiresCorrectToolForDrops()));
     public static final DeferredBlock<Block> CHISELED_HOLYSTONE_BRICKS = register("chiseled_holystone_bricks", () -> new Block(Block.Properties.of().mapColor(MapColor.WOOL).instrument(NoteBlockInstrument.BASEDRUM).strength(2.0F, 10.0F).requiresCorrectToolForDrops()));
     public static final DeferredBlock<FacingPillarBlock> HOLYSTONE_HEADSTONE = register("holystone_headstone", () -> new FacingPillarBlock(Block.Properties.of().mapColor(MapColor.WOOL).instrument(NoteBlockInstrument.BASEDRUM).strength(2.0F, 10.0F).requiresCorrectToolForDrops()));
     public static final DeferredBlock<FacingPillarBlock> HOLYSTONE_KEYSTONE = register("holystone_keystone", () -> new FacingPillarBlock(Block.Properties.of().mapColor(MapColor.WOOL).instrument(NoteBlockInstrument.BASEDRUM).strength(2.0F, 10.0F).requiresCorrectToolForDrops()));
@@ -71,6 +73,10 @@ public class BeyondParityBlocks {
     public static final DeferredBlock<BedBlock> BLACK_SKYROOT_BED = register("black_skyroot_bed", () -> new DyedSkyrootBedBlock(DyeColor.BLACK, Block.Properties.ofFullCopy(Blocks.WHITE_BED)));
 
     public static final DeferredBlock<Block> SKYROOT_CHEST_MIMIC = register("skyroot_chest_mimic", () -> new SkyrootChestMimicBlock(Block.Properties.ofFullCopy(SKYROOT_CHEST.get()).noLootTable()));
+
+    public static final DeferredBlock<WallBlock> POLISHED_HOLYSTONE_WALL = register("polished_holystone_wall", () -> new WallBlock(Block.Properties.ofFullCopy(BeyondParityBlocks.POLISHED_HOLYSTONE.get()).forceSolidOn()));
+    public static final DeferredBlock<StairBlock> POLISHED_HOLYSTONE_STAIRS = register("polished_holystone_stairs", () -> new StairBlock(BeyondParityBlocks.POLISHED_HOLYSTONE.get().defaultBlockState(), Block.Properties.ofFullCopy(BeyondParityBlocks.POLISHED_HOLYSTONE.get())));
+    public static final DeferredBlock<SlabBlock> POLISHED_HOLYSTONE_SLAB = register("polished_holystone_slab", () -> new SlabBlock(Block.Properties.ofFullCopy(BeyondParityBlocks.POLISHED_HOLYSTONE.get()).strength(2.0F, 6.0F)));
 
     public static void registerFlammability() {
         FireBlockAccessor fireBlockAccessor = (FireBlockAccessor) Blocks.FIRE;

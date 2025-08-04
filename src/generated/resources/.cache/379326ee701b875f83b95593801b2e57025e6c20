@@ -1,4 +1,4 @@
-// 1.21.1	2025-06-26T11:39:53.0262196	Item Models: aether_beyond_parity
+// 1.21.1	2025-08-03T21:15:15.6174007	Item Models: aether_beyond_parity
 625eef14b28d20605fe24bc376d94d2ad0cfe2c4 assets/aether_beyond_parity/models/item/black_skyroot_bed.json
 625eef14b28d20605fe24bc376d94d2ad0cfe2c4 assets/aether_beyond_parity/models/item/blue_skyroot_bed.json
 625eef14b28d20605fe24bc376d94d2ad0cfe2c4 assets/aether_beyond_parity/models/item/brown_skyroot_bed.json
@@ -19,6 +19,10 @@ ee3f776688dc5e1e4c74b11efb69ad4064962385 assets/aether_beyond_parity/models/item
 625eef14b28d20605fe24bc376d94d2ad0cfe2c4 assets/aether_beyond_parity/models/item/magenta_skyroot_bed.json
 625eef14b28d20605fe24bc376d94d2ad0cfe2c4 assets/aether_beyond_parity/models/item/orange_skyroot_bed.json
 625eef14b28d20605fe24bc376d94d2ad0cfe2c4 assets/aether_beyond_parity/models/item/pink_skyroot_bed.json
+07d629cc967aa58cce3cb923b030a03419271d76 assets/aether_beyond_parity/models/item/polished_holystone.json
+3baef636384befe2b490d4be1183fccf7ceb2a49 assets/aether_beyond_parity/models/item/polished_holystone_slab.json
+4a0896d079c769daf3bce9dd9155f3c0f6db931b assets/aether_beyond_parity/models/item/polished_holystone_stairs.json
+ebce514e1fa6fd2ad25caf6306da1005a3a9f55c assets/aether_beyond_parity/models/item/polished_holystone_wall.json
 625eef14b28d20605fe24bc376d94d2ad0cfe2c4 assets/aether_beyond_parity/models/item/purple_skyroot_bed.json
 625eef14b28d20605fe24bc376d94d2ad0cfe2c4 assets/aether_beyond_parity/models/item/red_skyroot_bed.json
 f6caba399494a58683561699d72ad1cc86e3d339 assets/aether_beyond_parity/models/item/skyroot_chest.json

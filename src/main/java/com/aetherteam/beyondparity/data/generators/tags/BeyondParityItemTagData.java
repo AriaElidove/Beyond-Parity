@@ -43,11 +43,16 @@ public class BeyondParityItemTagData extends ItemTagsProvider {
         // Vanilla
         this.tag(ItemTags.LOGS_THAT_BURN).addTag( // Charcoal Recipes
                 BeyondParityTags.Items.LOG_WALLS);
+        this.tag(ItemTags.STAIRS).add(
+                BeyondParityBlocks.POLISHED_HOLYSTONE_STAIRS.get().asItem());
+        this.tag(ItemTags.SLABS).add(
+                BeyondParityBlocks.POLISHED_HOLYSTONE_SLAB.get().asItem());
         this.tag(ItemTags.WALLS).add(
                 BeyondParityBlocks.SKYROOT_LOG_WALL.get().asItem(),
                 BeyondParityBlocks.STRIPPED_SKYROOT_LOG_WALL.get().asItem(),
                 BeyondParityBlocks.SKYROOT_WOOD_WALL.get().asItem(),
-                BeyondParityBlocks.STRIPPED_SKYROOT_WOOD_WALL.get().asItem());
+                BeyondParityBlocks.STRIPPED_SKYROOT_WOOD_WALL.get().asItem(),
+                BeyondParityBlocks.POLISHED_HOLYSTONE_WALL.get().asItem());
         this.tag(ItemTags.BEDS).add(
                 BeyondParityBlocks.WHITE_SKYROOT_BED.get().asItem(),
                 BeyondParityBlocks.ORANGE_SKYROOT_BED.get().asItem(),

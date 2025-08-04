@@ -21,6 +21,7 @@ public class BeyondParityBlockStateData extends BeyondParityBlockStateProvider {
     public void registerStatesAndModels() {
         this.enchantedVanillaGrass(BeyondParityBlocks.ENCHANTED_GRASS_BLOCK.get(), Blocks.GRASS_BLOCK, Blocks.DIRT);
         this.makeLogWalls();
+        this.block(BeyondParityBlocks.POLISHED_HOLYSTONE.get(), "construction/");
         this.block(BeyondParityBlocks.CHISELED_HOLYSTONE_BRICKS.get(), "construction/");
         this.holystonePillar(BeyondParityBlocks.HOLYSTONE_HEADSTONE.get());
         this.holystonePillar(BeyondParityBlocks.HOLYSTONE_KEYSTONE.get());
@@ -52,6 +53,9 @@ public class BeyondParityBlockStateData extends BeyondParityBlockStateProvider {
         this.trapdoorBlock(BeyondParityBlocks.ZANITE_TRAPDOOR.get(), this.texture(this.name(BeyondParityBlocks.ZANITE_TRAPDOOR.get()), "construction/"), false);
         this.pressurePlateBlock(BeyondParityBlocks.ZANITE_PRESSURE_PLATE.get(), ResourceLocation.fromNamespaceAndPath(Aether.MODID, "block/construction/zanite_block"));
         this.lever(BeyondParityBlocks.HOLYSTONE_LEVER.get());
+        this.wallBlock(BeyondParityBlocks.POLISHED_HOLYSTONE_WALL.get(), BeyondParityBlocks.POLISHED_HOLYSTONE.get(), "construction/");
+        this.stairs(BeyondParityBlocks.POLISHED_HOLYSTONE_STAIRS.get(), BeyondParityBlocks.POLISHED_HOLYSTONE.get(), "construction/");
+        this.slab(BeyondParityBlocks.POLISHED_HOLYSTONE_SLAB.get(), BeyondParityBlocks.POLISHED_HOLYSTONE.get(), "construction/");
     }
 
     private void makeLogWalls() {

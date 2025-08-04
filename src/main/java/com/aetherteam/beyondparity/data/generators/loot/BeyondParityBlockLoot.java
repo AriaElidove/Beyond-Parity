@@ -28,6 +28,7 @@ public class BeyondParityBlockLoot extends AetherBlockLootSubProvider {
         this.dropSelf(BeyondParityBlocks.STRIPPED_SKYROOT_LOG_WALL.get());
         this.dropSelfDouble(BeyondParityBlocks.SKYROOT_WOOD_WALL.get());
         this.dropSelf(BeyondParityBlocks.STRIPPED_SKYROOT_WOOD_WALL.get());
+        this.dropSelf(BeyondParityBlocks.POLISHED_HOLYSTONE.get());
         this.dropSelf(BeyondParityBlocks.CHISELED_HOLYSTONE_BRICKS.get());
         this.dropSelf(BeyondParityBlocks.HOLYSTONE_HEADSTONE.get());
         this.dropSelf(BeyondParityBlocks.HOLYSTONE_KEYSTONE.get());
@@ -58,6 +59,9 @@ public class BeyondParityBlockLoot extends AetherBlockLootSubProvider {
         this.dropSelf(BeyondParityBlocks.ZANITE_TRAPDOOR.get());
         this.dropSelf(BeyondParityBlocks.ZANITE_PRESSURE_PLATE.get());
         this.dropSelf(BeyondParityBlocks.HOLYSTONE_LEVER.get());
+        this.dropSelf(BeyondParityBlocks.POLISHED_HOLYSTONE_WALL.get());
+        this.dropSelf(BeyondParityBlocks.POLISHED_HOLYSTONE_STAIRS.get());
+        this.dropSelf(BeyondParityBlocks.POLISHED_HOLYSTONE_SLAB.get());
     }
 
     @Override

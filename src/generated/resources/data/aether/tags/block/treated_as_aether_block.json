@@ -4,6 +4,7 @@
     "aether_beyond_parity:stripped_skyroot_log_wall",
     "aether_beyond_parity:skyroot_wood_wall",
     "aether_beyond_parity:stripped_skyroot_wood_wall",
+    "aether_beyond_parity:polished_holystone",
     "aether_beyond_parity:chiseled_holystone_bricks",
     "aether_beyond_parity:holystone_headstone",
     "aether_beyond_parity:holystone_keystone",
@@ -32,6 +33,9 @@
     "aether_beyond_parity:green_skyroot_bed",
     "aether_beyond_parity:red_skyroot_bed",
     "aether_beyond_parity:black_skyroot_bed",
-    "aether_beyond_parity:skyroot_chest_mimic"
+    "aether_beyond_parity:skyroot_chest_mimic",
+    "aether_beyond_parity:polished_holystone_wall",
+    "aether_beyond_parity:polished_holystone_stairs",
+    "aether_beyond_parity:polished_holystone_slab"
   ]
 }

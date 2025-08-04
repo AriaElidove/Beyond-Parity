@@ -24,6 +24,7 @@ public class BeyondParityItemModelData extends NitrogenItemModelProvider {
         this.itemLogWallBlock(BeyondParityBlocks.STRIPPED_SKYROOT_LOG_WALL.get(), AetherBlocks.STRIPPED_SKYROOT_LOG.get(), "natural/", Aether.MODID);
         this.itemWoodWallBlock(BeyondParityBlocks.SKYROOT_WOOD_WALL.get(), AetherBlocks.SKYROOT_LOG.get(), "natural/", Aether.MODID);
         this.itemWoodWallBlock(BeyondParityBlocks.STRIPPED_SKYROOT_WOOD_WALL.get(), AetherBlocks.STRIPPED_SKYROOT_LOG.get(), "natural/", Aether.MODID);
+        this.itemBlock(BeyondParityBlocks.POLISHED_HOLYSTONE.get());
         this.itemBlock(BeyondParityBlocks.CHISELED_HOLYSTONE_BRICKS.get());
         this.itemBlock(BeyondParityBlocks.HOLYSTONE_HEADSTONE.get());
         this.itemBlock(BeyondParityBlocks.HOLYSTONE_KEYSTONE.get());
@@ -55,5 +56,8 @@ public class BeyondParityItemModelData extends NitrogenItemModelProvider {
         this.itemBlock(BeyondParityBlocks.ZANITE_TRAPDOOR.get(), "_bottom");
         this.itemBlock(BeyondParityBlocks.ZANITE_PRESSURE_PLATE.get());
         this.itemBlockFlat(BeyondParityBlocks.HOLYSTONE_LEVER.get(), "utility/");
+        this.itemWallBlock(BeyondParityBlocks.POLISHED_HOLYSTONE_WALL.get(), BeyondParityBlocks.POLISHED_HOLYSTONE.get(), "construction/");
+        this.itemBlock(BeyondParityBlocks.POLISHED_HOLYSTONE_STAIRS.get());
+        this.itemBlock(BeyondParityBlocks.POLISHED_HOLYSTONE_SLAB.get());
     }
 }

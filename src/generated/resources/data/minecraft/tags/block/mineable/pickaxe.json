@@ -1,6 +1,7 @@
 {
   "values": [
     "aether_beyond_parity:holystone_furnace",
+    "aether_beyond_parity:polished_holystone",
     "aether_beyond_parity:chiseled_holystone_bricks",
     "aether_beyond_parity:holystone_headstone",
     "aether_beyond_parity:holystone_keystone",
@@ -8,6 +9,9 @@
     "aether_beyond_parity:zanite_door",
     "aether_beyond_parity:zanite_trapdoor",
     "aether_beyond_parity:zanite_bars",
-    "aether_beyond_parity:zanite_pressure_plate"
+    "aether_beyond_parity:zanite_pressure_plate",
+    "aether_beyond_parity:polished_holystone_wall",
+    "aether_beyond_parity:polished_holystone_stairs",
+    "aether_beyond_parity:polished_holystone_slab"
   ]
 }

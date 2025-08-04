@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": {
+    "item": "aether_beyond_parity:polished_holystone"
+  },
+  "result": {
+    "count": 1,
+    "id": "aether_beyond_parity:holystone_keystone"
+  }
+}

@@ -1,6 +1,7 @@
 package com.aetherteam.beyondparity.data.generators.tags;
 
 import com.aetherteam.aether.AetherTags;
+import com.aetherteam.aether.block.AetherBlocks;
 import com.aetherteam.beyondparity.BeyondParity;
 import com.aetherteam.beyondparity.BeyondParityTags;
 import com.aetherteam.beyondparity.block.BeyondParityBlocks;
@@ -41,6 +42,7 @@ public class BeyondParityBlockTagData extends BlockTagsProvider {
                 BeyondParityBlocks.STRIPPED_SKYROOT_LOG_WALL.get(),
                 BeyondParityBlocks.SKYROOT_WOOD_WALL.get(),
                 BeyondParityBlocks.STRIPPED_SKYROOT_WOOD_WALL.get(),
+                BeyondParityBlocks.POLISHED_HOLYSTONE.get(),
                 BeyondParityBlocks.CHISELED_HOLYSTONE_BRICKS.get(),
                 BeyondParityBlocks.HOLYSTONE_HEADSTONE.get(),
                 BeyondParityBlocks.HOLYSTONE_KEYSTONE.get(),
@@ -69,7 +71,10 @@ public class BeyondParityBlockTagData extends BlockTagsProvider {
                 BeyondParityBlocks.GREEN_SKYROOT_BED.get(),
                 BeyondParityBlocks.RED_SKYROOT_BED.get(),
                 BeyondParityBlocks.BLACK_SKYROOT_BED.get(),
-                BeyondParityBlocks.SKYROOT_CHEST_MIMIC.get());
+                BeyondParityBlocks.SKYROOT_CHEST_MIMIC.get(),
+                BeyondParityBlocks.POLISHED_HOLYSTONE_WALL.get(),
+                BeyondParityBlocks.POLISHED_HOLYSTONE_STAIRS.get(),
+                BeyondParityBlocks.POLISHED_HOLYSTONE_SLAB.get());
 
         // Vanilla
         this.tag(BlockTags.DIRT).add(
@@ -90,11 +95,16 @@ public class BeyondParityBlockTagData extends BlockTagsProvider {
                 BeyondParityBlocks.ZANITE_TRAPDOOR.get());
         this.tag(BlockTags.PRESSURE_PLATES).add(
                 BeyondParityBlocks.ZANITE_PRESSURE_PLATE.get());
+        this.tag(BlockTags.STAIRS).add(
+                BeyondParityBlocks.POLISHED_HOLYSTONE_STAIRS.get());
+        this.tag(BlockTags.SLABS).add(
+                BeyondParityBlocks.POLISHED_HOLYSTONE_SLAB.get());
         this.tag(BlockTags.WALLS).add(
                 BeyondParityBlocks.SKYROOT_LOG_WALL.get(),
                 BeyondParityBlocks.STRIPPED_SKYROOT_LOG_WALL.get(),
                 BeyondParityBlocks.SKYROOT_WOOD_WALL.get(),
-                BeyondParityBlocks.STRIPPED_SKYROOT_WOOD_WALL.get());
+                BeyondParityBlocks.STRIPPED_SKYROOT_WOOD_WALL.get(),
+                BeyondParityBlocks.POLISHED_HOLYSTONE_WALL.get());
         this.tag(BlockTags.BEDS).add(
                 BeyondParityBlocks.WHITE_SKYROOT_BED.get(),
                 BeyondParityBlocks.ORANGE_SKYROOT_BED.get(),
@@ -114,6 +124,7 @@ public class BeyondParityBlockTagData extends BlockTagsProvider {
                 BeyondParityBlocks.BLACK_SKYROOT_BED.get());
         this.tag(BlockTags.MINEABLE_WITH_PICKAXE).add(
                 BeyondParityBlocks.HOLYSTONE_FURNACE.get(),
+                BeyondParityBlocks.POLISHED_HOLYSTONE.get(),
                 BeyondParityBlocks.CHISELED_HOLYSTONE_BRICKS.get(),
                 BeyondParityBlocks.HOLYSTONE_HEADSTONE.get(),
                 BeyondParityBlocks.HOLYSTONE_KEYSTONE.get(),
@@ -121,7 +132,10 @@ public class BeyondParityBlockTagData extends BlockTagsProvider {
                 BeyondParityBlocks.ZANITE_DOOR.get(),
                 BeyondParityBlocks.ZANITE_TRAPDOOR.get(),
                 BeyondParityBlocks.ZANITE_BARS.get(),
-                BeyondParityBlocks.ZANITE_PRESSURE_PLATE.get());
+                BeyondParityBlocks.ZANITE_PRESSURE_PLATE.get(),
+                BeyondParityBlocks.POLISHED_HOLYSTONE_WALL.get(),
+                BeyondParityBlocks.POLISHED_HOLYSTONE_STAIRS.get(),
+                BeyondParityBlocks.POLISHED_HOLYSTONE_SLAB.get());
         this.tag(BlockTags.MINEABLE_WITH_SHOVEL).add(
                 BeyondParityBlocks.ENCHANTED_GRASS_BLOCK.get());
         this.tag(BlockTags.MINEABLE_WITH_AXE).add(

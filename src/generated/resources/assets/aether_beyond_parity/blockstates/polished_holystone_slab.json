@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "aether_beyond_parity:block/polished_holystone_slab"
+    },
+    "type=double": {
+      "model": "aether_beyond_parity:block/polished_holystone"
+    },
+    "type=top": {
+      "model": "aether_beyond_parity:block/polished_holystone_slab_top"
+    }
+  }
+}

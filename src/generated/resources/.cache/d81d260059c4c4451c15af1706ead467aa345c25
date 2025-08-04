@@ -1,4 +1,4 @@
-// 1.21.1	2025-06-26T11:39:53.0182206	Tags for minecraft:item mod id aether_beyond_parity
+// 1.21.1	2025-08-03T21:02:54.7243074	Tags for minecraft:item mod id aether_beyond_parity
 b1ff18790556b3cbeae275c38ac2d0af47b7b301 data/aether/tags/item/crafts_skyroot_planks.json
 8cc9a60ef3dc9e4013e35d4fccac09ef938bc7ed data/aether/tags/item/swet_balls.json
 336a5cf28e3a807615f25965e0a90c7bf33dd3ac data/aether_beyond_parity/tags/item/holystone_furnace_crafting.json
@@ -7,4 +7,6 @@ b1ff18790556b3cbeae275c38ac2d0af47b7b301 data/aether_beyond_parity/tags/item/log
 02f6f88021a0ad764cc79475471a52a0ea92bf4f data/c/tags/item/chests/wooden.json
 f23b89540ca4e73b288bb260779c308a6686cd21 data/minecraft/tags/item/beds.json
 393e7a29cc034f04e6ad3afdeff6d1d585f8959f data/minecraft/tags/item/logs_that_burn.json
-b1ff18790556b3cbeae275c38ac2d0af47b7b301 data/minecraft/tags/item/walls.json
+3a15eda77101c37e2f82a7c146f831662d1a6a79 data/minecraft/tags/item/slabs.json
+c133109153f4ed47e3bd9ddcbada87571f3577c7 data/minecraft/tags/item/stairs.json
+085995f3f1888131c1a27a44a8aca8fdfb79d450 data/minecraft/tags/item/walls.json
