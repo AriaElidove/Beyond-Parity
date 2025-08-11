@@ -7,10 +7,10 @@
       "model": "aether_beyond_parity:block/ambrosium_lantern"
     },
     "hanging=true,waterlogged=false": {
-      "model": "aether_beyond_parity:block/ambrosium_lantern"
+      "model": "aether_beyond_parity:block/ambrosium_lantern_hanging"
     },
     "hanging=true,waterlogged=true": {
-      "model": "aether_beyond_parity:block/ambrosium_lantern"
+      "model": "aether_beyond_parity:block/ambrosium_lantern_hanging"
     }
   }
 }

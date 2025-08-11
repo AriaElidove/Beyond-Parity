@@ -10,6 +10,9 @@ import net.neoforged.neoforge.registries.DeferredRegister;
 public class BeyondParityBlockEntityTypes {
     public static final DeferredRegister<BlockEntityType<?>> BLOCK_ENTITY_TYPES = DeferredRegister.create(BuiltInRegistries.BLOCK_ENTITY_TYPE, BeyondParity.MODID);
 
+    public static final DeferredHolder<BlockEntityType<?>, BlockEntityType<AmbrosiumCampfireBlockEntity>> AMBROSIUM_CAMPFIRE = BLOCK_ENTITY_TYPES.register("ambrosium_campfire", () ->
+            BlockEntityType.Builder.of(AmbrosiumCampfireBlockEntity::new, BeyondParityBlocks.AMBROSIUM_CAMPFIRE.get()).build(null));
+
     public static final DeferredHolder<BlockEntityType<?>, BlockEntityType<HolystoneFurnaceBlockEntity>> HOLYSTONE_FURNACE = BLOCK_ENTITY_TYPES.register("holystone_furnace", () ->
             BlockEntityType.Builder.of(HolystoneFurnaceBlockEntity::new, BeyondParityBlocks.HOLYSTONE_FURNACE.get()).build(null));
 

@@ -59,6 +59,7 @@ public class BeyondParityLanguageData extends AetherLanguageProvider {
         this.addBlock(BeyondParityBlocks.ZANITE_PRESSURE_PLATE, "Zanite Pressure Plate");
         this.addBlock(BeyondParityBlocks.ZANITE_CHAIN, "Zanite Chain");
         this.addBlock(BeyondParityBlocks.AMBROSIUM_LANTERN, "Ambrosium Lantern");
+        this.addBlock(BeyondParityBlocks.AMBROSIUM_CAMPFIRE, "Ambrosium Campfire");
         this.addBlock(BeyondParityBlocks.HOLYSTONE_LEVER, "Holystone Lever");
         this.addBlock(BeyondParityBlocks.POLISHED_HOLYSTONE_WALL, "Polished Holystone Wall");
         this.addBlock(BeyondParityBlocks.POLISHED_HOLYSTONE_STAIRS, "Polished Holystone Stairs");
@@ -85,6 +86,7 @@ public class BeyondParityLanguageData extends AetherLanguageProvider {
         this.addLore(BeyondParityBlocks.ZANITE_PRESSURE_PLATE, "");
         this.addLore(BeyondParityBlocks.ZANITE_CHAIN, "");
         this.addLore(BeyondParityBlocks.AMBROSIUM_LANTERN, "");
+        this.addLore(BeyondParityBlocks.AMBROSIUM_CAMPFIRE, "");
         this.addLore(BeyondParityBlocks.SKYROOT_CRAFTING_TABLE, "A workbench made of Skyroot, capable of crafting anything you might need.");
         this.addLore(BeyondParityBlocks.HOLYSTONE_FURNACE, "A furnace constructed from Holystone. This can be used to cook both ores and food while surviving in the Aether.");
         this.addLore(BeyondParityBlocks.SKYROOT_CHEST, "A Skyroot container that can be used to store all the goods you collect on your adventures.");

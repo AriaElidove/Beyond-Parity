@@ -57,6 +57,7 @@ public class BeyondParityItemModelData extends NitrogenItemModelProvider {
         this.itemBlock(BeyondParityBlocks.ZANITE_PRESSURE_PLATE.get());
         this.item(BeyondParityBlocks.ZANITE_CHAIN.get().asItem(), "miscellaneous/");
         this.item(BeyondParityBlocks.AMBROSIUM_LANTERN.get().asItem(), "miscellaneous/");
+        this.item(BeyondParityBlocks.AMBROSIUM_CAMPFIRE.get().asItem(), "miscellaneous/");
         this.itemBlockFlat(BeyondParityBlocks.HOLYSTONE_LEVER.get(), "utility/");
         this.itemWallBlock(BeyondParityBlocks.POLISHED_HOLYSTONE_WALL.get(), BeyondParityBlocks.POLISHED_HOLYSTONE.get(), "construction/");
         this.itemBlock(BeyondParityBlocks.POLISHED_HOLYSTONE_STAIRS.get());

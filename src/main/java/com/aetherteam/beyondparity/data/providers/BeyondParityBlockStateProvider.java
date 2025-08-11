@@ -6,6 +6,7 @@ import com.aetherteam.aether.block.AetherBlocks;
 import com.aetherteam.aether.block.miscellaneous.FacingPillarBlock;
 import com.aetherteam.aether.data.providers.AetherBlockStateProvider;
 import com.aetherteam.beyondparity.block.BeyondParityBlocks;
+import com.aetherteam.beyondparity.block.utility.AmbrosiumCampfireBlock;
 import net.minecraft.core.Direction;
 import net.minecraft.data.PackOutput;
 import net.minecraft.resources.ResourceLocation;
@@ -225,12 +226,27 @@ public abstract class BeyondParityBlockStateProvider extends AetherBlockStatePro
 
     public void lantern(LanternBlock block) {
         ResourceLocation lanternTexture = this.texture(this.name(block), "construction/");
-        ModelFile lantern = this.models().withExistingParent(this.name(block), this.mcLoc("block/lantern")).texture("lantern", lanternTexture).renderType(ResourceLocation.withDefaultNamespace("cutout"));
-        ModelFile lanternHanging = this.models().withExistingParent(this.name(block), this.mcLoc("block/lantern_hanging")).texture("lantern", lanternTexture).renderType(ResourceLocation.withDefaultNamespace("cutout"));
+        ModelFile lantern = this.models().withExistingParent(this.name(block), this.mcLoc("block/template_lantern")).texture("lantern", lanternTexture).renderType(ResourceLocation.withDefaultNamespace("cutout"));
+        ModelFile lanternHanging = this.models().withExistingParent(this.name(block) + "_hanging", this.mcLoc("block/template_hanging_lantern")).texture("lantern", lanternTexture).renderType(ResourceLocation.withDefaultNamespace("cutout"));
 
         this.getVariantBuilder(block).forAllStates(blockState -> {
             boolean hanging = blockState.getValue(LanternBlock.HANGING);
             return ConfiguredModel.builder().modelFile(hanging ? lanternHanging : lantern).build();
+        });
+    }
+
+    public void campfire(CampfireBlock block) {
+        ResourceLocation fireTexture = this.texture(this.name(block), "utility/").withSuffix("_fire");
+        ResourceLocation logTexture = this.texture(this.name(block), "utility/").withSuffix("_log");
+        ResourceLocation logLitTexture = this.texture(this.name(block), "utility/").withSuffix("_log_lit");
+
+        ModelFile campfire = this.models().withExistingParent(this.name(block), this.modLoc("block/template_campfire")).texture("particle", logTexture).texture("fire", fireTexture).texture("lit_log", logLitTexture).texture("log", logTexture).renderType(ResourceLocation.withDefaultNamespace("cutout"));
+        ModelFile campfireOff = this.models().withExistingParent(this.name(block) + "_off", this.modLoc("block/template_campfire_off")).texture("particle", logTexture).texture("log", logTexture).renderType(ResourceLocation.withDefaultNamespace("cutout"));
+
+        this.getVariantBuilder(block).forAllStates(blockState -> {
+            Direction facing = blockState.getValue(CampfireBlock.FACING);
+            boolean lit = blockState.getValue(CampfireBlock.LIT);
+            return ConfiguredModel.builder().modelFile(lit ? campfire : campfireOff).rotationY((int) facing.toYRot()).build();
         });
     }
 

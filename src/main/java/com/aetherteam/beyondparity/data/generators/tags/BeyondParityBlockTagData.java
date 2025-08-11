@@ -8,6 +8,7 @@ import com.aetherteam.beyondparity.block.BeyondParityBlocks;
 import net.minecraft.core.HolderLookup;
 import net.minecraft.data.PackOutput;
 import net.minecraft.tags.BlockTags;
+import net.minecraft.world.level.block.Blocks;
 import net.neoforged.neoforge.common.Tags;
 import net.neoforged.neoforge.common.data.BlockTagsProvider;
 import net.neoforged.neoforge.common.data.ExistingFileHelper;
@@ -124,6 +125,7 @@ public class BeyondParityBlockTagData extends BlockTagsProvider {
                 BeyondParityBlocks.GREEN_SKYROOT_BED.get(),
                 BeyondParityBlocks.RED_SKYROOT_BED.get(),
                 BeyondParityBlocks.BLACK_SKYROOT_BED.get());
+        this.tag(BlockTags.CAMPFIRES).add(BeyondParityBlocks.AMBROSIUM_CAMPFIRE.get());
         this.tag(BlockTags.MINEABLE_WITH_PICKAXE).add(
                 BeyondParityBlocks.HOLYSTONE_FURNACE.get(),
                 BeyondParityBlocks.POLISHED_HOLYSTONE.get(),
@@ -147,6 +149,7 @@ public class BeyondParityBlockTagData extends BlockTagsProvider {
                 BeyondParityBlocks.STRIPPED_SKYROOT_LOG_WALL.get(),
                 BeyondParityBlocks.SKYROOT_WOOD_WALL.get(),
                 BeyondParityBlocks.STRIPPED_SKYROOT_WOOD_WALL.get(),
+                BeyondParityBlocks.AMBROSIUM_CAMPFIRE.get(),
                 BeyondParityBlocks.SKYROOT_CHEST.get(),
                 BeyondParityBlocks.SKYROOT_TRAPPED_CHEST.get(),
                 BeyondParityBlocks.SKYROOT_CRAFTING_TABLE.get(),

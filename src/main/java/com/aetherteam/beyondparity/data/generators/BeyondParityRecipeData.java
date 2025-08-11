@@ -2,6 +2,7 @@ package com.aetherteam.beyondparity.data.generators;
 
 import com.aetherteam.aether.AetherTags;
 import com.aetherteam.aether.block.AetherBlocks;
+import com.aetherteam.aether.item.AetherItems;
 import com.aetherteam.beyondparity.BeyondParity;
 import com.aetherteam.beyondparity.BeyondParityTags;
 import com.aetherteam.beyondparity.block.BeyondParityBlocks;
@@ -17,6 +18,7 @@ import net.minecraft.world.item.Item;
 import net.minecraft.world.item.Items;
 import net.minecraft.world.item.crafting.Ingredient;
 import net.minecraft.world.level.block.Blocks;
+import net.neoforged.neoforge.common.Tags;
 
 import java.util.List;
 import java.util.concurrent.CompletableFuture;
@@ -222,6 +224,16 @@ public class BeyondParityRecipeData extends BeyondParityRecipeProvider {
                 .pattern("X#X")
                 .pattern("XXX")
                 .unlockedBy("has_zanite_gemstone", has(AetherTags.Items.GEMS_ZANITE))
+                .save(consumer);
+        ShapedRecipeBuilder.shaped(RecipeCategory.DECORATIONS, BeyondParityBlocks.AMBROSIUM_CAMPFIRE)
+                .define('L', ItemTags.LOGS)
+                .define('S', Tags.Items.RODS_WOODEN)
+                .define('#', AetherItems.AMBROSIUM_SHARD)
+                .pattern(" S ")
+                .pattern("S#S")
+                .pattern("LLL")
+                .unlockedBy("has_stick", has(Tags.Items.RODS_WOODEN))
+                .unlockedBy("has_coal", has(ItemTags.COALS))
                 .save(consumer);
 
         ShapedRecipeBuilder.shaped(RecipeCategory.REDSTONE, BeyondParityBlocks.HOLYSTONE_LEVER)

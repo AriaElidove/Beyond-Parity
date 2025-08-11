@@ -1,4 +1,5 @@
 {
+  "block.aether_beyond_parity.ambrosium_campfire": "Ambrosium Campfire",
   "block.aether_beyond_parity.ambrosium_lantern": "Ambrosium Lantern",
   "block.aether_beyond_parity.black_skyroot_bed": "Black Skyroot Bed",
   "block.aether_beyond_parity.blue_skyroot_bed": "Blue Skyroot Bed",
@@ -46,6 +47,7 @@
   "item.aether_beyond_parity.golden_swet_ball.nitrogen_internals.ability.tooltip.1": "§9Ability:§r Grows Grass",
   "item.aether_beyond_parity.golden_swet_ball.nitrogen_internals.ability.tooltip.2": "§3Use:§r Right-Click Block",
   "item.aether_beyond_parity.skyroot_chest_mimic_spawn_egg": "Skyroot Chest Mimic Spawn Egg",
+  "lore.block.aether_beyond_parity.ambrosium_campfire": "",
   "lore.block.aether_beyond_parity.ambrosium_lantern": "",
   "lore.block.aether_beyond_parity.black_skyroot_bed": "",
   "lore.block.aether_beyond_parity.blue_skyroot_bed": "",

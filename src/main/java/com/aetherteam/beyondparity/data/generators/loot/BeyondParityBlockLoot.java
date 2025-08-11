@@ -1,6 +1,7 @@
 package com.aetherteam.beyondparity.data.generators.loot;
 
 import com.aetherteam.aether.data.providers.AetherBlockLootSubProvider;
+import com.aetherteam.aether.item.AetherItems;
 import com.aetherteam.beyondparity.block.BeyondParityBlocks;
 import net.minecraft.core.HolderLookup;
 import net.minecraft.world.flag.FeatureFlags;
@@ -9,6 +10,9 @@ import net.minecraft.world.level.block.BedBlock;
 import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.Blocks;
 import net.minecraft.world.level.block.state.properties.BedPart;
+import net.minecraft.world.level.storage.loot.entries.LootItem;
+import net.minecraft.world.level.storage.loot.functions.SetItemCountFunction;
+import net.minecraft.world.level.storage.loot.providers.number.ConstantValue;
 
 import java.util.Set;
 import java.util.function.Supplier;
@@ -60,6 +64,8 @@ public class BeyondParityBlockLoot extends AetherBlockLootSubProvider {
         this.dropSelf(BeyondParityBlocks.ZANITE_PRESSURE_PLATE.get());
         this.dropSelf(BeyondParityBlocks.ZANITE_CHAIN.get());
         this.dropSelf(BeyondParityBlocks.AMBROSIUM_LANTERN.get());
+        this.add(BeyondParityBlocks.AMBROSIUM_CAMPFIRE.get(), (block) -> this.createSilkTouchDispatchTable(block, this.applyExplosionCondition(block, LootItem.lootTableItem(AetherItems.AMBROSIUM_SHARD).apply(SetItemCountFunction.setCount(ConstantValue.exactly(1.0F))))));
+
         this.dropSelf(BeyondParityBlocks.HOLYSTONE_LEVER.get());
         this.dropSelf(BeyondParityBlocks.POLISHED_HOLYSTONE_WALL.get());
         this.dropSelf(BeyondParityBlocks.POLISHED_HOLYSTONE_STAIRS.get());
