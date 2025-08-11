@@ -3,7 +3,7 @@ package com.aetherteam.beyondparity.data.generators;
 import com.aetherteam.aether.AetherTags;
 import com.aetherteam.aether.block.AetherBlocks;
 import com.aetherteam.aether.item.AetherItems;
-import com.aetherteam.beyondparity.BeyondParity;
+import com.aetherteam.beyondparity.AetherBeyondParity;
 import com.aetherteam.beyondparity.BeyondParityTags;
 import com.aetherteam.beyondparity.block.BeyondParityBlocks;
 import com.aetherteam.beyondparity.data.providers.BeyondParityRecipeProvider;
@@ -25,7 +25,7 @@ import java.util.concurrent.CompletableFuture;
 
 public class BeyondParityRecipeData extends BeyondParityRecipeProvider {
     public BeyondParityRecipeData(PackOutput output, CompletableFuture<HolderLookup.Provider> lookupProvider) {
-        super(output, lookupProvider, BeyondParity.MODID);
+        super(output, lookupProvider, AetherBeyondParity.MODID);
     }
 
     @Override
@@ -90,7 +90,7 @@ public class BeyondParityRecipeData extends BeyondParityRecipeProvider {
         wall(consumer, RecipeCategory.DECORATIONS, BeyondParityBlocks.STRIPPED_SKYROOT_LOG_WALL.get(), AetherBlocks.STRIPPED_SKYROOT_LOG.get());
         wall(consumer, RecipeCategory.DECORATIONS, BeyondParityBlocks.STRIPPED_SKYROOT_WOOD_WALL.get(), AetherBlocks.STRIPPED_SKYROOT_WOOD.get());
 
-        ShapedRecipeBuilder.shaped(RecipeCategory.BUILDING_BLOCKS, BeyondParityBlocks.POLISHED_HOLYSTONE.get(), 4) //todo i need to do the override pack thing like i did in genesis for recipes to properly replace.
+        ShapedRecipeBuilder.shaped(RecipeCategory.BUILDING_BLOCKS, BeyondParityBlocks.POLISHED_HOLYSTONE.get(), 4)
                 .define('#', AetherBlocks.HOLYSTONE.get())
                 .pattern("##")
                 .pattern("##")

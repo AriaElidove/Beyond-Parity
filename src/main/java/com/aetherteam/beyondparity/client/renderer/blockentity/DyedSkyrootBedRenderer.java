@@ -1,6 +1,6 @@
 package com.aetherteam.beyondparity.client.renderer.blockentity;
 
-import com.aetherteam.beyondparity.BeyondParity;
+import com.aetherteam.beyondparity.AetherBeyondParity;
 import com.aetherteam.beyondparity.blockentity.BeyondParityBlockEntityTypes;
 import com.aetherteam.beyondparity.blockentity.DyedSkyrootBedBlockEntity;
 import com.aetherteam.beyondparity.client.renderer.BeyondParityModelLayers;
@@ -27,7 +27,7 @@ import java.util.Arrays;
 import java.util.Comparator;
 
 public class DyedSkyrootBedRenderer implements BlockEntityRenderer<DyedSkyrootBedBlockEntity> {
-    public static final ResourceLocation[] BED_TEXTURES = Arrays.stream(DyeColor.values()).sorted(Comparator.comparingInt(DyeColor::getId)).map((dyeColor) -> ResourceLocation.fromNamespaceAndPath(BeyondParity.MODID, "textures/entity/tiles/bed/" + dyeColor.getName() + ".png")).toArray(ResourceLocation[]::new);;
+    public static final ResourceLocation[] BED_TEXTURES = Arrays.stream(DyeColor.values()).sorted(Comparator.comparingInt(DyeColor::getId)).map((dyeColor) -> ResourceLocation.fromNamespaceAndPath(AetherBeyondParity.MODID, "textures/entity/tiles/bed/" + dyeColor.getName() + ".png")).toArray(ResourceLocation[]::new);;
     private final ModelPart headRoot;
     private final ModelPart footRoot;
 

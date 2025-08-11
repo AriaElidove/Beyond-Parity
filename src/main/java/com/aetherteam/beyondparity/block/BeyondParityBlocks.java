@@ -1,9 +1,8 @@
 package com.aetherteam.beyondparity.block;
 
-import com.aetherteam.aether.block.AetherBlocks;
 import com.aetherteam.aether.block.miscellaneous.FacingPillarBlock;
 import com.aetherteam.aether.mixin.mixins.common.accessor.FireBlockAccessor;
-import com.aetherteam.beyondparity.BeyondParity;
+import com.aetherteam.beyondparity.AetherBeyondParity;
 import com.aetherteam.beyondparity.block.dungeon.SkyrootChestMimicBlock;
 import com.aetherteam.beyondparity.block.natural.DoubleDropsWall;
 import com.aetherteam.beyondparity.block.natural.EnchantedGrassBlock;
@@ -28,7 +27,7 @@ import java.util.function.Function;
 import java.util.function.Supplier;
 
 public class BeyondParityBlocks {
-    public static final DeferredRegister.Blocks BLOCKS = DeferredRegister.createBlocks(BeyondParity.MODID);
+    public static final DeferredRegister.Blocks BLOCKS = DeferredRegister.createBlocks(AetherBeyondParity.MODID);
 
     public static final DeferredBlock<Block> ENCHANTED_GRASS_BLOCK = register("enchanted_grass_block", () -> new EnchantedGrassBlock(Block.Properties.of().mapColor(MapColor.GOLD).randomTicks().strength(0.2F).sound(SoundType.GRASS)));
 

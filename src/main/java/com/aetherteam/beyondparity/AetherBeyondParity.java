@@ -11,22 +11,40 @@ import com.aetherteam.beyondparity.item.BeyondParityCreativeTabs;
 import com.aetherteam.beyondparity.item.BeyondParityItems;
 import com.aetherteam.beyondparity.mixin.BeyondParityMixinHooks;
 import com.mojang.logging.LogUtils;
+import net.minecraft.SharedConstants;
+import net.minecraft.network.chat.Component;
+import net.minecraft.server.packs.PackLocationInfo;
+import net.minecraft.server.packs.PackSelectionConfig;
+import net.minecraft.server.packs.PackType;
+import net.minecraft.server.packs.PathPackResources;
+import net.minecraft.server.packs.metadata.pack.PackMetadataSection;
+import net.minecraft.server.packs.repository.Pack;
+import net.minecraft.server.packs.repository.PackCompatibility;
+import net.minecraft.server.packs.repository.PackSource;
+import net.minecraft.world.flag.FeatureFlagSet;
 import net.neoforged.bus.api.IEventBus;
 import net.neoforged.fml.ModContainer;
+import net.neoforged.fml.ModList;
 import net.neoforged.fml.common.Mod;
 import net.neoforged.fml.event.lifecycle.FMLCommonSetupEvent;
 import net.neoforged.neoforge.common.NeoForge;
+import net.neoforged.neoforge.event.AddPackFindersEvent;
 import net.neoforged.neoforge.registries.DeferredRegister;
 import org.slf4j.Logger;
 
-@Mod(BeyondParity.MODID)
-public class BeyondParity { //todo programmer art resource pack
+import java.nio.file.Path;
+import java.util.List;
+import java.util.Optional;
+
+@Mod(AetherBeyondParity.MODID)
+public class AetherBeyondParity { //todo programmer art resource pack
     public static final String MODID = "aether_beyond_parity";
     public static final Logger LOGGER = LogUtils.getLogger();
 
-    public BeyondParity(ModContainer mod, IEventBus bus) {
+    public AetherBeyondParity(ModContainer mod, IEventBus bus) {
         bus.addListener(this::commonSetup);
         bus.addListener(BeyondParityData::dataSetup);
+        bus.addListener(this::packSetup);
 
         bus.addListener(BeyondParityCreativeTabs::buildCreativeModeTabs);
 
@@ -54,6 +72,29 @@ public class BeyondParity { //todo programmer art resource pack
             BeyondParityMixinHooks.ROOMS_TO_REPLACE_CHESTS_IN.add(AetherStructurePieceTypes.SILVER_DUNGEON_ROOM.get());
             BeyondParityMixinHooks.ROOMS_TO_REPLACE_CHESTS_IN.add(AetherStructurePieceTypes.BRONZE_DUNGEON_ROOM.get());
         });
+    }
+
+    public void packSetup(AddPackFindersEvent event) {
+        // Data Packs
+        this.setupDataOverridePack(event);
+    }
+
+    /**
+     * A built-in data pack for overriding some datapack files in the Aether mod.
+     */
+    private void setupDataOverridePack(AddPackFindersEvent event) {
+        if (event.getPackType() == PackType.SERVER_DATA) {
+            Path resourcePath = ModList.get().getModFileById(AetherBeyondParity.MODID).getFile().findResource("packs/data_override");
+            PackMetadataSection metadata = new PackMetadataSection(Component.literal(""), SharedConstants.getCurrentVersion().getPackVersion(PackType.SERVER_DATA));
+            event.addRepositorySource((source) ->
+                    source.accept(new Pack(
+                                    new PackLocationInfo("builtin/beyond_parity_data_override", Component.literal(""),  PackSource.BUILT_IN, Optional.empty()),
+                                    new PathPackResources.PathResourcesSupplier(resourcePath),
+                                    new Pack.Metadata(metadata.description(), PackCompatibility.COMPATIBLE, FeatureFlagSet.of(), List.of(), true),
+                                    new PackSelectionConfig(true, Pack.Position.TOP, false)
+                            )
+                    ));
+        }
     }
 
     public void eventSetup(IEventBus neoBus) {

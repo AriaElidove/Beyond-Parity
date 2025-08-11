@@ -1,6 +1,6 @@
 package com.aetherteam.beyondparity.client;
 
-import com.aetherteam.beyondparity.BeyondParity;
+import com.aetherteam.beyondparity.AetherBeyondParity;
 import com.aetherteam.beyondparity.client.gui.screen.inventory.HolystoneFurnaceScreen;
 import com.aetherteam.beyondparity.client.renderer.BeyondParityRenderers;
 import com.aetherteam.beyondparity.inventory.menu.BeyondParityMenuTypes;
@@ -11,7 +11,7 @@ import net.neoforged.fml.common.Mod;
 import net.neoforged.fml.event.lifecycle.FMLClientSetupEvent;
 import net.neoforged.neoforge.client.event.RegisterMenuScreensEvent;
 
-@Mod(value = BeyondParity.MODID, dist = Dist.CLIENT)
+@Mod(value = AetherBeyondParity.MODID, dist = Dist.CLIENT)
 public class BeyondParityClient {
     public BeyondParityClient(ModContainer mod, IEventBus bus) {
         bus.addListener(BeyondParityClient::clientSetup);

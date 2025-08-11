@@ -1,6 +1,6 @@
 package com.aetherteam.beyondparity.client;
 
-import com.aetherteam.beyondparity.BeyondParity;
+import com.aetherteam.beyondparity.AetherBeyondParity;
 import net.minecraft.client.renderer.Sheets;
 import net.minecraft.client.resources.model.Material;
 import net.minecraft.resources.ResourceLocation;
@@ -23,6 +23,6 @@ public class BeyondParityAtlases {
     }
 
     public static Material getChestMaterial(String chestName) {
-        return new Material(Sheets.CHEST_SHEET, ResourceLocation.fromNamespaceAndPath(BeyondParity.MODID, "entity/tiles/chest/" + chestName));
+        return new Material(Sheets.CHEST_SHEET, ResourceLocation.fromNamespaceAndPath(AetherBeyondParity.MODID, "entity/tiles/chest/" + chestName));
     }
 }

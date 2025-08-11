@@ -1,7 +1,7 @@
 package com.aetherteam.beyondparity.data.generators;
 
 import com.aetherteam.aether.entity.AetherEntityTypes;
-import com.aetherteam.beyondparity.BeyondParity;
+import com.aetherteam.beyondparity.AetherBeyondParity;
 import com.aetherteam.beyondparity.item.BeyondParityItems;
 import com.aetherteam.nitrogen.loot.modifiers.AddEntityDropsModifier;
 import net.minecraft.advancements.critereon.EntityPredicate;
@@ -21,7 +21,7 @@ import java.util.concurrent.CompletableFuture;
 
 public class BeyondParityLootModifierData extends GlobalLootModifierProvider {
     public BeyondParityLootModifierData(PackOutput output, CompletableFuture<HolderLookup.Provider> registries) {
-        super(output, registries, BeyondParity.MODID);
+        super(output, registries, AetherBeyondParity.MODID);
     }
 
     @Override

@@ -2,7 +2,7 @@ package com.aetherteam.beyondparity.data.generators;
 
 import com.aetherteam.aether.Aether;
 import com.aetherteam.aether.block.AetherBlocks;
-import com.aetherteam.beyondparity.BeyondParity;
+import com.aetherteam.beyondparity.AetherBeyondParity;
 import com.aetherteam.beyondparity.block.BeyondParityBlocks;
 import com.aetherteam.beyondparity.item.BeyondParityItems;
 import com.aetherteam.nitrogen.data.providers.NitrogenItemModelProvider;
@@ -11,7 +11,7 @@ import net.neoforged.neoforge.common.data.ExistingFileHelper;
 
 public class BeyondParityItemModelData extends NitrogenItemModelProvider {
     public BeyondParityItemModelData(PackOutput output, ExistingFileHelper helper) {
-        super(output, BeyondParity.MODID, helper);
+        super(output, AetherBeyondParity.MODID, helper);
     }
 
     @Override

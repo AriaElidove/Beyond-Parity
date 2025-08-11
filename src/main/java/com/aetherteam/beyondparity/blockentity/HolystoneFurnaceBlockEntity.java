@@ -1,6 +1,6 @@
 package com.aetherteam.beyondparity.blockentity;
 
-import com.aetherteam.beyondparity.BeyondParity;
+import com.aetherteam.beyondparity.AetherBeyondParity;
 import com.aetherteam.beyondparity.inventory.menu.HolystoneFurnaceMenu;
 import net.minecraft.core.BlockPos;
 import net.minecraft.network.chat.Component;
@@ -16,7 +16,7 @@ public class HolystoneFurnaceBlockEntity extends AbstractFurnaceBlockEntity {
     }
 
     protected Component getDefaultName() {
-        return Component.translatable("menu." + BeyondParity.MODID + ".holystone_furnace");
+        return Component.translatable("menu." + AetherBeyondParity.MODID + ".holystone_furnace");
     }
 
     protected AbstractContainerMenu createMenu(int id, Inventory playerInventory) {

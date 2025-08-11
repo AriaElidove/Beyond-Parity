@@ -1,7 +1,7 @@
 package com.aetherteam.beyondparity.client.gui.screen.inventory;
 
 import com.aetherteam.aether.Aether;
-import com.aetherteam.beyondparity.BeyondParity;
+import com.aetherteam.beyondparity.AetherBeyondParity;
 import com.aetherteam.beyondparity.inventory.menu.HolystoneFurnaceMenu;
 import net.minecraft.client.gui.screens.inventory.AbstractFurnaceScreen;
 import net.minecraft.client.gui.screens.recipebook.SmeltingRecipeBookComponent;
@@ -10,7 +10,7 @@ import net.minecraft.resources.ResourceLocation;
 import net.minecraft.world.entity.player.Inventory;
 
 public class HolystoneFurnaceScreen extends AbstractFurnaceScreen<HolystoneFurnaceMenu> {
-	private static final ResourceLocation FURNACE_GUI_TEXTURES = ResourceLocation.fromNamespaceAndPath(BeyondParity.MODID, "textures/gui/menu/holystone_furnace.png");
+	private static final ResourceLocation FURNACE_GUI_TEXTURES = ResourceLocation.fromNamespaceAndPath(AetherBeyondParity.MODID, "textures/gui/menu/holystone_furnace.png");
 	private static final ResourceLocation LIT_PROGRESS_TEXTURE = ResourceLocation.fromNamespaceAndPath(Aether.MODID, "menu/lit_progress");
 	private static final ResourceLocation BURN_PROGRESS_TEXTURE = ResourceLocation.fromNamespaceAndPath(Aether.MODID, "menu/burn_progress");
 

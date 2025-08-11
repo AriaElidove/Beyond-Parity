@@ -1,14 +1,12 @@
 package com.aetherteam.beyondparity.data.generators.tags;
 
 import com.aetherteam.aether.AetherTags;
-import com.aetherteam.aether.block.AetherBlocks;
-import com.aetherteam.beyondparity.BeyondParity;
+import com.aetherteam.beyondparity.AetherBeyondParity;
 import com.aetherteam.beyondparity.BeyondParityTags;
 import com.aetherteam.beyondparity.block.BeyondParityBlocks;
 import net.minecraft.core.HolderLookup;
 import net.minecraft.data.PackOutput;
 import net.minecraft.tags.BlockTags;
-import net.minecraft.world.level.block.Blocks;
 import net.neoforged.neoforge.common.Tags;
 import net.neoforged.neoforge.common.data.BlockTagsProvider;
 import net.neoforged.neoforge.common.data.ExistingFileHelper;
@@ -18,7 +16,7 @@ import java.util.concurrent.CompletableFuture;
 
 public class BeyondParityBlockTagData extends BlockTagsProvider {
     public BeyondParityBlockTagData(PackOutput output, CompletableFuture<HolderLookup.Provider> registries, @Nullable ExistingFileHelper helper) {
-        super(output, registries, BeyondParity.MODID, helper);
+        super(output, registries, AetherBeyondParity.MODID, helper);
     }
 
     @Override

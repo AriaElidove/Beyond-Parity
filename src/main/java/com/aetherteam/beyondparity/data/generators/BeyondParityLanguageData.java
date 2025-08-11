@@ -1,7 +1,7 @@
 package com.aetherteam.beyondparity.data.generators;
 
 import com.aetherteam.aether.data.providers.AetherLanguageProvider;
-import com.aetherteam.beyondparity.BeyondParity;
+import com.aetherteam.beyondparity.AetherBeyondParity;
 import com.aetherteam.beyondparity.block.BeyondParityBlocks;
 import com.aetherteam.beyondparity.entity.BeyondParityEntityTypes;
 import com.aetherteam.beyondparity.inventory.menu.BeyondParityMenuTypes;
@@ -10,7 +10,7 @@ import net.minecraft.data.PackOutput;
 
 public class BeyondParityLanguageData extends AetherLanguageProvider {
     public BeyondParityLanguageData(PackOutput output) {
-        super(output, BeyondParity.MODID);
+        super(output, AetherBeyondParity.MODID);
     }
 
     @Override

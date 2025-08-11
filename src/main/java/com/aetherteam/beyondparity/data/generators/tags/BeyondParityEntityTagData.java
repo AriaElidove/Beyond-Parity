@@ -1,7 +1,7 @@
 package com.aetherteam.beyondparity.data.generators.tags;
 
 import com.aetherteam.aether.AetherTags;
-import com.aetherteam.beyondparity.BeyondParity;
+import com.aetherteam.beyondparity.AetherBeyondParity;
 import com.aetherteam.beyondparity.entity.BeyondParityEntityTypes;
 import net.minecraft.core.HolderLookup;
 import net.minecraft.data.PackOutput;
@@ -13,7 +13,7 @@ import java.util.concurrent.CompletableFuture;
 
 public class BeyondParityEntityTagData extends EntityTypeTagsProvider {
     public BeyondParityEntityTagData(PackOutput output, CompletableFuture<HolderLookup.Provider> registries, @Nullable ExistingFileHelper helper) {
-        super(output, registries, BeyondParity.MODID, helper);
+        super(output, registries, AetherBeyondParity.MODID, helper);
     }
 
     @Override

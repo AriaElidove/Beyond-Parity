@@ -1,12 +1,12 @@
 package com.aetherteam.beyondparity.block;
 
-import com.aetherteam.beyondparity.BeyondParity;
+import com.aetherteam.beyondparity.AetherBeyondParity;
 import net.minecraft.sounds.SoundEvents;
 import net.minecraft.world.level.block.SoundType;
 import net.minecraft.world.level.block.state.properties.BlockSetType;
 
 public class BeyondParityBlockSetTypes {
-    public static final BlockSetType ZANITE = new BlockSetType(BeyondParity.MODID + ":zanite", //todo
+    public static final BlockSetType ZANITE = new BlockSetType(AetherBeyondParity.MODID + ":zanite", //todo
             false,
             false,
             false,

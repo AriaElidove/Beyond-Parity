@@ -1,6 +1,6 @@
 package com.aetherteam.beyondparity.client.renderer;
 
-import com.aetherteam.beyondparity.BeyondParity;
+import com.aetherteam.beyondparity.AetherBeyondParity;
 import net.minecraft.client.model.geom.ModelLayerLocation;
 import net.minecraft.resources.ResourceLocation;
 
@@ -15,7 +15,7 @@ public class BeyondParityModelLayers {
     }
 
     private static ModelLayerLocation register(String name, String type) {
-        return register(ResourceLocation.fromNamespaceAndPath(BeyondParity.MODID, name), type);
+        return register(ResourceLocation.fromNamespaceAndPath(AetherBeyondParity.MODID, name), type);
     }
 
     private static ModelLayerLocation register(ResourceLocation identifier, String type) {
