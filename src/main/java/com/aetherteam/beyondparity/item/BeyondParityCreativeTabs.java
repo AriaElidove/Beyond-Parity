@@ -29,6 +29,7 @@ public class BeyondParityCreativeTabs {
             event.insertAfter(new ItemStack(BeyondParityBlocks.ZANITE_BARS.get()), new ItemStack(BeyondParityBlocks.ZANITE_DOOR.get()), CreativeModeTab.TabVisibility.PARENT_AND_SEARCH_TABS);
             event.insertAfter(new ItemStack(BeyondParityBlocks.ZANITE_DOOR.get()), new ItemStack(BeyondParityBlocks.ZANITE_TRAPDOOR.get()), CreativeModeTab.TabVisibility.PARENT_AND_SEARCH_TABS);
             event.insertAfter(new ItemStack(BeyondParityBlocks.ZANITE_TRAPDOOR.get()), new ItemStack(BeyondParityBlocks.ZANITE_PRESSURE_PLATE.get()), CreativeModeTab.TabVisibility.PARENT_AND_SEARCH_TABS);
+            event.insertAfter(new ItemStack(BeyondParityBlocks.ZANITE_PRESSURE_PLATE.get()), new ItemStack(BeyondParityBlocks.ZANITE_CHAIN.get()), CreativeModeTab.TabVisibility.PARENT_AND_SEARCH_TABS);
         }
         if (tab == AetherCreativeTabs.AETHER_NATURAL_BLOCKS.getKey()) {
             event.insertAfter(new ItemStack(AetherBlocks.ENCHANTED_AETHER_GRASS_BLOCK.get()), new ItemStack(BeyondParityBlocks.ENCHANTED_GRASS_BLOCK.get()), CreativeModeTab.TabVisibility.PARENT_AND_SEARCH_TABS);
@@ -38,6 +39,8 @@ public class BeyondParityCreativeTabs {
             event.insertAfter(new ItemStack(AetherBlocks.CHEST_MIMIC.get()), new ItemStack(BeyondParityBlocks.SKYROOT_CHEST_MIMIC.get()), CreativeModeTab.TabVisibility.PARENT_AND_SEARCH_TABS);
         }
         if (tab == AetherCreativeTabs.AETHER_FUNCTIONAL_BLOCKS.getKey()) {
+            event.insertAfter(new ItemStack(AetherBlocks.AMBROSIUM_TORCH.get()), new ItemStack(BeyondParityBlocks.AMBROSIUM_LANTERN.get()), CreativeModeTab.TabVisibility.PARENT_AND_SEARCH_TABS);
+            event.insertAfter(new ItemStack(BeyondParityBlocks.AMBROSIUM_LANTERN.get()), new ItemStack(BeyondParityBlocks.ZANITE_CHAIN.get()), CreativeModeTab.TabVisibility.PARENT_AND_SEARCH_TABS);
             event.insertBefore(new ItemStack(AetherBlocks.ALTAR.get()), new ItemStack(BeyondParityBlocks.SKYROOT_CRAFTING_TABLE.get()), CreativeModeTab.TabVisibility.PARENT_AND_SEARCH_TABS);
             event.insertAfter(new ItemStack(AetherBlocks.INCUBATOR.get()), new ItemStack(BeyondParityBlocks.HOLYSTONE_FURNACE.get()), CreativeModeTab.TabVisibility.PARENT_AND_SEARCH_TABS);
             event.insertBefore(new ItemStack(AetherBlocks.SKYROOT_BOOKSHELF.get()), new ItemStack(BeyondParityBlocks.SKYROOT_LADDER.get()), CreativeModeTab.TabVisibility.PARENT_AND_SEARCH_TABS);

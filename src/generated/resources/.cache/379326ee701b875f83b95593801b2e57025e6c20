@@ -1,4 +1,5 @@
-// 1.21.1	2025-08-03T21:15:15.6174007	Item Models: aether_beyond_parity
+// 1.21.1	2025-08-11T15:08:14.9290276	Item Models: aether_beyond_parity
+9877f3cad115873a4f41f84eb29d7014dd52af25 assets/aether_beyond_parity/models/item/ambrosium_lantern.json
 625eef14b28d20605fe24bc376d94d2ad0cfe2c4 assets/aether_beyond_parity/models/item/black_skyroot_bed.json
 625eef14b28d20605fe24bc376d94d2ad0cfe2c4 assets/aether_beyond_parity/models/item/blue_skyroot_bed.json
 625eef14b28d20605fe24bc376d94d2ad0cfe2c4 assets/aether_beyond_parity/models/item/brown_skyroot_bed.json
@@ -38,6 +39,7 @@ c8f56969ced222c056949091764a24f7a2d41bda assets/aether_beyond_parity/models/item
 625eef14b28d20605fe24bc376d94d2ad0cfe2c4 assets/aether_beyond_parity/models/item/white_skyroot_bed.json
 625eef14b28d20605fe24bc376d94d2ad0cfe2c4 assets/aether_beyond_parity/models/item/yellow_skyroot_bed.json
 18311b2b54161bc979ff8513ebb143b79991e109 assets/aether_beyond_parity/models/item/zanite_bars.json
+8c98d1eb84d1557e02827dce85c48ebbbd08f92d assets/aether_beyond_parity/models/item/zanite_chain.json
 92f2430cd8678cf0d2f384b9656ac5ff102effe8 assets/aether_beyond_parity/models/item/zanite_door.json
 24882425179e76dd2fad609223ea8cfa7f70d5a9 assets/aether_beyond_parity/models/item/zanite_pressure_plate.json
 182070cdedf7ccd4ccbb61f7dd028b78c063bb61 assets/aether_beyond_parity/models/item/zanite_trapdoor.json

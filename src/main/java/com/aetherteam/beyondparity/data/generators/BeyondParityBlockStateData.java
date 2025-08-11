@@ -52,6 +52,8 @@ public class BeyondParityBlockStateData extends BeyondParityBlockStateProvider {
         this.doorBlock(BeyondParityBlocks.ZANITE_DOOR.get(), this.texture(this.name(BeyondParityBlocks.ZANITE_DOOR.get()), "construction/", "_bottom"), this.texture(this.name(BeyondParityBlocks.ZANITE_DOOR.get()), "construction/", "_top"));
         this.trapdoorBlock(BeyondParityBlocks.ZANITE_TRAPDOOR.get(), this.texture(this.name(BeyondParityBlocks.ZANITE_TRAPDOOR.get()), "construction/"), false);
         this.pressurePlateBlock(BeyondParityBlocks.ZANITE_PRESSURE_PLATE.get(), ResourceLocation.fromNamespaceAndPath(Aether.MODID, "block/construction/zanite_block"));
+        this.chain(BeyondParityBlocks.ZANITE_CHAIN.get());
+        this.lantern(BeyondParityBlocks.AMBROSIUM_LANTERN.get());
         this.lever(BeyondParityBlocks.HOLYSTONE_LEVER.get());
         this.wallBlock(BeyondParityBlocks.POLISHED_HOLYSTONE_WALL.get(), BeyondParityBlocks.POLISHED_HOLYSTONE.get(), "construction/");
         this.stairs(BeyondParityBlocks.POLISHED_HOLYSTONE_STAIRS.get(), BeyondParityBlocks.POLISHED_HOLYSTONE.get(), "construction/");

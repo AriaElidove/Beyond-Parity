@@ -208,6 +208,21 @@ public class BeyondParityRecipeData extends BeyondParityRecipeProvider {
                 .pattern("##")
                 .unlockedBy("has_zanite_gemstone", has(AetherTags.Items.GEMS_ZANITE))
                 .save(consumer);
+        ShapedRecipeBuilder.shaped(RecipeCategory.DECORATIONS, BeyondParityBlocks.ZANITE_CHAIN.get(), 9)
+                .define('#', Ingredient.of(AetherTags.Items.GEMS_ZANITE))
+                .pattern("#")
+                .pattern("#")
+                .pattern("#")
+                .unlockedBy("has_zanite_gemstone", has(AetherTags.Items.GEMS_ZANITE))
+                .save(consumer);
+        ShapedRecipeBuilder.shaped(RecipeCategory.DECORATIONS, BeyondParityBlocks.AMBROSIUM_LANTERN, 8)
+                .define('#', AetherBlocks.AMBROSIUM_TORCH.get())
+                .define('X', Ingredient.of(AetherTags.Items.GEMS_ZANITE))
+                .pattern("XXX")
+                .pattern("X#X")
+                .pattern("XXX")
+                .unlockedBy("has_zanite_gemstone", has(AetherTags.Items.GEMS_ZANITE))
+                .save(consumer);
 
         ShapedRecipeBuilder.shaped(RecipeCategory.REDSTONE, BeyondParityBlocks.HOLYSTONE_LEVER)
                 .define('#', AetherBlocks.HOLYSTONE)

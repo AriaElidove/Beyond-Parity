@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "hanging=false,waterlogged=false": {
+      "model": "aether_beyond_parity:block/ambrosium_lantern"
+    },
+    "hanging=false,waterlogged=true": {
+      "model": "aether_beyond_parity:block/ambrosium_lantern"
+    },
+    "hanging=true,waterlogged=false": {
+      "model": "aether_beyond_parity:block/ambrosium_lantern"
+    },
+    "hanging=true,waterlogged=true": {
+      "model": "aether_beyond_parity:block/ambrosium_lantern"
+    }
+  }
+}

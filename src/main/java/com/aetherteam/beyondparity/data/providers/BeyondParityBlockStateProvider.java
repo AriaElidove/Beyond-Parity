@@ -199,6 +199,41 @@ public abstract class BeyondParityBlockStateProvider extends AetherBlockStatePro
                 .end();
     }
 
+    public void chain(ChainBlock block) {
+        ResourceLocation chainTexture = this.texture(this.name(block), "construction/");
+        ModelFile chain = this.models().withExistingParent(this.name(block), this.mcLoc("block/chain")).texture("particle", chainTexture).texture("all", chainTexture).renderType(ResourceLocation.withDefaultNamespace("cutout"));
+
+        this.getVariantBuilder(block).forAllStates(blockState -> {
+            Direction.Axis axis = blockState.getValue(ChainBlock.AXIS);
+            int x = 0;
+            int y = 0;
+            switch (axis) {
+                case X -> {
+                    x = 90;
+                    y = 90;
+                }
+                case Z -> {
+                    x = 90;
+                }
+                default -> {
+
+                }
+            }
+            return ConfiguredModel.builder().modelFile(chain).rotationX(x).rotationY(y).build();
+        });
+    }
+
+    public void lantern(LanternBlock block) {
+        ResourceLocation lanternTexture = this.texture(this.name(block), "construction/");
+        ModelFile lantern = this.models().withExistingParent(this.name(block), this.mcLoc("block/lantern")).texture("lantern", lanternTexture).renderType(ResourceLocation.withDefaultNamespace("cutout"));
+        ModelFile lanternHanging = this.models().withExistingParent(this.name(block), this.mcLoc("block/lantern_hanging")).texture("lantern", lanternTexture).renderType(ResourceLocation.withDefaultNamespace("cutout"));
+
+        this.getVariantBuilder(block).forAllStates(blockState -> {
+            boolean hanging = blockState.getValue(LanternBlock.HANGING);
+            return ConfiguredModel.builder().modelFile(hanging ? lanternHanging : lantern).build();
+        });
+    }
+
     public void lever(Block block) {
         ResourceLocation holystoneTexture = ResourceLocation.fromNamespaceAndPath(Aether.MODID, "block/natural/holystone");
         ResourceLocation leverTexture = this.texture(this.name(block), "utility/");

@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "#": {
+      "item": "aether:ambrosium_torch"
+    },
+    "X": {
+      "tag": "aether:gems/zanite"
+    }
+  },
+  "pattern": [
+    "XXX",
+    "X#X",
+    "XXX"
+  ],
+  "result": {
+    "count": 8,
+    "id": "aether_beyond_parity:ambrosium_lantern"
+  }
+}

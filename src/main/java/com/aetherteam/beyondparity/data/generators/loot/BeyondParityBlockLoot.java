@@ -58,6 +58,8 @@ public class BeyondParityBlockLoot extends AetherBlockLootSubProvider {
         this.add(BeyondParityBlocks.ZANITE_DOOR.get(), this.createDoorTable(BeyondParityBlocks.ZANITE_DOOR.get()));
         this.dropSelf(BeyondParityBlocks.ZANITE_TRAPDOOR.get());
         this.dropSelf(BeyondParityBlocks.ZANITE_PRESSURE_PLATE.get());
+        this.dropSelf(BeyondParityBlocks.ZANITE_CHAIN.get());
+        this.dropSelf(BeyondParityBlocks.AMBROSIUM_LANTERN.get());
         this.dropSelf(BeyondParityBlocks.HOLYSTONE_LEVER.get());
         this.dropSelf(BeyondParityBlocks.POLISHED_HOLYSTONE_WALL.get());
         this.dropSelf(BeyondParityBlocks.POLISHED_HOLYSTONE_STAIRS.get());

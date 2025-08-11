@@ -1,7 +1,7 @@
-// 1.21.1	2025-08-03T21:02:54.7223074	Tags for minecraft:block mod id aether_beyond_parity
+// 1.21.1	2025-08-11T15:08:14.9200306	Tags for minecraft:block mod id aether_beyond_parity
 5bc6eb4b53144926629c5f0252ef3c4ea24e4675 data/aether/tags/block/enchanted_grass.json
 1f3a1568ee5bfbda8961d8e7723c16dc2308e5fe data/aether/tags/block/non_tunnel_replaceable.json
-80b8c1d14e75976a7d82533a677cf2f6e9002379 data/aether/tags/block/treated_as_aether_block.json
+8fe6eecaa57078c81311a87baf7bae2d9090adfe data/aether/tags/block/treated_as_aether_block.json
 5bc6eb4b53144926629c5f0252ef3c4ea24e4675 data/aether/tags/block/treated_as_vanilla_block.json
 b1ff18790556b3cbeae275c38ac2d0af47b7b301 data/aether_beyond_parity/tags/block/log_walls.json
 02f6f88021a0ad764cc79475471a52a0ea92bf4f data/c/tags/block/chests/wooden.json
@@ -15,7 +15,7 @@ cb2aa3d458c2f5e7317d31ef19d4b22d1ecbbbff data/minecraft/tags/block/climbable.jso
 393e7a29cc034f04e6ad3afdeff6d1d585f8959f data/minecraft/tags/block/logs.json
 393e7a29cc034f04e6ad3afdeff6d1d585f8959f data/minecraft/tags/block/logs_that_burn.json
 799c598124069f3f5e16d3a5fc108362f2f6150a data/minecraft/tags/block/mineable/axe.json
-8982c5463c1e3ae29eed55cdef3153896fbb59d7 data/minecraft/tags/block/mineable/pickaxe.json
+c448bea144e38765614194f7734e8c7f164d0e27 data/minecraft/tags/block/mineable/pickaxe.json
 5bc6eb4b53144926629c5f0252ef3c4ea24e4675 data/minecraft/tags/block/mineable/shovel.json
 002848d2f72eb230b076162ff066a51233dc74a7 data/minecraft/tags/block/pressure_plates.json
 5bc6eb4b53144926629c5f0252ef3c4ea24e4675 data/minecraft/tags/block/sculk_replaceable.json

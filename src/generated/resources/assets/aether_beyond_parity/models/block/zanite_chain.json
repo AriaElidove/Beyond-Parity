@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/chain",
+  "render_type": "minecraft:cutout",
+  "textures": {
+    "all": "aether_beyond_parity:block/construction/zanite_chain",
+    "particle": "aether_beyond_parity:block/construction/zanite_chain"
+  }
+}

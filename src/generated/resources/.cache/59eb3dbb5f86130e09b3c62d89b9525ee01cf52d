@@ -1,4 +1,5 @@
-// 1.21.1	2025-08-03T21:02:54.7283092	Loot Tables
+// 1.21.1	2025-08-11T15:08:14.9250274	Loot Tables
+6f4ffb6d5dbdaf5b3bd3370ebe6dee3c702d4690 data/aether_beyond_parity/loot_table/blocks/ambrosium_lantern.json
 e934b67f61d3a55b9fcc0240cf1d8a9539acad9b data/aether_beyond_parity/loot_table/blocks/black_skyroot_bed.json
 0e38957d90f72ed9a6cd20789c97d626cd140f63 data/aether_beyond_parity/loot_table/blocks/blue_skyroot_bed.json
 d561d1db6305c92bdc76f9dce25b917bc161c822 data/aether_beyond_parity/loot_table/blocks/brown_skyroot_bed.json
@@ -35,6 +36,7 @@ ca37e4648c1f25895fe94d708491664038297b6d data/aether_beyond_parity/loot_table/bl
 ec13fa17e37aaaa55864b908ed19e069796493dc data/aether_beyond_parity/loot_table/blocks/white_skyroot_bed.json
 08b314c67329e0b1b2a15c336246d40c7439fb92 data/aether_beyond_parity/loot_table/blocks/yellow_skyroot_bed.json
 352d8d9f6445e2358ef15b349f6787a12712aa3a data/aether_beyond_parity/loot_table/blocks/zanite_bars.json
+e16fd018b93c17be9bc483961c66519b80661bc0 data/aether_beyond_parity/loot_table/blocks/zanite_chain.json
 91d834b7129b7605af1f18ef52f484fd3d98fcba data/aether_beyond_parity/loot_table/blocks/zanite_door.json
 d101d713565b9e35b2083dc9d3454c657fac6042 data/aether_beyond_parity/loot_table/blocks/zanite_pressure_plate.json
 c490671f40edede3a147f87ecb61c1b0b7e74740 data/aether_beyond_parity/loot_table/blocks/zanite_trapdoor.json

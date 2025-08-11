@@ -57,6 +57,8 @@ public class BeyondParityLanguageData extends AetherLanguageProvider {
         this.addBlock(BeyondParityBlocks.ZANITE_DOOR, "Zanite Door");
         this.addBlock(BeyondParityBlocks.ZANITE_TRAPDOOR, "Zanite Trapdoor");
         this.addBlock(BeyondParityBlocks.ZANITE_PRESSURE_PLATE, "Zanite Pressure Plate");
+        this.addBlock(BeyondParityBlocks.ZANITE_CHAIN, "Zanite Chain");
+        this.addBlock(BeyondParityBlocks.AMBROSIUM_LANTERN, "Ambrosium Lantern");
         this.addBlock(BeyondParityBlocks.HOLYSTONE_LEVER, "Holystone Lever");
         this.addBlock(BeyondParityBlocks.POLISHED_HOLYSTONE_WALL, "Polished Holystone Wall");
         this.addBlock(BeyondParityBlocks.POLISHED_HOLYSTONE_STAIRS, "Polished Holystone Stairs");
@@ -72,6 +74,7 @@ public class BeyondParityLanguageData extends AetherLanguageProvider {
         this.addLore(BeyondParityBlocks.STRIPPED_SKYROOT_LOG_WALL, "Crafted from Stripped Skyroot Logs. Can be used for decorative enclosures and defenses. Great for keeping nasty intruders away!");
         this.addLore(BeyondParityBlocks.SKYROOT_WOOD_WALL, "Crafted from Skyroot Wood. Can be used for decorative enclosures and defenses. Great for keeping nasty intruders away!");
         this.addLore(BeyondParityBlocks.STRIPPED_SKYROOT_WOOD_WALL, "Crafted from Stripped Skyroot Wood. Can be used for decorative enclosures and defenses. Great for keeping nasty intruders away!");
+        this.addLore(BeyondParityBlocks.POLISHED_HOLYSTONE, "");
         this.addLore(BeyondParityBlocks.CHISELED_HOLYSTONE_BRICKS, "");
         this.addLore(BeyondParityBlocks.HOLYSTONE_HEADSTONE, "A decorative variant of Holystone Bricks that can be oriented directionally. The top has rounded carvings resembling a Valkyrie.");
         this.addLore(BeyondParityBlocks.HOLYSTONE_KEYSTONE, "A decorative variant of Holystone Bricks that can be oriented directionally. Useful for bases or arches in your builds.");
@@ -80,6 +83,8 @@ public class BeyondParityLanguageData extends AetherLanguageProvider {
         this.addLore(BeyondParityBlocks.ZANITE_DOOR, "");
         this.addLore(BeyondParityBlocks.ZANITE_TRAPDOOR, "");
         this.addLore(BeyondParityBlocks.ZANITE_PRESSURE_PLATE, "");
+        this.addLore(BeyondParityBlocks.ZANITE_CHAIN, "");
+        this.addLore(BeyondParityBlocks.AMBROSIUM_LANTERN, "");
         this.addLore(BeyondParityBlocks.SKYROOT_CRAFTING_TABLE, "A workbench made of Skyroot, capable of crafting anything you might need.");
         this.addLore(BeyondParityBlocks.HOLYSTONE_FURNACE, "A furnace constructed from Holystone. This can be used to cook both ores and food while surviving in the Aether.");
         this.addLore(BeyondParityBlocks.SKYROOT_CHEST, "A Skyroot container that can be used to store all the goods you collect on your adventures.");
@@ -102,6 +107,9 @@ public class BeyondParityLanguageData extends AetherLanguageProvider {
         this.addLore(BeyondParityBlocks.RED_SKYROOT_BED, "");
         this.addLore(BeyondParityBlocks.BLACK_SKYROOT_BED, "");
         this.addLore(BeyondParityBlocks.SKYROOT_CHEST_MIMIC, "It may look like a normal Skyroot Chest, but it really isn't. As soon as you right-click on it, a Chest Mimic will pop out! These appear in Bronze and Silver Dungeons.");
+        this.addLore(BeyondParityBlocks.POLISHED_HOLYSTONE_WALL, "");
+        this.addLore(BeyondParityBlocks.POLISHED_HOLYSTONE_STAIRS, "");
+        this.addLore(BeyondParityBlocks.POLISHED_HOLYSTONE_SLAB, "");
 
         this.addPackDescription("mod", "The Aether: Beyond Parity Resources");
     }

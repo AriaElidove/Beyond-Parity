@@ -46,6 +46,9 @@ public class BeyondParityBlocks {
     public static final DeferredBlock<DoorBlock> ZANITE_DOOR = register("zanite_door", () -> new DoorBlock(BeyondParityBlockSetTypes.ZANITE, Block.Properties.ofFullCopy(Blocks.IRON_DOOR)));
     public static final DeferredBlock<TrapDoorBlock> ZANITE_TRAPDOOR = register("zanite_trapdoor", () -> new TrapDoorBlock(BeyondParityBlockSetTypes.ZANITE, Block.Properties.ofFullCopy(Blocks.IRON_TRAPDOOR)));
     public static final DeferredBlock<PressurePlateBlock> ZANITE_PRESSURE_PLATE = register("zanite_pressure_plate", () -> new ZanitePressurePlateBlock(BeyondParityBlockSetTypes.ZANITE, BlockBehaviour.Properties.of().mapColor(MapColor.COLOR_PURPLE).forceSolidOn().requiresCorrectToolForDrops().noCollission().strength(0.5F).pushReaction(PushReaction.DESTROY)));
+    public static final DeferredBlock<ChainBlock> ZANITE_CHAIN = register("zanite_chain", () -> new ChainBlock(BlockBehaviour.Properties.of().forceSolidOn().requiresCorrectToolForDrops().strength(5.0F, 6.0F).sound(SoundType.CHAIN).noOcclusion()));
+
+    public static final DeferredBlock<LanternBlock> AMBROSIUM_LANTERN = register("ambrosium_lantern", () -> new LanternBlock(BlockBehaviour.Properties.of().mapColor(MapColor.METAL).forceSolidOn().requiresCorrectToolForDrops().strength(3.5F).sound(SoundType.LANTERN).lightLevel((state) -> 15).noOcclusion().pushReaction(PushReaction.DESTROY)));
 
     public static final DeferredBlock<Block> SKYROOT_CRAFTING_TABLE = register("skyroot_crafting_table", () -> new SkyrootCraftingTableBlock(Block.Properties.ofFullCopy(Blocks.CRAFTING_TABLE)));
     public static final DeferredBlock<Block> HOLYSTONE_FURNACE = register("holystone_furnace", () -> new HolystoneFurnaceBlock(Block.Properties.ofFullCopy(Blocks.FURNACE)));

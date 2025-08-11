@@ -74,7 +74,9 @@ public class BeyondParityBlockTagData extends BlockTagsProvider {
                 BeyondParityBlocks.SKYROOT_CHEST_MIMIC.get(),
                 BeyondParityBlocks.POLISHED_HOLYSTONE_WALL.get(),
                 BeyondParityBlocks.POLISHED_HOLYSTONE_STAIRS.get(),
-                BeyondParityBlocks.POLISHED_HOLYSTONE_SLAB.get());
+                BeyondParityBlocks.POLISHED_HOLYSTONE_SLAB.get(),
+                BeyondParityBlocks.ZANITE_CHAIN.get(),
+                BeyondParityBlocks.AMBROSIUM_LANTERN.get());
 
         // Vanilla
         this.tag(BlockTags.DIRT).add(
@@ -135,7 +137,9 @@ public class BeyondParityBlockTagData extends BlockTagsProvider {
                 BeyondParityBlocks.ZANITE_PRESSURE_PLATE.get(),
                 BeyondParityBlocks.POLISHED_HOLYSTONE_WALL.get(),
                 BeyondParityBlocks.POLISHED_HOLYSTONE_STAIRS.get(),
-                BeyondParityBlocks.POLISHED_HOLYSTONE_SLAB.get());
+                BeyondParityBlocks.POLISHED_HOLYSTONE_SLAB.get(),
+                BeyondParityBlocks.ZANITE_CHAIN.get(),
+                BeyondParityBlocks.AMBROSIUM_LANTERN.get());
         this.tag(BlockTags.MINEABLE_WITH_SHOVEL).add(
                 BeyondParityBlocks.ENCHANTED_GRASS_BLOCK.get());
         this.tag(BlockTags.MINEABLE_WITH_AXE).add(
