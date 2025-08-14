@@ -109,9 +109,9 @@ public class BeyondParityLanguageData extends AetherLanguageProvider {
         this.addLore(BeyondParityBlocks.RED_SKYROOT_BED, "Crafted with Red Wool and Skyroot Planks. You can only sleep at night to skip nighttime, but during the day you can set your respawn point in the Aether. You cannot sleep while monsters are nearby.");
         this.addLore(BeyondParityBlocks.BLACK_SKYROOT_BED, "Crafted with Black Wool and Skyroot Planks. You can only sleep at night to skip nighttime, but during the day you can set your respawn point in the Aether. You cannot sleep while monsters are nearby.");
         this.addLore(BeyondParityBlocks.SKYROOT_CHEST_MIMIC, "It may look like a normal Skyroot Chest, but it really isn't. As soon as you right-click on it, a Chest Mimic will pop out! These appear in Bronze and Silver Dungeons.");
-        this.addLore(BeyondParityBlocks.POLISHED_HOLYSTONE_WALL, "");
-        this.addLore(BeyondParityBlocks.POLISHED_HOLYSTONE_STAIRS, "");
-        this.addLore(BeyondParityBlocks.POLISHED_HOLYSTONE_SLAB, "");
+        this.addLore(BeyondParityBlocks.POLISHED_HOLYSTONE_WALL, "Crafted from Polished Holystone. Can be used for decorative enclosures and defenses. Great for keeping nasty intruders away!");
+        this.addLore(BeyondParityBlocks.POLISHED_HOLYSTONE_STAIRS, "Crafted from Polished Holystone. Stairs are useful for adding verticality to builds and are often used for decoration too!");
+        this.addLore(BeyondParityBlocks.POLISHED_HOLYSTONE_SLAB, "Crafted from Polished Holystone. Slabs are half blocks, versatile for decoration and smooth slopes. Try adding some to a building's roofing!");
 
         this.addPackDescription("mod", "The Aether: Beyond Parity Resources");
     }
