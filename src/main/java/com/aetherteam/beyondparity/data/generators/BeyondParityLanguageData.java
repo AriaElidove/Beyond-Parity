@@ -86,12 +86,12 @@ public class BeyondParityLanguageData extends AetherLanguageProvider {
         this.addLore(BeyondParityBlocks.ZANITE_PRESSURE_PLATE, "Crafted from Zanite Gemstones, this pressure plate can only be activated by Players.");
         this.addLore(BeyondParityBlocks.ZANITE_CHAIN, "A royal chain fashioned from Zanite Gemstones. It makes for an elegant decoration and a seamless place to hang Ambrosium Lanterns.");
         this.addLore(BeyondParityBlocks.AMBROSIUM_LANTERN, "This decorative light made by slotting an Ambrosium Torch in a Zanite cage can be placed on the floor or hung from ceilings or chains.");
-        this.addLore(BeyondParityBlocks.AMBROSIUM_CAMPFIRE, "Crafting an Ambrosium Shard with logs and sticks makes this comforting Campfire, perfect for indoors and outdoors alike.");
+        this.addLore(BeyondParityBlocks.AMBROSIUM_CAMPFIRE, "Crafting an Ambrosium Shard with logs and sticks makes this comforting Campfire, perfect for indoors and outdoors alike. It can even be used to cook food!");
         this.addLore(BeyondParityBlocks.SKYROOT_CRAFTING_TABLE, "A workbench made of Skyroot, capable of crafting anything you might need.");
         this.addLore(BeyondParityBlocks.HOLYSTONE_FURNACE, "A furnace constructed from Holystone. This can be used to cook both ores and food while surviving in the Aether.");
         this.addLore(BeyondParityBlocks.SKYROOT_CHEST, "A Skyroot container that can be used to store all the goods you collect on your adventures.");
         this.addLore(BeyondParityBlocks.SKYROOT_LADDER, "A Skyroot Ladder. Handy for vertical travel.");
-        this.addLore(BeyondParityBlocks.HOLYSTONE_LEVER, "These levers, native to the Aether, are useful for toggling Redstone power on-demand.");
+        this.addLore(BeyondParityBlocks.HOLYSTONE_LEVER, "These levers, made with materials native to the Aether, are useful for toggling Redstone power on-demand.");
         this.addLore(BeyondParityBlocks.WHITE_SKYROOT_BED, "Crafted with White Wool and Skyroot Planks. You can only sleep at night to skip nighttime, but during the day you can set your respawn point in the Aether. You cannot sleep while monsters are nearby.");
         this.addLore(BeyondParityBlocks.ORANGE_SKYROOT_BED, "Crafted with Orange Wool and Skyroot Planks. You can only sleep at night to skip nighttime, but during the day you can set your respawn point in the Aether. You cannot sleep while monsters are nearby.");
         this.addLore(BeyondParityBlocks.MAGENTA_SKYROOT_BED, "Crafted with Magenta Wool and Skyroot Planks. You can only sleep at night to skip nighttime, but during the day you can set your respawn point in the Aether. You cannot sleep while monsters are nearby.");
