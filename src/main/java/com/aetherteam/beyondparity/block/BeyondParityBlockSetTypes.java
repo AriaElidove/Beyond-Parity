@@ -6,7 +6,7 @@ import net.minecraft.world.level.block.SoundType;
 import net.minecraft.world.level.block.state.properties.BlockSetType;
 
 public class BeyondParityBlockSetTypes {
-    public static final BlockSetType ZANITE = new BlockSetType(AetherBeyondParity.MODID + ":zanite", //todo
+    public static final BlockSetType ZANITE = new BlockSetType(AetherBeyondParity.MODID + ":zanite",
             false,
             false,
             false,
