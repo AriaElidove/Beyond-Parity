@@ -37,7 +37,7 @@ import java.util.List;
 import java.util.Optional;
 
 @Mod(AetherBeyondParity.MODID)
-public class AetherBeyondParity { //todo programmer art resource pack
+public class AetherBeyondParity {
     public static final String MODID = "aether_beyond_parity";
     public static final Logger LOGGER = LogUtils.getLogger();
 
