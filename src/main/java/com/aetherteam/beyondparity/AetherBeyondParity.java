@@ -75,8 +75,29 @@ public class AetherBeyondParity { //todo programmer art resource pack
     }
 
     public void packSetup(AddPackFindersEvent event) {
+        // Resource Packs
+        this.setupClassicPack(event);
+
         // Data Packs
         this.setupDataOverridePack(event);
+    }
+
+    /**
+     * A built-in resource pack for programmer art.
+     */
+    private void setupClassicPack(AddPackFindersEvent event) {
+        if (event.getPackType() == PackType.CLIENT_RESOURCES) {
+            Path resourcePath = ModList.get().getModFileById(AetherBeyondParity.MODID).getFile().findResource("packs/classic");
+            PackMetadataSection metadata = new PackMetadataSection(Component.translatable("pack.aether_beyond_parity.classic.description"), SharedConstants.getCurrentVersion().getPackVersion(PackType.CLIENT_RESOURCES));
+            event.addRepositorySource((source) ->
+                    source.accept(new Pack(
+                                    new PackLocationInfo("builtin/beyond_parity_classic", Component.translatable("pack.aether_beyond_parity.classic.title"), PackSource.BUILT_IN, Optional.empty()),
+                                    new PathPackResources.PathResourcesSupplier(resourcePath),
+                                    new Pack.Metadata(metadata.description(), PackCompatibility.COMPATIBLE, FeatureFlagSet.of(), List.of(), false),
+                                    new PackSelectionConfig(false, Pack.Position.TOP, false)
+                            )
+                    ));
+        }
     }
 
     /**

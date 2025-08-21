@@ -113,6 +113,9 @@ public class BeyondParityLanguageData extends AetherLanguageProvider {
         this.addLore(BeyondParityBlocks.POLISHED_HOLYSTONE_STAIRS, "Crafted from Polished Holystone. Stairs are useful for adding verticality to builds and are often used for decoration too!");
         this.addLore(BeyondParityBlocks.POLISHED_HOLYSTONE_SLAB, "Crafted from Polished Holystone. Slabs are half blocks, versatile for decoration and smooth slopes. Try adding some to a building's roofing!");
 
+        this.addPackTitle("classic", "Beyond Parity Classic");
+
         this.addPackDescription("mod", "The Aether: Beyond Parity Resources");
+        this.addPackDescription("classic", "The classic feeling of Beyond Parity");
     }
 }
