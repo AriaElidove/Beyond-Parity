@@ -89,6 +89,8 @@ public class BeyondParityRecipeData extends BeyondParityRecipeProvider {
         wall(consumer, RecipeCategory.DECORATIONS, BeyondParityBlocks.SKYROOT_WOOD_WALL.get(), AetherBlocks.SKYROOT_WOOD.get());
         wall(consumer, RecipeCategory.DECORATIONS, BeyondParityBlocks.STRIPPED_SKYROOT_LOG_WALL.get(), AetherBlocks.STRIPPED_SKYROOT_LOG.get());
         wall(consumer, RecipeCategory.DECORATIONS, BeyondParityBlocks.STRIPPED_SKYROOT_WOOD_WALL.get(), AetherBlocks.STRIPPED_SKYROOT_WOOD.get());
+        wall(consumer, RecipeCategory.DECORATIONS, BeyondParityBlocks.GOLDEN_OAK_LOG_WALL.get(), AetherBlocks.GOLDEN_OAK_LOG.get());
+        wall(consumer, RecipeCategory.DECORATIONS, BeyondParityBlocks.GOLDEN_OAK_WOOD_WALL.get(), AetherBlocks.GOLDEN_OAK_WOOD.get());
 
         ShapedRecipeBuilder.shaped(RecipeCategory.BUILDING_BLOCKS, BeyondParityBlocks.POLISHED_HOLYSTONE.get(), 4)
                 .define('#', AetherBlocks.HOLYSTONE.get())

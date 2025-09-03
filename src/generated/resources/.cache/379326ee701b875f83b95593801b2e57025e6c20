@@ -1,4 +1,4 @@
-// 1.21.1	2025-08-11T16:03:21.5519376	Item Models: aether_beyond_parity
+// 1.21.1	2025-09-02T19:54:24.363602	Item Models: aether_beyond_parity
 0938f9c66ab4ee27d2cff2de5eae43a0dcab2803 assets/aether_beyond_parity/models/item/ambrosium_campfire.json
 9877f3cad115873a4f41f84eb29d7014dd52af25 assets/aether_beyond_parity/models/item/ambrosium_lantern.json
 625eef14b28d20605fe24bc376d94d2ad0cfe2c4 assets/aether_beyond_parity/models/item/black_skyroot_bed.json
@@ -7,6 +7,8 @@
 4dc1676fa8e9a3e62ddc60f9e1114b60a3bef0af assets/aether_beyond_parity/models/item/chiseled_holystone_bricks.json
 625eef14b28d20605fe24bc376d94d2ad0cfe2c4 assets/aether_beyond_parity/models/item/cyan_skyroot_bed.json
 9d3be7834807425571987f0fd76544e786f74af3 assets/aether_beyond_parity/models/item/enchanted_grass_block.json
+86c6682a56d6280023eb9057fbf4e2eb70f89447 assets/aether_beyond_parity/models/item/golden_oak_log_wall.json
+b0c0315c9f39ddaab4b02affbdacd025c338fa2a assets/aether_beyond_parity/models/item/golden_oak_wood_wall.json
 ee3f776688dc5e1e4c74b11efb69ad4064962385 assets/aether_beyond_parity/models/item/golden_swet_ball.json
 625eef14b28d20605fe24bc376d94d2ad0cfe2c4 assets/aether_beyond_parity/models/item/gray_skyroot_bed.json
 625eef14b28d20605fe24bc376d94d2ad0cfe2c4 assets/aether_beyond_parity/models/item/green_skyroot_bed.json

@@ -37,8 +37,10 @@ public class BeyondParityItemTagData extends ItemTagsProvider {
         this.tag(AetherTags.Items.CRAFTS_SKYROOT_PLANKS).add(
                 BeyondParityBlocks.SKYROOT_LOG_WALL.get().asItem(),
                 BeyondParityBlocks.STRIPPED_SKYROOT_LOG_WALL.get().asItem(),
+                BeyondParityBlocks.GOLDEN_OAK_LOG_WALL.get().asItem(),
                 BeyondParityBlocks.SKYROOT_WOOD_WALL.get().asItem(),
-                BeyondParityBlocks.STRIPPED_SKYROOT_WOOD_WALL.get().asItem());
+                BeyondParityBlocks.STRIPPED_SKYROOT_WOOD_WALL.get().asItem(),
+                BeyondParityBlocks.GOLDEN_OAK_WOOD_WALL.get().asItem());
 
         // Vanilla
         this.tag(ItemTags.LOGS_THAT_BURN).addTag( // Charcoal Recipes
@@ -50,8 +52,10 @@ public class BeyondParityItemTagData extends ItemTagsProvider {
         this.tag(ItemTags.WALLS).add(
                 BeyondParityBlocks.SKYROOT_LOG_WALL.get().asItem(),
                 BeyondParityBlocks.STRIPPED_SKYROOT_LOG_WALL.get().asItem(),
+                BeyondParityBlocks.GOLDEN_OAK_LOG_WALL.get().asItem(),
                 BeyondParityBlocks.SKYROOT_WOOD_WALL.get().asItem(),
                 BeyondParityBlocks.STRIPPED_SKYROOT_WOOD_WALL.get().asItem(),
+                BeyondParityBlocks.GOLDEN_OAK_WOOD_WALL.get().asItem(),
                 BeyondParityBlocks.POLISHED_HOLYSTONE_WALL.get().asItem());
         this.tag(ItemTags.BEDS).add(
                 BeyondParityBlocks.WHITE_SKYROOT_BED.get().asItem(),

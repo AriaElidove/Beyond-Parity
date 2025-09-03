@@ -1,4 +1,4 @@
-// 1.21.1	2025-08-11T16:03:21.5469375	Loot Tables
+// 1.21.1	2025-09-02T18:16:27.323323	Loot Tables
 084d918850aabf2c8f0bb6877f744189be06ce7a data/aether_beyond_parity/loot_table/blocks/ambrosium_campfire.json
 6f4ffb6d5dbdaf5b3bd3370ebe6dee3c702d4690 data/aether_beyond_parity/loot_table/blocks/ambrosium_lantern.json
 e934b67f61d3a55b9fcc0240cf1d8a9539acad9b data/aether_beyond_parity/loot_table/blocks/black_skyroot_bed.json
@@ -7,6 +7,8 @@ d561d1db6305c92bdc76f9dce25b917bc161c822 data/aether_beyond_parity/loot_table/bl
 19109e32930410dc4ead87fd63cbdf89f2b3d914 data/aether_beyond_parity/loot_table/blocks/chiseled_holystone_bricks.json
 6e14941d14471740ef5d1c6bbd11d4582235ae33 data/aether_beyond_parity/loot_table/blocks/cyan_skyroot_bed.json
 7c758a7e6b0196af35b3fb08fbbdb50783552061 data/aether_beyond_parity/loot_table/blocks/enchanted_grass_block.json
+5384f5e87c1b8f2bc81143fcb6af7c26cdc4f85f data/aether_beyond_parity/loot_table/blocks/golden_oak_log_wall.json
+34a601146742e8dc58d587de977299d847d461d6 data/aether_beyond_parity/loot_table/blocks/golden_oak_wood_wall.json
 aeb7cd920a84fbb06d6b3e17a7d9ae6ab2bd729e data/aether_beyond_parity/loot_table/blocks/gray_skyroot_bed.json
 42523f5e2473a2b10dc54ff97a95ecadc5d0eb6d data/aether_beyond_parity/loot_table/blocks/green_skyroot_bed.json
 8e84de47661c4970483a4af9831f53182172d468 data/aether_beyond_parity/loot_table/blocks/holystone_furnace.json

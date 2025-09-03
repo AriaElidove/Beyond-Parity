@@ -1,0 +1,8 @@
+{
+  "parent": "aether_beyond_parity:block/wooden_side_alt_short",
+  "textures": {
+    "particle": "aether:block/natural/golden_oak_log",
+    "side": "aether:block/natural/golden_oak_log",
+    "top": "aether:block/natural/golden_oak_log"
+  }
+}

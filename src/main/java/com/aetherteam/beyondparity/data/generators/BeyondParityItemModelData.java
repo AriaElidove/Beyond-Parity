@@ -22,8 +22,10 @@ public class BeyondParityItemModelData extends NitrogenItemModelProvider {
         this.itemBlock(BeyondParityBlocks.ENCHANTED_GRASS_BLOCK.get());
         this.itemLogWallBlock(BeyondParityBlocks.SKYROOT_LOG_WALL.get(), AetherBlocks.SKYROOT_LOG.get(), "natural/", Aether.MODID);
         this.itemLogWallBlock(BeyondParityBlocks.STRIPPED_SKYROOT_LOG_WALL.get(), AetherBlocks.STRIPPED_SKYROOT_LOG.get(), "natural/", Aether.MODID);
+        this.itemLogWallBlock(BeyondParityBlocks.GOLDEN_OAK_LOG_WALL.get(), AetherBlocks.GOLDEN_OAK_LOG.get(), AetherBlocks.SKYROOT_LOG.get(), "natural/", Aether.MODID);
         this.itemWoodWallBlock(BeyondParityBlocks.SKYROOT_WOOD_WALL.get(), AetherBlocks.SKYROOT_LOG.get(), "natural/", Aether.MODID);
         this.itemWoodWallBlock(BeyondParityBlocks.STRIPPED_SKYROOT_WOOD_WALL.get(), AetherBlocks.STRIPPED_SKYROOT_LOG.get(), "natural/", Aether.MODID);
+        this.itemWoodWallBlock(BeyondParityBlocks.GOLDEN_OAK_WOOD_WALL.get(), AetherBlocks.GOLDEN_OAK_LOG.get(), "natural/", Aether.MODID);
         this.itemBlock(BeyondParityBlocks.POLISHED_HOLYSTONE.get());
         this.itemBlock(BeyondParityBlocks.CHISELED_HOLYSTONE_BRICKS.get());
         this.itemBlock(BeyondParityBlocks.HOLYSTONE_HEADSTONE.get());

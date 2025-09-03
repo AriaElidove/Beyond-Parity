@@ -3,7 +3,9 @@
     "aether_beyond_parity:skyroot_log_wall",
     "aether_beyond_parity:stripped_skyroot_log_wall",
     "aether_beyond_parity:skyroot_wood_wall",
+    "aether_beyond_parity:golden_oak_log_wall",
     "aether_beyond_parity:stripped_skyroot_wood_wall",
-    "aether_beyond_parity:polished_holystone_wall"
+    "aether_beyond_parity:polished_holystone_wall",
+    "aether_beyond_parity:golden_oak_wood_wall"
   ]
 }

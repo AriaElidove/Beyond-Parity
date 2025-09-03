@@ -30,8 +30,10 @@ public class BeyondParityBlockLoot extends AetherBlockLootSubProvider {
         this.add(BeyondParityBlocks.ENCHANTED_GRASS_BLOCK.get(), (block) -> this.createSingleItemTableWithSilkTouch(block, Blocks.DIRT));
         this.dropSelfDouble(BeyondParityBlocks.SKYROOT_LOG_WALL.get());
         this.dropSelf(BeyondParityBlocks.STRIPPED_SKYROOT_LOG_WALL.get());
+        this.dropSelfDouble(BeyondParityBlocks.GOLDEN_OAK_LOG_WALL.get());
         this.dropSelfDouble(BeyondParityBlocks.SKYROOT_WOOD_WALL.get());
         this.dropSelf(BeyondParityBlocks.STRIPPED_SKYROOT_WOOD_WALL.get());
+        this.dropSelfDouble(BeyondParityBlocks.GOLDEN_OAK_WOOD_WALL.get());
         this.dropSelf(BeyondParityBlocks.POLISHED_HOLYSTONE.get());
         this.dropSelf(BeyondParityBlocks.CHISELED_HOLYSTONE_BRICKS.get());
         this.dropSelf(BeyondParityBlocks.HOLYSTONE_HEADSTONE.get());

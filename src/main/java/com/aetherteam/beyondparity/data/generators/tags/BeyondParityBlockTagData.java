@@ -25,8 +25,10 @@ public class BeyondParityBlockTagData extends BlockTagsProvider {
         this.tag(BeyondParityTags.Blocks.LOG_WALLS).add(
                 BeyondParityBlocks.SKYROOT_LOG_WALL.get(),
                 BeyondParityBlocks.STRIPPED_SKYROOT_LOG_WALL.get(),
+                BeyondParityBlocks.GOLDEN_OAK_LOG_WALL.get(),
                 BeyondParityBlocks.SKYROOT_WOOD_WALL.get(),
-                BeyondParityBlocks.STRIPPED_SKYROOT_WOOD_WALL.get());
+                BeyondParityBlocks.STRIPPED_SKYROOT_WOOD_WALL.get(),
+                BeyondParityBlocks.GOLDEN_OAK_WOOD_WALL.get());
 
         // Aether
         this.tag(AetherTags.Blocks.TREATED_AS_VANILLA_BLOCK).add(
@@ -39,8 +41,10 @@ public class BeyondParityBlockTagData extends BlockTagsProvider {
         this.tag(AetherTags.Blocks.TREATED_AS_AETHER_BLOCK).add(
                 BeyondParityBlocks.SKYROOT_LOG_WALL.get(),
                 BeyondParityBlocks.STRIPPED_SKYROOT_LOG_WALL.get(),
+                BeyondParityBlocks.GOLDEN_OAK_LOG_WALL.get(),
                 BeyondParityBlocks.SKYROOT_WOOD_WALL.get(),
                 BeyondParityBlocks.STRIPPED_SKYROOT_WOOD_WALL.get(),
+                BeyondParityBlocks.GOLDEN_OAK_WOOD_WALL.get(),
                 BeyondParityBlocks.POLISHED_HOLYSTONE.get(),
                 BeyondParityBlocks.CHISELED_HOLYSTONE_BRICKS.get(),
                 BeyondParityBlocks.HOLYSTONE_HEADSTONE.get(),
@@ -104,8 +108,10 @@ public class BeyondParityBlockTagData extends BlockTagsProvider {
                 BeyondParityBlocks.SKYROOT_LOG_WALL.get(),
                 BeyondParityBlocks.STRIPPED_SKYROOT_LOG_WALL.get(),
                 BeyondParityBlocks.SKYROOT_WOOD_WALL.get(),
+                BeyondParityBlocks.GOLDEN_OAK_LOG_WALL.get(),
                 BeyondParityBlocks.STRIPPED_SKYROOT_WOOD_WALL.get(),
-                BeyondParityBlocks.POLISHED_HOLYSTONE_WALL.get());
+                BeyondParityBlocks.POLISHED_HOLYSTONE_WALL.get(),
+                BeyondParityBlocks.GOLDEN_OAK_WOOD_WALL.get());
         this.tag(BlockTags.BEDS).add(
                 BeyondParityBlocks.WHITE_SKYROOT_BED.get(),
                 BeyondParityBlocks.ORANGE_SKYROOT_BED.get(),
@@ -145,8 +151,10 @@ public class BeyondParityBlockTagData extends BlockTagsProvider {
         this.tag(BlockTags.MINEABLE_WITH_AXE).add(
                 BeyondParityBlocks.SKYROOT_LOG_WALL.get(),
                 BeyondParityBlocks.STRIPPED_SKYROOT_LOG_WALL.get(),
+                BeyondParityBlocks.GOLDEN_OAK_LOG_WALL.get(),
                 BeyondParityBlocks.SKYROOT_WOOD_WALL.get(),
                 BeyondParityBlocks.STRIPPED_SKYROOT_WOOD_WALL.get(),
+                BeyondParityBlocks.GOLDEN_OAK_WOOD_WALL.get(),
                 BeyondParityBlocks.AMBROSIUM_CAMPFIRE.get(),
                 BeyondParityBlocks.SKYROOT_CHEST.get(),
                 BeyondParityBlocks.SKYROOT_TRAPPED_CHEST.get(),
