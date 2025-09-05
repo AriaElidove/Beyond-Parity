@@ -46,8 +46,6 @@
   "block.aether_beyond_parity.zanite_trapdoor": "Zanite Trapdoor",
   "entity.aether_beyond_parity.skyroot_mimic": "Skyroot Mimic",
   "item.aether_beyond_parity.golden_swet_ball": "Golden Swet Ball",
-  "item.aether_beyond_parity.golden_swet_ball.nitrogen_internals.ability.tooltip.1": "§9Ability:§r Grows Grass",
-  "item.aether_beyond_parity.golden_swet_ball.nitrogen_internals.ability.tooltip.2": "§3Use:§r Right-Click Block",
   "item.aether_beyond_parity.skyroot_chest_mimic_spawn_egg": "Skyroot Chest Mimic Spawn Egg",
   "lore.block.aether_beyond_parity.ambrosium_campfire": "Crafting an Ambrosium Shard with logs and sticks makes this comforting Campfire, perfect for indoors and outdoors alike. It can even be used to cook food!",
   "lore.block.aether_beyond_parity.ambrosium_lantern": "This decorative light made by slotting an Ambrosium Torch in a Zanite cage can be placed on the floor or hung from ceilings or chains.",
@@ -97,5 +95,7 @@
   "menu.aether_beyond_parity.holystone_furnace": "Holystone Furnace",
   "pack.aether_beyond_parity.classic.description": "The classic feeling of Beyond Parity",
   "pack.aether_beyond_parity.classic.title": "Beyond Parity Classic",
-  "pack.aether_beyond_parity.mod.description": "The Aether: Beyond Parity Resources"
+  "pack.aether_beyond_parity.mod.description": "The Aether: Beyond Parity Resources",
+  "pack.aether_beyond_parity.tooltips.description": "Add item ability tooltips",
+  "pack.aether_beyond_parity.tooltips.title": "Beyond Parity Item Tooltips"
 }

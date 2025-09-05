@@ -1,5 +1,6 @@
 package com.aetherteam.beyondparity;
 
+import com.aetherteam.aether.Aether;
 import com.aetherteam.aether.world.structurepiece.AetherStructurePieceTypes;
 import com.aetherteam.beyondparity.block.BeyondParityBlocks;
 import com.aetherteam.beyondparity.blockentity.BeyondParityBlockEntityTypes;
@@ -12,6 +13,7 @@ import com.aetherteam.beyondparity.item.BeyondParityItems;
 import com.aetherteam.beyondparity.mixin.BeyondParityMixinHooks;
 import com.mojang.logging.LogUtils;
 import net.minecraft.SharedConstants;
+import net.minecraft.client.Minecraft;
 import net.minecraft.network.chat.Component;
 import net.minecraft.server.packs.PackLocationInfo;
 import net.minecraft.server.packs.PackSelectionConfig;
@@ -77,6 +79,8 @@ public class AetherBeyondParity {
     public void packSetup(AddPackFindersEvent event) {
         // Resource Packs
         this.setupClassicPack(event);
+        this.setupTooltipsPack(event);
+        this.setupAssetOverridePack(event);
 
         // Data Packs
         this.setupDataOverridePack(event);
@@ -95,6 +99,43 @@ public class AetherBeyondParity {
                                     new PathPackResources.PathResourcesSupplier(resourcePath),
                                     new Pack.Metadata(metadata.description(), PackCompatibility.COMPATIBLE, FeatureFlagSet.of(), List.of(), false),
                                     new PackSelectionConfig(false, Pack.Position.TOP, false)
+                            )
+                    ));
+        }
+    }
+
+    /**
+     * A built-in resource pack to include ability tooltips for items.<br><br>
+     */
+    private void setupTooltipsPack(AddPackFindersEvent event) {
+        if (event.getPackType() == PackType.CLIENT_RESOURCES) {
+            Path resourcePath = ModList.get().getModFileById(AetherBeyondParity.MODID).getFile().findResource("packs/tooltips");
+            PackMetadataSection metadata = new PackMetadataSection(Component.translatable("pack.aether_beyond_parity.tooltips.description"), SharedConstants.getCurrentVersion().getPackVersion(PackType.CLIENT_RESOURCES));
+            event.addRepositorySource((source) ->
+                    source.accept(new Pack(
+                                    new PackLocationInfo("builtin/beyond_parity_tooltips", Component.translatable("pack.aether_beyond_parity.tooltips.title"), PackSource.BUILT_IN, Optional.empty()),
+                                    new PathPackResources.PathResourcesSupplier(resourcePath),
+                                    new Pack.Metadata(metadata.description(), PackCompatibility.COMPATIBLE, FeatureFlagSet.of(), List.of(), false),
+                                    new PackSelectionConfig(false, Pack.Position.TOP, false)
+                            )
+                    )
+            );
+        }
+    }
+
+    /**
+     * A built-in data pack for overriding some asset files in the Aether mod.
+     */
+    private void setupAssetOverridePack(AddPackFindersEvent event) {
+        if (event.getPackType() == PackType.CLIENT_RESOURCES) {
+            Path resourcePath = ModList.get().getModFileById(AetherBeyondParity.MODID).getFile().findResource("packs/asset_override");
+            PackMetadataSection metadata = new PackMetadataSection(Component.literal(""), SharedConstants.getCurrentVersion().getPackVersion(PackType.CLIENT_RESOURCES));
+            event.addRepositorySource((source) ->
+                    source.accept(new Pack(
+                                    new PackLocationInfo("builtin/beyond_parity_asset_override", Component.literal(""),  PackSource.BUILT_IN, Optional.empty()),
+                                    new PathPackResources.PathResourcesSupplier(resourcePath),
+                                    new Pack.Metadata(metadata.description(), PackCompatibility.COMPATIBLE, FeatureFlagSet.of(), List.of(), true),
+                                    new PackSelectionConfig(true, Pack.Position.TOP, false)
                             )
                     ));
         }

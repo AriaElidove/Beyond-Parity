@@ -18,9 +18,6 @@ public class BeyondParityLanguageData extends AetherLanguageProvider {
         this.addItem(BeyondParityItems.GOLDEN_SWET_BALL, "Golden Swet Ball");
         this.addItem(BeyondParityItems.SKYROOT_CHEST_MIMIC_SPAWN_EGG, "Skyroot Chest Mimic Spawn Egg");
 
-        this.addPerItemAbilityTooltip(BeyondParityItems.GOLDEN_SWET_BALL.get(), 1,"\u00A79Ability:\u00A7r Grows Grass");
-        this.addPerItemAbilityTooltip(BeyondParityItems.GOLDEN_SWET_BALL.get(), 2,"\u00A73Use:\u00A7r Right-Click Block");
-
         this.addBlock(BeyondParityBlocks.ENCHANTED_GRASS_BLOCK, "Enchanted Grass Block");
         this.addBlock(BeyondParityBlocks.SKYROOT_LOG_WALL, "Skyroot Log Wall");
         this.addBlock(BeyondParityBlocks.STRIPPED_SKYROOT_LOG_WALL, "Stripped Skyroot Log Wall");
@@ -118,8 +115,10 @@ public class BeyondParityLanguageData extends AetherLanguageProvider {
         this.addLore(BeyondParityBlocks.POLISHED_HOLYSTONE_SLAB, "Crafted from Polished Holystone. Slabs are half blocks, versatile for decoration and smooth slopes. Try adding some to a building's roofing!");
 
         this.addPackTitle("classic", "Beyond Parity Classic");
+        this.addPackTitle("tooltips", "Beyond Parity Item Tooltips");
 
         this.addPackDescription("mod", "The Aether: Beyond Parity Resources");
         this.addPackDescription("classic", "The classic feeling of Beyond Parity");
+        this.addPackDescription("tooltips", "Add item ability tooltips");
     }
 }
