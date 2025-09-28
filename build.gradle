@@ -73,9 +73,9 @@ configurations {
 }
 
 dependencies {
-//    implementation "com.aetherteam.aether:aether:${project.aether_version}"
+    implementation "com.aetherteam.aether:aether:${project.aether_version}"
 
-    implementation fileTree(dir: 'libs', include: '*.jar')
+//    implementation fileTree(dir: 'libs', include: '*.jar')
     implementation "com.aetherteam.nitrogen:nitrogen_internals:${project.nitrogen_version}"
     implementation "io.wispforest:accessories-neoforge:${project.accessories_version}+${project.minecraft_version}"
 
