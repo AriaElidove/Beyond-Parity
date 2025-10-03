@@ -32,7 +32,7 @@ If you're interested in sponsoring Beyond Parity or The Aether Team, please [con
 [![CurseForge Version](http://cf.way2muchnoise.eu/versions/aether-beyond-parity_latest.svg)](https://www.curseforge.com/minecraft/mc-mods/aether-beyond-parity)
 [![CircleCI](https://circleci.com/gh/The-Aether-Team/Beyond-Parity/tree/1.20.1-develop.svg?style=shield)](https://app.circleci.com/pipelines/github/The-Aether-Team/Beyond-Parity?branch=1.20.1-develop)
 ### Release builds
-Overworld Ores has stable release builds available on [Modrinth](https://modrinth.com/mod/aether-beyond-parity) and [CurseForge](https://www.curseforge.com/minecraft/mc-mods/aether-beyond-parity).
+Beyond Parity has stable release builds available on [Modrinth](https://modrinth.com/mod/aether-beyond-parity) and [CurseForge](https://www.curseforge.com/minecraft/mc-mods/aether-beyond-parity).
 
 ### Bleeding edge builds
 If you’re feeling a bit more adventurous or wish to help test the in-development versions, we provide **bleeding edge builds** which are produced on [CircleCI](https://app.circleci.com/pipelines/github/The-Aether-Team/Beyond-Parity). These builds are created for every new commit and contain the latest available code. We do not recommend users treat these builds as releases, as they are unfinished and may contain serious issues. If you wish to download these builds, check out [this guide](https://github.com/The-Aether-Team/Beyond-Parity/wiki/CircleCI-Guide).
