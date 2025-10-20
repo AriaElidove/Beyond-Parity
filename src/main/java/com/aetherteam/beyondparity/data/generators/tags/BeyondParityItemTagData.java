@@ -76,6 +76,9 @@ public class BeyondParityItemTagData extends ItemTagsProvider {
                 BeyondParityBlocks.BLACK_SKYROOT_BED.get().asItem());
 
         // Forge
-        this.tag(Tags.Items.CHESTS_WOODEN).add(BeyondParityBlocks.SKYROOT_CHEST.get().asItem());
+        this.tag(Tags.Items.CHESTS_WOODEN).add(
+                BeyondParityBlocks.SKYROOT_CHEST.get().asItem(),
+                BeyondParityBlocks.SKYROOT_TRAPPED_CHEST.get().asItem());
+        this.tag(Tags.Items.CHESTS_TRAPPED).add(BeyondParityBlocks.SKYROOT_TRAPPED_CHEST.get().asItem());
     }
 }

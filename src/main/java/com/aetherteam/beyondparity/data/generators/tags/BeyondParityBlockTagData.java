@@ -57,6 +57,7 @@ public class BeyondParityBlockTagData extends BlockTagsProvider {
                 BeyondParityBlocks.SKYROOT_CRAFTING_TABLE.get(),
                 BeyondParityBlocks.HOLYSTONE_FURNACE.get(),
                 BeyondParityBlocks.SKYROOT_CHEST.get(),
+                BeyondParityBlocks.SKYROOT_TRAPPED_CHEST.get(),
                 BeyondParityBlocks.SKYROOT_LADDER.get(),
                 BeyondParityBlocks.WHITE_SKYROOT_BED.get(),
                 BeyondParityBlocks.ORANGE_SKYROOT_BED.get(),
@@ -186,6 +187,9 @@ public class BeyondParityBlockTagData extends BlockTagsProvider {
         this.tag(BlockTags.SNAPS_GOAT_HORN).addTag(BeyondParityTags.Blocks.LOG_WALLS);
 
         // Forge
-        this.tag(Tags.Blocks.CHESTS_WOODEN).add(BeyondParityBlocks.SKYROOT_CHEST.get());
+        this.tag(Tags.Blocks.CHESTS_WOODEN).add(
+                BeyondParityBlocks.SKYROOT_CHEST.get(),
+                BeyondParityBlocks.SKYROOT_TRAPPED_CHEST.get());
+        this.tag(Tags.Blocks.CHESTS_TRAPPED).add(BeyondParityBlocks.SKYROOT_TRAPPED_CHEST.get());
     }
 }
